@@ -49,9 +49,10 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
   2. Buscar los ficheros ISSP españoles que distribuye el CIS y revisar sus condiciones.
   3. Que el usuario ejecute por su cuenta scripts escritos sin ver los datos.
 
-### 2026-12-01 · CIS: el «3436» no existía como tal; se usa el 3490 **[consulta]**
+### 2026-12-01 · CIS: se descarta el 3435 y se usa el 3490 **[consulta]** (corregido el 2026-12-02)
 
-- **Qué:** se descarta el CIS 3436/3435 y se usa el **CIS 3490 «Participación política»** (diciembre de 2024).
+- **Corrección (2026-12-02):** la conclusión original de que el 3436 «no existía» era errónea. El **3436 existe**: es «Tendencias de asociacionismo en España» (enero de 2024, CATI, 5.973 entrevistas). Se confirmó con la API de datos.gob.es y su ficha técnica. Lo que no existe es un barómetro 3436: el de enero de 2024 es el 3435. El 3436 mide la pertenencia a sindicatos solo como mención espontánea dentro de «asociaciones a las que pertenece o ha pertenecido», así que no sirve para la afiliación actual (ver la serie del CIS).
+- **Qué:** se descarta el barómetro 3435 y se usa el **CIS 3490 «Participación política»** (diciembre de 2024).
 - **Por qué:** el número 3436 salió de una conversación anterior con Claude y el usuario no sabe de dónde viene. El barómetro de enero de 2024 es el **3435** y su cuestionario no tiene pregunta de afiliación. El usuario buscó «sindicato» en el catálogo del CIS y localizó el 3490. Este estudio tiene `ASOCIACIONES_2` («Un sindicato»), `SITLAB`, `RELALAB`, `CCAA` y `PESOCCAA` (comprobado en el cuestionario, la ficha técnica y el `.sav`). Sus condiciones (Ley 37/2007) no restringen el uso de IA.
 - **Consecuencia:** las demás cifras de referencia del planteamiento inicial se tratan como **no verificadas** (ver [validacion.md](validacion.md)).
 - **Pendiente:** revisar otros resultados de la búsqueda (203) por si hay estudios con la misma batería que permitan agregar casos de la Comunitat Valenciana.

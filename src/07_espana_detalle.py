@@ -15,6 +15,8 @@ Propósito: completar las tasas del paso 4 con siete análisis:
     8. Clase y renta: tasas por clase de Oesch (lógica de trabajo y nivel de cualificación,
        construidas desde ISCO; ver comun.clase_oesch), por decil de ingresos del hogar
        (desde 2008) y por percepción subjetiva de los ingresos.
+    10. Perfil: composición de los afiliados (sexo, edad, estudios, sector, contrato, jornada,
+        clase, tamaño del centro) por periodo y por ronda, comparada con la de todos los asalariados.
     9. Voto: participación en las últimas generales por situación de afiliación (todas las
        rondas) y bloque votado en 2019 y 2023 (rondas 10 y 11), para la población de 16 años o más.
 Universo: asalariados ocupados de 16 a 64 años (U1; ver docs/metodologia.md), salvo la
@@ -25,7 +27,7 @@ Entradas: data/interim/ess_es.parquet (paso 1).
 Salidas (output/tablas/, cada una con su .md):
     es_desafiliacion.csv, es_genero_edad.csv, es_cohortes.csv, es_envejecimiento.csv,
     es_tamano.csv, es_actitudes.csv, es_modelo.csv, es_brechas_ajustadas.csv,
-    es_clase_renta.csv, es_voto.csv
+    es_clase_renta.csv, es_voto.csv, es_perfil.csv
 Paso del pipeline: 7 (análisis de detalle para España).
 """
 import sys
@@ -183,6 +185,48 @@ def clase_renta(u):
     return t
 
 
+PERFIL_VARS = {"sexo": "Sexo", "edad3": "Edad", "estudios4": "Estudios", "sector": "Sector",
+               "contrato": "Contrato", "jornada": "Jornada", "clase_nivel": "Clase (cualificación)",
+               "clase_logica": "Clase (tipo de trabajo)", "tamano": "Tamaño del centro"}
+
+
+def perfil(u):
+    """% de cada característica entre los afiliados y entre todos los asalariados (U1).
+
+    Por periodo (2002-2010, 2014-2018, 2020-2023) y por ronda. Se calcula sobre los casos
+    válidos de cada variable, con IC 95 % (cada categoría como indicador 0/1).
+    """
+    filas = []
+    u = u.copy()
+    u["grupo"] = np.where(u.afiliado == 1, "Afiliados", "No afiliados")
+    for grupo, base in [("Afiliados", u[u.afiliado == 1]), ("Todos los asalariados", u)]:
+        for nivel, col in [("periodo", "periodo"), ("ronda", "ronda")]:
+            for clave, g in base.groupby(col, observed=True):
+                for var, etiqueta in PERFIL_VARS.items():
+                    v = g[g[var].notna()].copy()
+                    if len(v) == 0:
+                        continue
+                    for cat_ in v[var].astype("object").unique():
+                        v["_y"] = (v[var].astype("object") == cat_).astype(float)
+                        r = tasa_ponderada(v, y="_y")
+                        filas.append({"grupo": grupo, "nivel": nivel, "periodo": str(clave) if nivel == "periodo" else "",
+                                      "ronda": int(clave) if nivel == "ronda" else None,
+                                      "anio": int(g.anio.iloc[0]) if nivel == "ronda" else None,
+                                      "variable": etiqueta, "categoria": str(cat_), "pct": r["tasa"],
+                                      "ic_inf": r["ic_inf"], "ic_sup": r["ic_sup"], "n_validos": r["n"],
+                                      "aviso": r["aviso"]})
+        for nivel, col in [("periodo", "periodo"), ("ronda", "ronda")]:
+            for clave, g in base.groupby(col, observed=True):
+                filas.append({"grupo": grupo, "nivel": nivel, "periodo": str(clave) if nivel == "periodo" else "",
+                              "ronda": int(clave) if nivel == "ronda" else None,
+                              "anio": int(g.anio.iloc[0]) if nivel == "ronda" else None,
+                              "variable": "Edad media", "categoria": "Años", "pct": media_ponderada(g, "edad"),
+                              "n_validos": int(g.edad.notna().sum()), "aviso": ""})
+    t = pd.DataFrame(filas)
+    t["peso"] = PESO
+    return t
+
+
 def voto(d):
     s = d[(d.edad >= 16) & d.afiliacion3.notna()].copy()
     s["situacion"] = s.afiliacion3.astype("object").map({"Actual": "Afiliados", "Antes": "Antiguos afiliados",
@@ -247,7 +291,7 @@ def main() -> None:
     TABLAS.mkdir(parents=True, exist_ok=True)
     salidas = {"es_desafiliacion": desafiliacion(d), "es_genero_edad": genero_edad(u),
                "es_cohortes": cohortes(u), "es_envejecimiento": envejecimiento(u), "es_tamano": tamano(u),
-               "es_actitudes": actitudes(d), "es_clase_renta": clase_renta(u), "es_voto": voto(d)}
+               "es_actitudes": actitudes(d), "es_clase_renta": clase_renta(u), "es_voto": voto(d), "es_perfil": perfil(u)}
     salidas["es_modelo"], salidas["es_brechas_ajustadas"] = modelo(u)
     for nombre, t in salidas.items():
         t.round(4).to_csv(TABLAS / f"{nombre}.csv", index=False)

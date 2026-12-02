@@ -180,6 +180,56 @@ def main() -> None:
     D["cv_grupos"] = [barra(f, etiqueta=f"{f['variable']}: {f['categoria']}") for _, f in gcv.iterrows()]
     D["cv_rondas"] = [barra(f, etiqueta=f["periodo"]) for _, f in
                       cv[(cv.ambito == "Comunitat Valenciana") & cv.periodo.str.contains(r"\(R\d+\)", regex=True)].iterrows()]
+    # Perfil del afiliado (composición por periodo frente a todos los asalariados)
+    pf = leer("es_perfil")
+    pp = pf[pf.nivel == "periodo"]
+    periodos = ["2002-2010", "2014-2018", "2020-2023"]
+    orden = {"Edad": ["16-34", "35-49", "50-64"], "Estudios": ["Primarios", "Secundarios", "FP", "Universitarios"],
+             "Contrato": ["Indefinido", "Temporal", "Sin contrato"], "Jornada": ["Completa", "Parcial"],
+             "Sector": ["Público", "Privado"], "Sexo": ["Hombre", "Mujer"],
+             "Tamaño del centro": ["<10", "10-24", "25-99", "100-499", "500+"],
+             "Clase (cualificación)": ["Servicio alto (directivos y profesionales)", "Servicio bajo (técnicos)",
+                                       "Trabajadores cualificados", "Trabajadores no cualificados"],
+             "Clase (tipo de trabajo)": ["Producción", "Servicios", "Administrativa", "Organizativa", "Técnica",
+                                         "Sociocultural"]}
+    def fila_pf(g, c):
+        r = g[g.categoria == c]
+        if not len(r):
+            return {"l": c, "v": None}
+        r = r.iloc[0]
+        return {"l": c, "v": num(r.pct), "lo": num(r.ic_inf), "hi": num(r.ic_sup), "n": int(r.n_validos),
+                "w": r.aviso == "n<100"}
+    D["perfil"] = {}
+    for var, cats in orden.items():
+        a = pp[(pp.grupo == "Afiliados") & (pp.variable == var)]
+        s = pp[(pp.grupo == "Todos los asalariados") & (pp.variable == var) & (pp.periodo == "2020-2023")]
+        D["perfil"][var] = {
+            "periodos": {"categorias": cats, "series": [
+                {"nombre": f"Afiliados {per}", "valores": [fila_pf(a[a.periodo == per], c) for c in cats]}
+                for per in periodos if (a.periodo == per).any()]},
+            "frente": {"categorias": cats, "series": [
+                {"nombre": "Afiliados 2020-2023", "valores": [fila_pf(a[a.periodo == "2020-2023"], c) for c in cats]},
+                {"nombre": "Todos los asalariados 2020-2023", "valores": [fila_pf(s, c) for c in cats]}]}}
+    pr = pf[(pf.nivel == "ronda") & (pf.grupo == "Afiliados")]
+    def serie_pf(nombre, var, cat):
+        g = pr[(pr.variable == var) & (pr.categoria == cat)].sort_values("anio")
+        return {"nombre": nombre, "puntos": [{"x": int(r.anio), "y": num(r.pct), "lo": num(r.ic_inf),
+                                               "hi": num(r.ic_sup), "n": int(r.n_validos)} for r in g.itertuples()]}
+    D["perfil_rondas"] = [serie_pf("Mujeres", "Sexo", "Mujer"), serie_pf("50 años o más", "Edad", "50-64"),
+                          serie_pf("Trabajo de producción", "Clase (tipo de trabajo)", "Producción")]
+    def val(grupo, per, var, cat):
+        r = pp[(pp.grupo == grupo) & (pp.periodo == per) & (pp.variable == var) & (pp.categoria == cat)]
+        return num(r.pct.iloc[0]) if len(r) else None
+    rasgos = [("Edad media (años)", "Edad media", "Años"), ("Mujeres", "Sexo", "Mujer"), ("50 años o más", "Edad", "50-64"),
+              ("Universitarios", "Estudios", "Universitarios"), ("Directivos y profesionales", "Clase (cualificación)",
+              "Servicio alto (directivos y profesionales)"), ("Trabajo de producción", "Clase (tipo de trabajo)", "Producción"),
+              ("Enseñanza, sanidad y servicios sociales", "Clase (tipo de trabajo)", "Sociocultural"),
+              ("Centros de más de 500 personas", "Tamaño del centro", "500+"), ("Sector público*", "Sector", "Público"),
+              ("Contrato indefinido", "Contrato", "Indefinido"), ("Jornada parcial", "Jornada", "Parcial")]
+    D["perfil_retrato"] = [{"rasgo": n, "a1": val("Afiliados", "2002-2010", v, c), "a2": val("Afiliados", "2014-2018", v, c),
+                            "a3": val("Afiliados", "2020-2023", v, c), "s3": val("Todos los asalariados", "2020-2023", v, c)}
+                           for n, v, c in rasgos]
+
     # 12. Tipología
     tc = leer("tipologia_clusters")
     tc = tc[(tc.version == "replica") & tc.elegido]

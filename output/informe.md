@@ -107,7 +107,7 @@ Los resultados completos, con gráficos interactivos, están en la [web](https:/
 
 - **Desafiliación** ([es_desafiliacion](tablas/es_desafiliacion.md)): los antiguos afiliados oscilan entre el 4 % y el 10 % de los asalariados hasta 2010, y entre el 10 % y el 13 % desde 2014.
 - **Género y edad** ([es_genero_edad](tablas/es_genero_edad.md), [es_brechas_ajustadas](tablas/es_brechas_ajustadas.md)):
-  - En 2002 las mujeres se afiliaban la mitad que los hombres (9,7 % frente a 18,8 %); en 2023 más (17,4 % frente a 14,3 %). Son el 54 % de los afiliados.
+  - En 2002 las mujeres se afiliaban la mitad que los hombres (9,7 % frente a 18,8 %). Desde 2008 las tasas van casi parejas; en 2023, 17,4 % frente a 14,3 %, una diferencia dentro del margen de error (IC 13,9–21,5 frente a 11,0–18,4). Son el 54 % de los afiliados.
   - A igualdad de empleo la brecha de sexo no es significativa (odds ratio 0,90).
   - La de edad es grande: menos del 10 % de los menores de 35 y una de cada cuatro personas de 50 a 64.
 - **Generaciones y envejecimiento** ([es_cohortes](tablas/es_cohortes.md), [es_envejecimiento](tablas/es_envejecimiento.md)): la edad media de los afiliados pasa de 42 a 48 años. A la misma edad, las generaciones jóvenes no se afilian menos que las anteriores.
@@ -133,7 +133,7 @@ Los resultados completos, con gráficos interactivos, están en la [web](https:/
 | **Martín Artiles (2023), tasas** | 2002: 10,9 % frente a 11,5 % (−0,7 puntos). 2020: 15,9 % frente a 14,4 % (+1,5). Ambas dentro del umbral de 2 puntos | El artículo no dice a qué población se refiere. El universo U2 es una hipótesis, la única que cuadra en los dos años. 2020 es autocumplimentado |
 | **Martín Artiles (2023), tipología** | La estructura: un eje de estudios e ingresos y otro de autónomos y microempresas, una clase media funcionarial (21 % frente a 27 %) y un polo precario | **No reproduce el reparto 51/27/20/3.** Aparece una clase intermedia (35 %) y la baja de servicios sale fusionada con el precariado. Causas posibles: la agrupación de estudios (supuesta), los datos que faltan, el procedimiento de SPSS, las ediciones de los ficheros y la regla de corte ([validación](../docs/validacion.md#tipología-de-martín-artiles-la-réplica-no-reproduce-el-reparto)) |
 | **Funcas (2026)** | Nada | Bloqueado por las condiciones de uso de GESIS. Sus cifras no están verificadas, y el ISSP 2024 español se recogió entre enero y mayo de 2026, después del informe ([validación](../docs/validacion.md#observaciones-previas)) |
-| **Planteamiento del proyecto** | Tasas por edad, sexo, estudios, contrato, jornada, sector, ocupación y ronda; tipología con sus variables (variante) | El «CIS 3436» no existía: se usa el CIS 3490. La Comunitat Valenciana con la ESS solo puede agregarse desde 2006 |
+| **Planteamiento del proyecto** | Tasas por edad, sexo, estudios, contrato, jornada, sector, ocupación y ronda; tipología con sus variables (variante) | El «CIS 3436 (enero 2024)» del planteamiento resultó ser un estudio de asociacionismo sin una pregunta de afiliación actual: se usa el CIS 3490. La Comunitat Valenciana con la ESS solo puede agregarse desde 2006 |
 
 ## 7. Limitaciones
 

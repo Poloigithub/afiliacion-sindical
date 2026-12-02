@@ -14,7 +14,7 @@ Réplica y actualización de dos análisis sobre quién está afiliado a un sind
 |---|---|
 | ESS rondas 1–11 | Descargadas e inventariadas. Hay dos huecos para España: ESS6 sin afiliación y ESS10 solo en el fichero autocumplimentado. Ver [docs/variables.md](docs/variables.md) |
 | ISSP (GESIS) | **No descargado.** Las condiciones de uso de GESIS prohíben procesar sus datos con IA. Ver [docs/decisiones.md](docs/decisiones.md) |
-| CIS 3490 | Descargado y verificado. El «CIS 3436» del planteamiento inicial no existía como tal (ver decisiones) |
+| CIS 3490 | Descargado y verificado. El 3436 del planteamiento inicial es un estudio de asociacionismo sin una medida de afiliación actual (ver decisiones) |
 | Pipeline `src/01`–`10` | Todos los pasos implementados salvo `02` (ISSP, bloqueado). `src/exploracion/` guarda los scripts provisionales previos |
 | Web | <https://poloigithub.github.io/afiliacion-sindical/> (carpeta `web/`, GitHub Pages) |
 | Validación frente a lo publicado | Pendiente. Antes hay que comprobar las cifras de referencia en las publicaciones originales ([docs/validacion.md](docs/validacion.md)) |

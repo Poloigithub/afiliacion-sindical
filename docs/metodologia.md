@@ -126,6 +126,7 @@ En la variante, el nombre son las dos categorías más sobrerrepresentadas del c
   - **Muestra:** rondas 4–11 sin la 6, porque el sector existe desde 2008; n = 5.271 casos completos.
   - **Pesos y errores:** `pspwght` normalizado a media 1 como peso de frecuencia y errores robustos HC1.
   - **Salidas:** odds ratios con IC 95 %, y **tasas ajustadas**: la probabilidad media predicha si todos los casos tuvieran la categoría, con el resto de características igual (efecto marginal medio). Comparar la tasa observada con la ajustada separa el efecto propio de un grupo del efecto de su composición.
+- **Perfil:** composición de los afiliados (de cada 100, cuántos tienen cada característica) por periodo y por ronda, comparada con la de todos los asalariados del mismo periodo. Responde a «cómo es el afiliado», no a «quién se afilia más».
 - **Voto:** participación en las últimas generales (`vote`, entre quienes podían votar) en todas las rondas, y bloque votado en las generales de 2019 y 2023 (rondas 10 y 11) para la población de 16 años o más. La armonización de partidos está en [variables.md](variables.md).
 
 ### Clase social: esquema de Oesch

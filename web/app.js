@@ -34,6 +34,20 @@
     botones("b-grupos", Object.keys(D.grupos).map((k) => [k, k.replace(" (ISCO 1 dígito)", "")]),
       (k) => G.barras($("g-grupos"), D.grupos[k], { izq: 220, max: 40 }));
     G.barras($("g-tamano"), D.tamano, { max: 40 });
+    // Perfil del afiliado
+    tabla("t-perfil", ["Rasgo", "Afiliados 2002-2010", "Afiliados 2014-2018", "Afiliados 2020-2023", "Todos los asalariados 2020-2023"],
+      D.perfil_retrato.map((r) => {
+        const u = r.rasgo.startsWith("Edad") ? "" : " %";
+        const f = (v) => (v == null ? "—" : fmt(v) + u);
+        return [r.rasgo, f(r.a1), f(r.a2), `<b>${f(r.a3)}</b>`, f(r.s3)];
+      }));
+    botones("b-perfil", Object.keys(D.perfil).map((k) => [k, k]), (k) => {
+      const izq = k.startsWith("Clase") ? 290 : 140;
+      G.grupos($("g-perfil"), D.perfil[k].periodos, { izq, max: 100, paso: 20 });
+      G.grupos($("g-perfil-frente"), D.perfil[k].frente, { izq, max: 100, paso: 20, colores: [2, 0] });
+    });
+    G.lineas($("g-perfil-rondas"), D.perfil_rondas, { cortes: [2012], ymax: 70, paso: 10,
+      xticks: [2002, 2006, 2010, 2014, 2018, 2023], etiqueta: "Mujeres, mayores de 50 y trabajo de producción entre los afiliados" });
     // 4. Género y edad
     G.lineas($("g-sexo-ronda"), D.sexo_ronda.slice().reverse(), { cortes: [2012], ymax: 30, colores: [1, 0],
       xticks: [2002, 2006, 2010, 2014, 2018, 2023], etiqueta: "Afiliación por sexo" });

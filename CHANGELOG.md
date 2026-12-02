@@ -4,6 +4,12 @@
 
 ## 2026-12-02
 
+### Perfil del afiliado y correcciones
+- `src/07_espana_detalle.py`: función `perfil` y tabla `es_perfil.csv` (+ `.md`): composición de los afiliados por periodo y ronda frente a todos los asalariados.
+- Web: nueva sección «4. Perfil», con el retrato del afiliado medio, la composición por característica y tres rasgos por ronda. Las secciones siguientes se renumeran.
+- Corregida la lectura de género: desde 2008 las tasas de hombres y mujeres son parecidas, y la ventaja femenina de 2023 está dentro del margen de error. Los gráficos de barras por sexo se rotulan como agregado 2002-2023.
+- Corregida la nota sobre el CIS 3436: existe («Tendencias de asociacionismo en España»).
+
 ### Pasos 7-10: análisis ampliado y web
 - `src/07_espana_detalle.py`: desafiliación, género y edad, generaciones, envejecimiento, tamaño del centro, clase (Oesch) y renta, actitudes, voto y modelo logístico. Ocho tablas `es_*.csv`.
 - `src/08_europa.py`: tasas por país y ronda, ranking 2023, mediana europea y brechas por país. Tablas `eu_*.csv` y gráfico `eu_ranking_2023.png`.

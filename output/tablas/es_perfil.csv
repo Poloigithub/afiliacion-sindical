@@ -1,0 +1,827 @@
+grupo,nivel,periodo,ronda,anio,variable,categoria,pct,ic_inf,ic_sup,n_validos,aviso,peso
+Afiliados,periodo,2002-2010,,,Sexo,Hombre,60.1701,55.8537,64.334,602,,pspwght
+Afiliados,periodo,2002-2010,,,Sexo,Mujer,39.8299,35.666,44.1463,602,,pspwght
+Afiliados,periodo,2002-2010,,,Edad,16-34,23.9992,20.4906,27.8978,602,,pspwght
+Afiliados,periodo,2002-2010,,,Edad,35-49,47.6409,43.3334,51.9838,602,,pspwght
+Afiliados,periodo,2002-2010,,,Edad,50-64,28.3599,24.6154,32.429,602,,pspwght
+Afiliados,periodo,2002-2010,,,Estudios,Secundarios,31.1665,27.2942,35.3213,602,,pspwght
+Afiliados,periodo,2002-2010,,,Estudios,Universitarios,40.0679,35.8981,44.3868,602,,pspwght
+Afiliados,periodo,2002-2010,,,Estudios,FP,14.2864,11.512,17.5965,602,,pspwght
+Afiliados,periodo,2002-2010,,,Estudios,Primarios,14.4791,11.6865,17.8044,602,,pspwght
+Afiliados,periodo,2002-2010,,,Sector,Privado,51.0195,44.495,57.5093,270,,pspwght
+Afiliados,periodo,2002-2010,,,Sector,Público,48.6528,42.1695,55.1818,270,,pspwght
+Afiliados,periodo,2002-2010,,,Sector,Otro,0.3277,0.046,2.2927,270,,pspwght
+Afiliados,periodo,2002-2010,,,Contrato,Temporal,14.069,11.1278,17.6333,506,,pspwght
+Afiliados,periodo,2002-2010,,,Contrato,Indefinido,84.9222,81.2735,87.9653,506,,pspwght
+Afiliados,periodo,2002-2010,,,Contrato,Sin contrato,1.0088,0.4107,2.4566,506,,pspwght
+Afiliados,periodo,2002-2010,,,Jornada,Completa,95.0572,92.767,96.6484,583,,pspwght
+Afiliados,periodo,2002-2010,,,Jornada,Parcial,4.9428,3.3516,7.233,583,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (cualificación),Trabajadores cualificados,46.52,42.1728,50.9207,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (cualificación),Trabajadores no cualificados,12.973,10.2975,16.2178,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (cualificación),Servicio alto (directivos y profesionales),21.8048,18.3943,25.649,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (cualificación),Servicio bajo (técnicos),18.7022,15.5151,22.3706,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Producción,26.8544,23.1419,30.9229,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Servicios,20.5601,17.2354,24.3376,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Administrativa,12.0784,9.4976,15.2425,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Sociocultural,24.8803,21.2776,28.8694,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Organizativa,9.2671,7.0183,12.1422,588,,pspwght
+Afiliados,periodo,2002-2010,,,Clase (tipo de trabajo),Técnica,6.3597,4.5292,8.8613,588,,pspwght
+Afiliados,periodo,2002-2010,,,Tamaño del centro,<10,17.0506,14.0186,20.5814,596,,pspwght
+Afiliados,periodo,2002-2010,,,Tamaño del centro,10-24,23.9519,20.4307,27.8674,596,,pspwght
+Afiliados,periodo,2002-2010,,,Tamaño del centro,25-99,28.3908,24.6281,32.4806,596,,pspwght
+Afiliados,periodo,2002-2010,,,Tamaño del centro,100-499,17.3991,14.3384,20.9533,596,,pspwght
+Afiliados,periodo,2002-2010,,,Tamaño del centro,500+,13.2077,10.5274,16.4449,596,,pspwght
+Afiliados,periodo,2014-2018,,,Sexo,Hombre,56.6918,51.7127,61.5393,407,,pspwght
+Afiliados,periodo,2014-2018,,,Sexo,Mujer,43.3082,38.4607,48.2873,407,,pspwght
+Afiliados,periodo,2014-2018,,,Edad,50-64,45.1251,40.2389,50.1071,407,,pspwght
+Afiliados,periodo,2014-2018,,,Edad,35-49,43.5513,38.6983,48.5312,407,,pspwght
+Afiliados,periodo,2014-2018,,,Edad,16-34,11.3236,8.539,14.8686,407,,pspwght
+Afiliados,periodo,2014-2018,,,Estudios,FP,24.1718,20.1733,28.6781,407,,pspwght
+Afiliados,periodo,2014-2018,,,Estudios,Secundarios,30.1193,25.7618,34.8677,407,,pspwght
+Afiliados,periodo,2014-2018,,,Estudios,Universitarios,40.0652,35.3033,45.0225,407,,pspwght
+Afiliados,periodo,2014-2018,,,Estudios,Primarios,5.6437,3.7506,8.4089,407,,pspwght
+Afiliados,periodo,2014-2018,,,Sector,Privado,50.6551,45.6729,55.6243,404,,pspwght
+Afiliados,periodo,2014-2018,,,Sector,Público,48.648,43.687,53.6357,404,,pspwght
+Afiliados,periodo,2014-2018,,,Sector,Otro,0.6969,0.224,2.1465,404,,pspwght
+Afiliados,periodo,2014-2018,,,Contrato,Indefinido,87.5781,83.9023,90.5095,404,,pspwght
+Afiliados,periodo,2014-2018,,,Contrato,Temporal,12.2147,9.3086,15.8693,404,,pspwght
+Afiliados,periodo,2014-2018,,,Contrato,Sin contrato,0.2072,0.031,1.3697,404,,pspwght
+Afiliados,periodo,2014-2018,,,Jornada,Completa,91.5535,88.2721,93.9794,388,,pspwght
+Afiliados,periodo,2014-2018,,,Jornada,Parcial,8.4465,6.0206,11.7279,388,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (cualificación),Servicio bajo (técnicos),13.1962,10.1597,16.9689,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (cualificación),Trabajadores cualificados,56.3098,51.286,61.2074,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (cualificación),Servicio alto (directivos y profesionales),26.0112,21.8574,30.6449,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (cualificación),Trabajadores no cualificados,4.4827,2.8191,7.0568,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Técnica,7.7158,5.4368,10.8405,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Producción,19.9537,16.2462,24.2623,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Sociocultural,20.6244,16.8613,24.9752,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Administrativa,13.7399,10.6406,17.5645,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Organizativa,10.8672,8.1216,14.3956,400,,pspwght
+Afiliados,periodo,2014-2018,,,Clase (tipo de trabajo),Servicios,27.0989,22.8771,31.7788,400,,pspwght
+Afiliados,periodo,2014-2018,,,Tamaño del centro,10-24,16.7857,13.3807,20.8486,404,,pspwght
+Afiliados,periodo,2014-2018,,,Tamaño del centro,100-499,19.641,15.9766,23.9068,404,,pspwght
+Afiliados,periodo,2014-2018,,,Tamaño del centro,500+,17.2227,13.7758,21.319,404,,pspwght
+Afiliados,periodo,2014-2018,,,Tamaño del centro,25-99,32.3816,27.8961,37.2162,404,,pspwght
+Afiliados,periodo,2014-2018,,,Tamaño del centro,<10,13.9689,10.8574,17.7941,404,,pspwght
+Afiliados,periodo,2020-2023,,,Sexo,Hombre,49.5223,43.9463,55.1103,325,,pspwght
+Afiliados,periodo,2020-2023,,,Sexo,Mujer,50.4777,44.8897,56.0537,325,,pspwght
+Afiliados,periodo,2020-2023,,,Edad,35-49,42.2098,36.792,47.8218,325,,pspwght
+Afiliados,periodo,2020-2023,,,Edad,50-64,47.9142,42.3628,53.5176,325,,pspwght
+Afiliados,periodo,2020-2023,,,Edad,16-34,9.876,7.008,13.7442,325,,pspwght
+Afiliados,periodo,2020-2023,,,Estudios,Universitarios,44.918,39.4277,50.5351,325,,pspwght
+Afiliados,periodo,2020-2023,,,Estudios,Primarios,6.8657,4.5295,10.2773,325,,pspwght
+Afiliados,periodo,2020-2023,,,Estudios,Secundarios,25.2887,20.7341,30.4593,325,,pspwght
+Afiliados,periodo,2020-2023,,,Estudios,FP,22.9275,18.5597,27.9703,325,,pspwght
+Afiliados,periodo,2020-2023,,,Sector,Público,50.2496,44.6385,55.8545,322,,pspwght
+Afiliados,periodo,2020-2023,,,Sector,Otro,1.1481,0.419,3.1063,322,,pspwght
+Afiliados,periodo,2020-2023,,,Sector,Privado,48.6023,43.014,54.2258,322,,pspwght
+Afiliados,periodo,2020-2023,,,Contrato,Indefinido,86.6016,82.2925,89.9897,322,,pspwght
+Afiliados,periodo,2020-2023,,,Contrato,Temporal,13.0161,9.6785,17.2843,322,,pspwght
+Afiliados,periodo,2020-2023,,,Contrato,Sin contrato,0.3823,0.0744,1.9388,322,,pspwght
+Afiliados,periodo,2020-2023,,,Jornada,Completa,90.0699,86.1264,92.9838,315,,pspwght
+Afiliados,periodo,2020-2023,,,Jornada,Parcial,9.9301,7.0162,13.8736,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (cualificación),Servicio bajo (técnicos),17.3288,13.4369,22.0607,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (cualificación),Trabajadores cualificados,39.1226,33.7274,44.7974,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (cualificación),Trabajadores no cualificados,9.6476,6.7789,13.5538,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (cualificación),Servicio alto (directivos y profesionales),33.901,28.7368,39.4791,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Organizativa,14.1521,10.6342,18.5917,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Servicios,22.7393,18.3245,27.8549,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Producción,13.1193,9.7363,17.4505,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Sociocultural,28.3157,23.4787,33.7102,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Técnica,8.762,6.0428,12.5414,315,,pspwght
+Afiliados,periodo,2020-2023,,,Clase (tipo de trabajo),Administrativa,12.9116,9.5567,17.2202,315,,pspwght
+Afiliados,periodo,2020-2023,,,Tamaño del centro,100-499,19.8801,15.7723,24.7435,323,,pspwght
+Afiliados,periodo,2020-2023,,,Tamaño del centro,<10,15.3732,11.7447,19.8704,323,,pspwght
+Afiliados,periodo,2020-2023,,,Tamaño del centro,500+,26.575,21.9129,31.8247,323,,pspwght
+Afiliados,periodo,2020-2023,,,Tamaño del centro,25-99,24.0641,19.591,29.1879,323,,pspwght
+Afiliados,periodo,2020-2023,,,Tamaño del centro,10-24,14.1075,10.6333,18.4821,323,,pspwght
+Afiliados,ronda,,1.0,2002.0,Sexo,Hombre,75.365,64.1126,83.9713,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Sexo,Mujer,24.635,16.0287,35.8874,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Edad,16-34,25.2218,16.5119,36.5166,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Edad,35-49,48.7006,37.3528,60.1841,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Edad,50-64,26.0775,17.2205,37.4301,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Estudios,Secundarios,34.3207,24.2644,46.0126,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Estudios,Universitarios,34.9638,24.8292,46.667,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Estudios,FP,13.8447,7.6205,23.8406,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Estudios,Primarios,16.8708,9.8731,27.3246,95,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Jornada,Completa,96.833,89.2893,99.1162,89,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Jornada,Parcial,3.167,0.8838,10.7107,89,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (cualificación),Trabajadores cualificados,50.2643,38.6558,61.8444,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (cualificación),Trabajadores no cualificados,11.3395,5.7775,21.0591,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (cualificación),Servicio alto (directivos y profesionales),22.3688,14.0779,33.6313,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (cualificación),Servicio bajo (técnicos),16.0274,9.1532,26.5552,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Producción,38.1016,27.4619,50.0209,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Servicios,15.3662,8.6612,25.7958,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Administrativa,8.136,3.6597,17.1144,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Sociocultural,18.6596,11.1549,29.5347,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Organizativa,13.8276,7.5352,24.0101,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Técnica,5.9091,2.3203,14.2396,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Tamaño del centro,<10,25.6334,16.7333,37.1549,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Tamaño del centro,10-24,14.8923,8.3106,25.2511,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Tamaño del centro,25-99,23.0344,14.6123,34.3576,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Tamaño del centro,100-499,15.1679,8.5136,25.5695,92,n<100,pspwght
+Afiliados,ronda,,1.0,2002.0,Tamaño del centro,500+,21.272,13.201,32.4337,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Sexo,Hombre,64.403,54.452,73.2481,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Sexo,Mujer,35.597,26.7519,45.548,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Edad,35-49,44.9459,35.3911,54.8887,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Edad,50-64,29.3967,21.2262,39.1493,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Edad,16-34,25.6574,17.9836,35.2004,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Estudios,Primarios,22.3164,15.152,31.6065,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Estudios,Universitarios,28.1623,20.1477,37.8537,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Estudios,Secundarios,32.7559,24.1982,42.6377,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Estudios,FP,16.7654,10.6114,25.4713,102,,pspwght
+Afiliados,ronda,,2.0,2004.0,Contrato,Temporal,12.3962,7.206,20.499,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Contrato,Indefinido,84.7891,76.2473,90.6363,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Contrato,Sin contrato,2.8147,0.9094,8.3746,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Jornada,Completa,94.6759,88.1546,97.7006,100,,pspwght
+Afiliados,ronda,,2.0,2004.0,Jornada,Parcial,5.3241,2.2994,11.8454,100,,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (cualificación),Trabajadores no cualificados,12.5967,7.168,21.198,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (cualificación),Servicio bajo (técnicos),15.7656,9.5736,24.8614,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (cualificación),Trabajadores cualificados,50.9775,40.641,61.231,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (cualificación),Servicio alto (directivos y profesionales),20.6602,13.4744,30.3346,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Producción,40.1922,30.5027,50.7136,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Organizativa,10.6557,5.7547,18.894,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Servicios,14.3994,8.5231,23.2953,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Administrativa,8.9827,4.5822,16.8622,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Sociocultural,15.3394,9.2439,24.3748,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Técnica,10.4307,5.5943,18.6233,92,n<100,pspwght
+Afiliados,ronda,,2.0,2004.0,Tamaño del centro,25-99,34.3358,25.5739,44.3122,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Tamaño del centro,10-24,19.6362,12.9035,28.7233,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Tamaño del centro,500+,9.6458,5.1906,17.23,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Tamaño del centro,100-499,22.273,15.0851,31.6107,101,,pspwght
+Afiliados,ronda,,2.0,2004.0,Tamaño del centro,<10,14.1093,8.5065,22.495,101,,pspwght
+Afiliados,ronda,,3.0,2006.0,Sexo,Hombre,57.7056,48.8809,66.0645,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Sexo,Mujer,42.2944,33.9355,51.1191,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Edad,35-49,46.0538,37.5069,54.8393,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Edad,50-64,27.3926,20.2926,35.8592,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Edad,16-34,26.5535,19.552,34.9724,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Estudios,Universitarios,44.721,36.2352,53.526,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Estudios,Primarios,13.2555,8.3672,20.3649,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Estudios,FP,16.7608,11.1946,24.3363,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Estudios,Secundarios,25.2627,18.4193,33.6013,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Contrato,Indefinido,85.4007,78.0996,90.5619,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Contrato,Temporal,13.8424,8.8328,21.0377,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Contrato,Sin contrato,0.7569,0.1273,4.3631,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Jornada,Completa,94.9608,89.5358,97.6472,133,,pspwght
+Afiliados,ronda,,3.0,2006.0,Jornada,Parcial,5.0392,2.3528,10.4642,133,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (cualificación),Servicio bajo (técnicos),23.1991,16.6263,31.392,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (cualificación),Trabajadores no cualificados,11.5774,7.0564,18.421,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (cualificación),Trabajadores cualificados,45.8468,37.3089,54.6357,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (cualificación),Servicio alto (directivos y profesionales),19.3767,13.3688,27.2357,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Organizativa,11.2149,6.7775,17.9968,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Producción,17.2649,11.6097,24.8989,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Sociocultural,28.0257,20.8536,36.5261,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Servicios,25.7021,18.8039,34.0689,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Administrativa,14.4572,9.324,21.7389,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Técnica,3.3352,1.3202,8.1709,134,,pspwght
+Afiliados,ronda,,3.0,2006.0,Tamaño del centro,<10,13.7996,8.7746,21.0384,132,,pspwght
+Afiliados,ronda,,3.0,2006.0,Tamaño del centro,10-24,22.4906,15.9824,30.6812,132,,pspwght
+Afiliados,ronda,,3.0,2006.0,Tamaño del centro,25-99,25.7435,18.8037,34.1667,132,,pspwght
+Afiliados,ronda,,3.0,2006.0,Tamaño del centro,100-499,20.5067,14.2909,28.5262,132,,pspwght
+Afiliados,ronda,,3.0,2006.0,Tamaño del centro,500+,17.4597,11.7422,25.1673,132,,pspwght
+Afiliados,ronda,,4.0,2008.0,Sexo,Hombre,53.9744,44.5887,63.0864,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Sexo,Mujer,46.0256,36.9136,55.4113,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Edad,16-34,23.0864,16.1396,31.8862,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Edad,50-64,30.1421,22.2842,39.3674,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Edad,35-49,46.7715,37.6241,56.1412,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Estudios,Primarios,7.6442,3.9612,14.2435,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Estudios,Universitarios,48.7705,39.5383,58.0874,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Estudios,Secundarios,28.7913,21.0885,37.9544,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Estudios,FP,14.7941,9.3079,22.7043,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Sector,Privado,51.4632,42.0989,60.7259,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Sector,Público,47.9305,38.6928,57.3121,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Sector,Otro,0.6063,0.0777,4.5652,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Contrato,Indefinido,82.4818,74.2224,88.5046,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Contrato,Sin contrato,0.9353,0.1662,5.0828,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Contrato,Temporal,16.5829,10.7372,24.7295,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Jornada,Completa,96.3416,90.5644,98.6348,129,,pspwght
+Afiliados,ronda,,4.0,2008.0,Jornada,Parcial,3.6584,1.3652,9.4356,129,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (cualificación),Trabajadores cualificados,40.4676,31.6447,49.9528,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (cualificación),Servicio bajo (técnicos),18.6891,12.4303,27.1232,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (cualificación),Trabajadores no cualificados,14.6394,9.1657,22.5698,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (cualificación),Servicio alto (directivos y profesionales),26.2039,18.793,35.2681,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Producción,28.3206,20.6425,37.5048,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Sociocultural,33.5528,25.3052,42.943,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Servicios,16.6059,10.7337,24.798,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Organizativa,5.4383,2.4851,11.4873,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Administrativa,10.1806,5.7605,17.367,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Técnica,5.902,2.7821,12.0855,138,,pspwght
+Afiliados,ronda,,4.0,2008.0,Tamaño del centro,10-24,30.2569,22.3862,39.487,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Tamaño del centro,25-99,29.8658,22.0389,39.0791,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Tamaño del centro,<10,13.7798,8.5108,21.5426,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Tamaño del centro,100-499,18.3247,12.1547,26.6757,139,,pspwght
+Afiliados,ronda,,4.0,2008.0,Tamaño del centro,500+,7.7728,4.0504,14.4027,139,,pspwght
+Afiliados,ronda,,5.0,2010.0,Sexo,Hombre,55.6493,46.7439,64.2058,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Sexo,Mujer,44.3507,35.7942,53.2561,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Edad,35-49,51.6178,42.7868,60.3488,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Edad,50-64,28.1574,20.9003,36.7633,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Edad,16-34,20.2248,14.0266,28.2615,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Estudios,Secundarios,36.6459,28.5818,45.5345,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Estudios,Universitarios,37.7299,29.5835,46.6339,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Estudios,FP,9.5144,5.4594,16.0692,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Estudios,Primarios,16.1099,10.6125,23.6998,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Sector,Público,49.5025,40.7328,58.3029,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Sector,Privado,50.4975,41.6971,59.2672,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Contrato,Indefinido,87.4118,80.3149,92.1987,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Contrato,Temporal,12.5882,7.8013,19.6851,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Jornada,Completa,92.8407,86.799,96.2372,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Jornada,Parcial,7.1593,3.7628,13.201,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (cualificación),Trabajadores no cualificados,13.9229,8.8528,21.2207,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (cualificación),Trabajadores cualificados,48.56,39.8225,57.3864,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (cualificación),Servicio alto (directivos y profesionales),19.5714,13.4766,27.5451,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (cualificación),Servicio bajo (técnicos),17.9457,12.1205,25.7501,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Servicios,27.7971,20.581,36.3841,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Administrativa,16.7891,11.1674,24.4615,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Organizativa,7.4632,3.9757,13.5771,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Técnica,7.5987,4.0714,13.7442,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Sociocultural,22.4552,15.9244,30.6869,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Producción,17.8967,12.0799,25.6957,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Tamaño del centro,500+,12.1034,7.4241,19.1227,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Tamaño del centro,25-99,28.7581,21.4337,37.3941,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Tamaño del centro,10-24,27.8046,20.5877,36.392,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Tamaño del centro,<10,20.3524,14.1343,28.401,132,,pspwght
+Afiliados,ronda,,5.0,2010.0,Tamaño del centro,100-499,10.9816,6.562,17.8104,132,,pspwght
+Afiliados,ronda,,7.0,2014.0,Sexo,Hombre,63.5707,55.1983,71.1949,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Sexo,Mujer,36.4293,28.8051,44.8017,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Edad,50-64,47.3878,39.1696,55.7499,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Edad,35-49,41.2018,33.2691,49.6195,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Edad,16-34,11.4104,7.0895,17.8587,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Estudios,FP,29.7238,22.6741,37.8912,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Estudios,Secundarios,23.8907,17.4944,31.7263,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Estudios,Universitarios,38.5707,30.7982,46.9732,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Estudios,Primarios,7.8149,4.3723,13.583,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Sector,Privado,50.8657,42.5419,59.1418,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Sector,Público,49.1343,40.8582,57.4581,141,,pspwght
+Afiliados,ronda,,7.0,2014.0,Contrato,Indefinido,90.3963,84.2128,94.3212,139,,pspwght
+Afiliados,ronda,,7.0,2014.0,Contrato,Temporal,9.6037,5.6788,15.7872,139,,pspwght
+Afiliados,ronda,,7.0,2014.0,Jornada,Completa,90.3686,84.0201,94.3642,133,,pspwght
+Afiliados,ronda,,7.0,2014.0,Jornada,Parcial,9.6314,5.6358,15.9799,133,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (cualificación),Servicio bajo (técnicos),19.1956,13.4331,26.6685,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (cualificación),Trabajadores cualificados,55.3298,46.8969,63.4668,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (cualificación),Servicio alto (directivos y profesionales),21.4428,15.3512,29.12,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (cualificación),Trabajadores no cualificados,4.0318,1.7908,8.8252,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Técnica,10.3094,6.2262,16.5964,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Producción,20.3167,14.3862,27.8954,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Sociocultural,16.5226,11.1945,23.7095,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Administrativa,11.5288,7.1694,18.0244,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Organizativa,13.8064,8.9761,20.6463,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Servicios,27.5161,20.673,35.6077,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Tamaño del centro,10-24,24.3699,17.893,32.2699,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Tamaño del centro,100-499,17.6016,12.0922,24.9099,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Tamaño del centro,500+,16.4244,11.1134,23.5997,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Tamaño del centro,25-99,29.7563,22.68,37.9566,140,,pspwght
+Afiliados,ronda,,7.0,2014.0,Tamaño del centro,<10,11.8478,7.4191,18.3948,140,,pspwght
+Afiliados,ronda,,8.0,2016.0,Sexo,Hombre,51.968,43.4502,60.3729,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Sexo,Mujer,48.032,39.6271,56.5498,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Edad,50-64,45.0774,36.7908,53.6463,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Edad,35-49,46.8414,38.4807,55.3833,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Edad,16-34,8.0812,4.5138,14.0532,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Estudios,Secundarios,32.4047,24.9673,40.8515,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Estudios,Universitarios,37.7761,29.9084,46.3449,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Estudios,FP,21.8126,15.5806,29.6615,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Estudios,Primarios,8.0066,4.4596,13.9623,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Sector,Privado,48.6915,40.2337,57.2248,134,,pspwght
+Afiliados,ronda,,8.0,2016.0,Sector,Público,49.1979,40.7238,57.7184,134,,pspwght
+Afiliados,ronda,,8.0,2016.0,Sector,Otro,2.1106,0.6865,6.3017,134,,pspwght
+Afiliados,ronda,,8.0,2016.0,Contrato,Indefinido,88.5379,81.9256,92.9397,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Contrato,Temporal,10.8387,6.5787,17.3451,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Contrato,Sin contrato,0.6233,0.0947,3.9843,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Jornada,Completa,93.833,88.1279,96.8932,128,,pspwght
+Afiliados,ronda,,8.0,2016.0,Jornada,Parcial,6.167,3.1068,11.8721,128,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (cualificación),Trabajadores cualificados,59.1043,50.4477,67.231,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (cualificación),Servicio alto (directivos y profesionales),22.4581,16.0954,30.424,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (cualificación),Servicio bajo (técnicos),15.3869,10.1568,22.6319,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (cualificación),Trabajadores no cualificados,3.0507,1.1806,7.6536,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Producción,16.6277,11.1732,24.0248,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Administrativa,14.9229,9.7799,22.1077,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Servicios,30.6043,23.2865,39.0512,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Organizativa,12.6428,7.9572,19.503,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Técnica,9.112,5.2503,15.3537,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Sociocultural,16.0902,10.7314,23.423,133,,pspwght
+Afiliados,ronda,,8.0,2016.0,Tamaño del centro,100-499,23.2772,16.8458,31.2414,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Tamaño del centro,25-99,27.6205,20.663,35.8616,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Tamaño del centro,500+,15.028,9.8966,22.1654,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Tamaño del centro,10-24,13.6545,8.7892,20.6047,135,,pspwght
+Afiliados,ronda,,8.0,2016.0,Tamaño del centro,<10,20.4198,14.3888,28.1476,135,,pspwght
+Afiliados,ronda,,9.0,2018.0,Sexo,Mujer,45.8581,37.2602,54.7099,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Sexo,Hombre,54.1419,45.2901,62.7398,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Edad,35-49,42.7127,34.2727,51.5995,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Edad,50-64,42.7506,34.3085,51.6372,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Edad,16-34,14.5367,9.3577,21.8898,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Estudios,Secundarios,34.4592,26.6015,43.2696,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Estudios,Universitarios,43.9998,35.4911,52.8764,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Estudios,FP,20.6318,14.3903,28.6738,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Estudios,Primarios,0.9092,0.1721,4.6559,131,,pspwght
+Afiliados,ronda,,9.0,2018.0,Sector,Privado,52.447,43.5575,61.1841,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Sector,Público,47.553,38.8159,56.4425,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Contrato,Indefinido,83.5994,75.971,89.1518,130,,pspwght
+Afiliados,ronda,,9.0,2018.0,Contrato,Temporal,16.4006,10.8482,24.029,130,,pspwght
+Afiliados,ronda,,9.0,2018.0,Jornada,Completa,90.5228,83.8918,94.5998,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Jornada,Parcial,9.4772,5.4002,16.1082,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (cualificación),Trabajadores cualificados,54.4921,45.499,63.2014,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (cualificación),Servicio alto (directivos y profesionales),34.6691,26.6816,43.6252,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (cualificación),Trabajadores no cualificados,6.4546,3.2515,12.4084,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (cualificación),Servicio bajo (técnicos),4.3841,1.9114,9.7384,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Servicios,23.0215,16.3438,31.4035,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Técnica,3.4422,1.3546,8.4707,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Administrativa,14.9312,9.6088,22.4687,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Sociocultural,29.7867,22.2726,38.5776,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Producción,22.994,16.3202,31.3738,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Organizativa,5.8244,2.8298,11.6096,127,,pspwght
+Afiliados,ronda,,9.0,2018.0,Tamaño del centro,<10,9.5917,5.5043,16.1941,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Tamaño del centro,25-99,40.1266,31.7815,49.0861,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Tamaño del centro,500+,20.3492,14.1101,28.4339,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Tamaño del centro,10-24,11.8498,7.2133,18.861,129,,pspwght
+Afiliados,ronda,,9.0,2018.0,Tamaño del centro,100-499,18.0827,12.2141,25.9379,129,,pspwght
+Afiliados,ronda,,10.0,2020.0,Sexo,Hombre,51.9939,44.7201,59.1841,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Sexo,Mujer,48.0061,40.8159,55.2799,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Edad,35-49,41.3269,34.3783,48.6389,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Edad,50-64,49.2095,41.9893,56.4628,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Edad,16-34,9.4636,5.9916,14.6344,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Estudios,Universitarios,43.4814,36.4408,50.7951,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Estudios,Primarios,8.3219,5.1027,13.2878,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Estudios,Secundarios,27.6833,21.6573,34.6446,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Estudios,FP,20.5134,15.2535,27.0089,193,,pspwght
+Afiliados,ronda,,10.0,2020.0,Sector,Público,50.3366,43.0353,57.6235,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Sector,Otro,1.9518,0.712,5.2368,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Sector,Privado,47.7116,40.4736,55.0471,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Contrato,Indefinido,84.2623,78.1698,88.896,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Contrato,Temporal,15.0876,10.5558,21.1059,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Contrato,Sin contrato,0.6501,0.1263,3.2751,190,,pspwght
+Afiliados,ronda,,10.0,2020.0,Jornada,Completa,89.2907,83.7855,93.0812,185,,pspwght
+Afiliados,ronda,,10.0,2020.0,Jornada,Parcial,10.7093,6.9188,16.2145,185,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (cualificación),Servicio bajo (técnicos),14.7973,10.2413,20.9079,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (cualificación),Trabajadores cualificados,43.4743,36.2506,50.9861,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (cualificación),Trabajadores no cualificados,9.8959,6.2567,15.3062,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (cualificación),Servicio alto (directivos y profesionales),31.8325,25.3,39.1674,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Organizativa,12.2656,8.1535,18.0442,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Servicios,23.945,18.1529,30.8877,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Producción,16.9674,12.0718,23.3219,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Sociocultural,25.0217,19.1133,32.0331,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Técnica,9.3426,5.8235,14.6572,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Administrativa,12.4578,8.31,18.2636,183,,pspwght
+Afiliados,ronda,,10.0,2020.0,Tamaño del centro,100-499,22.1182,16.6531,28.758,192,,pspwght
+Afiliados,ronda,,10.0,2020.0,Tamaño del centro,<10,16.4007,11.6878,22.5291,192,,pspwght
+Afiliados,ronda,,10.0,2020.0,Tamaño del centro,500+,28.664,22.535,35.6919,192,,pspwght
+Afiliados,ronda,,10.0,2020.0,Tamaño del centro,25-99,20.7801,15.4748,27.3165,192,,pspwght
+Afiliados,ronda,,10.0,2020.0,Tamaño del centro,10-24,12.037,8.0467,17.6267,192,,pspwght
+Afiliados,ronda,,11.0,2023.0,Sexo,Hombre,45.9376,37.4485,54.6693,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Sexo,Mujer,54.0624,45.3307,62.5515,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Edad,50-64,46.0356,37.5422,54.7656,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Edad,35-49,43.4904,35.118,52.2515,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Edad,16-34,10.474,6.2335,17.0739,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Estudios,Universitarios,47.0018,38.4683,55.7142,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Estudios,FP,26.429,19.4821,34.7829,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Estudios,Secundarios,21.8156,15.4724,29.8411,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Estudios,Primarios,4.7537,2.1879,10.0205,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Sector,Público,50.1254,41.4836,58.7597,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Sector,Privado,49.8746,41.2403,58.5164,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Contrato,Indefinido,89.9413,83.4178,94.0805,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Contrato,Temporal,10.0587,5.9195,16.5822,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Jornada,Completa,91.1828,84.8458,95.0252,130,,pspwght
+Afiliados,ronda,,11.0,2023.0,Jornada,Parcial,8.8172,4.9748,15.1542,130,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (cualificación),Trabajadores cualificados,33.128,25.4845,41.7785,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (cualificación),Servicio bajo (técnicos),20.816,14.6192,28.7549,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (cualificación),Servicio alto (directivos y profesionales),36.7504,28.8072,45.4845,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (cualificación),Trabajadores no cualificados,9.3056,5.3564,15.684,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Servicios,21.0784,14.8426,29.0406,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Técnica,7.9622,4.3747,14.059,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Sociocultural,32.8534,25.2348,41.4955,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Organizativa,16.7508,11.2159,24.2705,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Administrativa,13.5368,8.6153,20.6349,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Producción,7.8184,4.2716,13.8831,132,,pspwght
+Afiliados,ronda,,11.0,2023.0,Tamaño del centro,25-99,28.8262,21.5827,37.343,131,,pspwght
+Afiliados,ronda,,11.0,2023.0,Tamaño del centro,500+,23.5458,16.9411,31.7414,131,,pspwght
+Afiliados,ronda,,11.0,2023.0,Tamaño del centro,10-24,17.1099,11.4941,24.7037,131,,pspwght
+Afiliados,ronda,,11.0,2023.0,Tamaño del centro,100-499,16.6347,11.1031,24.1728,131,,pspwght
+Afiliados,ronda,,11.0,2023.0,Tamaño del centro,<10,13.8834,8.876,21.0628,131,,pspwght
+Afiliados,periodo,2002-2010,,,Edad media,Años,42.538,,,602,,pspwght
+Afiliados,periodo,2014-2018,,,Edad media,Años,46.7719,,,407,,pspwght
+Afiliados,periodo,2020-2023,,,Edad media,Años,48.2691,,,325,,pspwght
+Afiliados,ronda,,1.0,2002.0,Edad media,Años,41.7093,,,95,,pspwght
+Afiliados,ronda,,2.0,2004.0,Edad media,Años,42.6852,,,102,,pspwght
+Afiliados,ronda,,3.0,2006.0,Edad media,Años,41.4623,,,134,,pspwght
+Afiliados,ronda,,4.0,2008.0,Edad media,Años,43.2494,,,139,,pspwght
+Afiliados,ronda,,5.0,2010.0,Edad media,Años,43.3252,,,132,,pspwght
+Afiliados,ronda,,7.0,2014.0,Edad media,Años,46.9859,,,141,,pspwght
+Afiliados,ronda,,8.0,2016.0,Edad media,Años,47.076,,,135,,pspwght
+Afiliados,ronda,,9.0,2018.0,Edad media,Años,46.2327,,,131,,pspwght
+Afiliados,ronda,,10.0,2020.0,Edad media,Años,48.5779,,,193,,pspwght
+Afiliados,ronda,,11.0,2023.0,Edad media,Años,47.8212,,,132,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Sexo,Hombre,55.6241,53.9145,57.3204,3901,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Sexo,Mujer,44.3759,42.6796,46.0855,3901,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Edad,35-49,40.3071,38.6371,41.9998,3901,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Edad,16-34,41.7371,40.0566,43.4371,3901,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Edad,50-64,17.9558,16.6773,19.3096,3901,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Estudios,Secundarios,34.5693,32.9573,36.2175,3890,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Estudios,Universitarios,33.8864,32.283,35.5277,3890,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Estudios,FP,15.1803,13.9907,16.4517,3890,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Estudios,Primarios,16.364,15.135,17.6721,3890,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Sector,Privado,73.6522,71.3279,75.8518,1778,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Sector,Público,24.4893,22.3482,26.7648,1778,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Sector,Otro,1.8585,1.2806,2.6901,1778,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Contrato,Indefinido,71.0032,69.3072,72.6424,3283,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Contrato,Sin contrato,4.6857,3.9679,5.5259,3283,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Contrato,Temporal,24.3111,22.7691,25.9224,3283,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Jornada,Completa,91.3197,90.2872,92.2519,3763,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Jornada,Parcial,8.6803,7.7481,9.7128,3763,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (cualificación),Trabajadores cualificados,50.6186,48.8788,52.3569,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (cualificación),Trabajadores no cualificados,15.4869,14.2695,16.7877,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (cualificación),Servicio bajo (técnicos),15.5629,14.343,16.8661,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (cualificación),Servicio alto (directivos y profesionales),18.3316,17.0235,19.7163,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Producción,28.357,26.8152,29.9512,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Servicios,25.4646,23.9786,27.01,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Organizativa,11.6318,10.5621,12.7944,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Administrativa,12.2838,11.1868,13.4722,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Sociocultural,15.9856,14.7514,17.3021,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Clase (tipo de trabajo),Técnica,6.2771,5.4847,7.1753,3795,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Tamaño del centro,<10,35.3645,33.7249,37.0393,3802,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Tamaño del centro,25-99,21.5811,20.189,23.0415,3802,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Tamaño del centro,100-499,10.3446,9.3356,11.4488,3802,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Tamaño del centro,10-24,25.2643,23.7876,26.8004,3802,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Tamaño del centro,500+,7.4455,6.5853,8.4079,3802,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Sexo,Mujer,47.6529,45.5231,49.7913,2194,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Sexo,Hombre,52.3471,50.2087,54.4769,2194,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Edad,16-34,25.5123,23.6937,27.4202,2194,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Edad,50-64,29.8462,27.9275,31.8386,2194,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Edad,35-49,44.6415,42.5271,46.7755,2194,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Estudios,Universitarios,37.8485,35.7967,39.9446,2191,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Estudios,FP,22.7301,20.9873,24.5726,2191,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Estudios,Secundarios,31.5144,29.5615,33.5349,2191,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Estudios,Primarios,7.907,6.8276,9.1404,2191,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Sector,Privado,71.8873,69.9213,73.773,2184,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Sector,Público,25.0558,23.245,26.9581,2184,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Sector,Otro,3.0569,2.4007,3.8853,2184,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Contrato,Indefinido,73.5911,71.658,75.4376,2181,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Contrato,Temporal,24.0858,22.3002,25.9666,2181,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Contrato,Sin contrato,2.3231,1.7592,3.0621,2181,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Jornada,Completa,86.5196,84.9654,87.9359,2122,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Jornada,Parcial,13.4804,12.0641,15.0346,2122,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (cualificación),Servicio alto (directivos y profesionales),27.003,25.1337,28.9576,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (cualificación),Servicio bajo (técnicos),15.3156,13.828,16.9318,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (cualificación),Trabajadores cualificados,46.7946,44.6523,48.9489,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (cualificación),Trabajadores no cualificados,10.8867,9.6162,12.3022,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Organizativa,16.748,15.2007,18.4184,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Técnica,9.4548,8.268,10.7919,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Sociocultural,16.1159,14.5945,17.763,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Producción,21.4611,19.7456,23.2824,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Servicios,27.115,25.243,29.0719,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Clase (tipo de trabajo),Administrativa,9.1053,7.9401,10.422,2160,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Tamaño del centro,10-24,18.7777,17.1558,20.515,2167,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Tamaño del centro,25-99,25.0461,23.2293,26.9551,2167,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Tamaño del centro,100-499,14.2401,12.8027,15.8097,2167,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Tamaño del centro,500+,10.2916,9.0569,11.6731,2167,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Tamaño del centro,<10,31.6444,29.679,33.6777,2167,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Sexo,Hombre,50.1753,47.6966,52.6532,1692,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Sexo,Mujer,49.8247,47.3468,52.3034,1692,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Edad,50-64,34.6504,32.3292,37.0471,1692,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Edad,35-49,41.7174,39.2936,44.182,1692,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Edad,16-34,23.6321,21.5902,25.8036,1692,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Estudios,Secundarios,28.6673,26.4763,30.9632,1690,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Estudios,Universitarios,41.3784,38.9568,43.8424,1690,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Estudios,Primarios,7.0491,5.8808,8.4287,1690,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Estudios,FP,22.9053,20.8867,25.0572,1690,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Sector,Privado,71.6629,69.369,73.8497,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Sector,Público,25.5261,23.4187,27.7544,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Sector,Otro,2.811,2.0979,3.7573,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Contrato,Temporal,16.4559,14.6941,18.3835,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Contrato,Indefinido,81.9069,79.9131,83.743,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Contrato,Sin contrato,1.6372,1.1147,2.3986,1683,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Jornada,Completa,86.2345,84.4136,87.8732,1652,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Jornada,Parcial,13.7655,12.1268,15.5864,1652,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (cualificación),Trabajadores cualificados,43.4398,40.9542,45.9588,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (cualificación),Servicio bajo (técnicos),14.8188,13.1127,16.7043,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (cualificación),Servicio alto (directivos y profesionales),30.8149,28.5324,33.1952,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (cualificación),Trabajadores no cualificados,10.9264,9.448,12.604,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Producción,18.6324,16.7451,20.6796,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Organizativa,14.7088,13.0085,16.5891,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Servicios,24.305,22.2042,26.5368,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Administrativa,11.4288,9.9179,13.1362,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Técnica,11.4242,9.9137,13.1314,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Clase (tipo de trabajo),Sociocultural,19.5007,17.5768,21.5801,1632,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Tamaño del centro,10-24,19.7571,17.8481,21.816,1677,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Tamaño del centro,100-499,16.2198,14.4662,18.1409,1677,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Tamaño del centro,500+,13.4903,11.8774,15.2842,1677,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Tamaño del centro,25-99,22.0454,20.0494,24.1799,1677,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Tamaño del centro,<10,28.4875,26.2928,30.7888,1677,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Sexo,Hombre,61.0894,56.395,65.5869,601,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Sexo,Mujer,38.9106,34.4131,43.605,601,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Edad,35-49,37.6845,33.2255,42.3623,601,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Edad,16-34,45.8737,41.214,50.6066,601,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Edad,50-64,16.4418,13.234,20.2458,601,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Estudios,Secundarios,38.3924,33.9216,43.0683,600,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Estudios,Universitarios,30.044,25.9068,34.534,600,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Estudios,FP,14.6017,11.58,18.249,600,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Estudios,Primarios,16.9619,13.7136,20.7943,600,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Jornada,Completa,91.4633,88.2943,93.8343,552,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Jornada,Parcial,8.5367,6.1657,11.7057,552,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (cualificación),Trabajadores cualificados,50.7518,45.9932,55.4969,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (cualificación),Trabajadores no cualificados,17.5005,14.1707,21.4176,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (cualificación),Servicio bajo (técnicos),14.306,11.2849,17.972,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (cualificación),Servicio alto (directivos y profesionales),17.4417,14.1171,21.3545,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Producción,38.453,33.9322,43.1824,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Servicios,21.4204,17.7705,25.5867,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Organizativa,13.0606,10.1742,16.6145,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Administrativa,8.3789,6.0947,11.4152,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Sociocultural,14.6289,11.5743,18.3225,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Clase (tipo de trabajo),Técnica,4.0582,2.5524,6.394,591,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Tamaño del centro,<10,39.148,34.5705,43.9247,574,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Tamaño del centro,25-99,18.9948,15.5106,23.0481,574,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Tamaño del centro,100-499,9.5453,7.0771,12.7561,574,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Tamaño del centro,10-24,21.8109,18.1048,26.0345,574,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Tamaño del centro,500+,10.501,7.9042,13.8229,574,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Sexo,Mujer,43.889,40.1448,47.704,696,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Sexo,Hombre,56.111,52.296,59.8552,696,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Edad,35-49,39.3962,35.7358,43.1796,696,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Edad,16-34,45.043,41.2824,48.8611,696,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Edad,50-64,15.5608,12.9927,18.5285,696,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Estudios,Secundarios,32.1974,28.7324,35.87,689,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Estudios,FP,15.5292,12.9576,18.5026,689,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Estudios,Primarios,22.7357,19.6908,26.0986,689,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Estudios,Universitarios,29.5376,26.1717,33.1421,689,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Contrato,Indefinido,72.3641,68.8157,75.6516,692,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Contrato,Sin contrato,5.2889,3.8206,7.2789,692,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Contrato,Temporal,22.3469,19.3226,25.6939,692,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Jornada,Completa,90.7579,88.2852,92.7515,687,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Jornada,Parcial,9.2421,7.2485,11.7148,687,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (cualificación),Trabajadores cualificados,41.7164,37.8054,45.7345,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (cualificación),Servicio bajo (técnicos),20.9638,17.8736,24.4293,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (cualificación),Trabajadores no cualificados,14.7622,12.1291,17.8508,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (cualificación),Servicio alto (directivos y profesionales),22.5576,19.3701,26.0998,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Servicios,23.7833,20.5257,27.3798,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Organizativa,20.8899,17.8044,24.3517,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Producción,27.0511,23.625,30.7738,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Técnica,7.2763,5.446,9.6588,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Sociocultural,15.3552,12.6721,18.4862,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Clase (tipo de trabajo),Administrativa,5.6443,4.0536,7.8083,622,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Tamaño del centro,<10,36.0515,32.425,39.8445,677,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Tamaño del centro,100-499,11.7927,9.519,14.5223,677,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Tamaño del centro,10-24,23.598,20.472,27.0391,677,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Tamaño del centro,25-99,22.6912,19.6149,26.0935,677,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Tamaño del centro,500+,5.8665,4.2957,7.964,677,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Sexo,Hombre,56.0469,52.493,59.5399,820,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Sexo,Mujer,43.9531,40.4601,47.507,820,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Edad,35-49,39.2696,35.8566,42.7908,820,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Edad,16-34,42.6794,39.2049,46.2276,820,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Edad,50-64,18.051,15.477,20.947,820,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Estudios,Universitarios,33.8368,30.5637,37.2722,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Estudios,Secundarios,31.9123,28.6984,35.3079,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Estudios,FP,17.3088,14.7868,20.1593,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Estudios,Primarios,16.9421,14.4444,19.7718,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Contrato,Indefinido,67.4455,64.017,70.6968,814,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Contrato,Temporal,26.991,23.9427,30.2729,814,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Contrato,Sin contrato,5.5635,4.1404,7.4378,814,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Jornada,Completa,91.2564,88.9901,93.0925,793,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Jornada,Parcial,8.7436,6.9075,11.0099,793,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (cualificación),Servicio bajo (técnicos),13.9774,11.6868,16.6324,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (cualificación),Trabajadores cualificados,57.4872,53.9333,60.9654,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (cualificación),Trabajadores no cualificados,12.8236,10.6263,15.3969,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (cualificación),Servicio alto (directivos y profesionales),15.7118,13.2913,18.4791,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Organizativa,8.6374,6.8379,10.8554,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Administrativa,15.6294,13.2148,18.3916,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Producción,27.8205,24.7438,31.1216,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Servicios,26.8609,23.8235,30.1323,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Sociocultural,15.2586,12.871,17.9977,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Clase (tipo de trabajo),Técnica,5.7931,4.3403,7.6931,817,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Tamaño del centro,10-24,22.1653,19.3167,25.3022,798,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Tamaño del centro,<10,33.8281,30.5058,37.3179,798,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Tamaño del centro,100-499,11.3148,9.2266,13.8038,798,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Tamaño del centro,25-99,23.8155,20.8826,27.0197,798,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Tamaño del centro,500+,8.8763,7.0315,11.1472,798,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Sexo,Hombre,54.5895,51.1678,57.9684,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Sexo,Mujer,45.4105,42.0316,48.8322,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Edad,16-34,41.5564,38.2299,44.9616,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Edad,50-64,18.2889,15.7926,21.0809,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Edad,35-49,40.1548,36.8526,43.5488,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Estudios,Secundarios,34.4716,31.2975,37.7906,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Estudios,Universitarios,38.6067,35.3346,41.985,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Estudios,FP,13.9576,11.7531,16.4983,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Estudios,Primarios,12.9641,10.8363,15.4373,1070,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Sector,Privado,75.7334,72.6759,78.5497,1066,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Sector,Público,22.3037,19.5811,25.2859,1066,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Sector,Otro,1.9629,1.2121,3.1639,1066,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Contrato,Temporal,24.4724,21.6451,27.5391,1065,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Contrato,Indefinido,70.2937,67.0672,73.3297,1065,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Contrato,Sin contrato,5.234,3.9042,6.9837,1065,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Jornada,Completa,92.6693,90.6242,94.2964,1024,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Jornada,Parcial,7.3307,5.7036,9.3758,1024,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (cualificación),Trabajadores no cualificados,16.9134,14.482,19.6593,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (cualificación),Trabajadores cualificados,50.3644,46.9164,53.809,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (cualificación),Servicio alto (directivos y profesionales),18.0947,15.5884,20.9041,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (cualificación),Servicio bajo (técnicos),14.6274,12.3539,17.237,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Producción,27.6274,24.6498,30.8176,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Sociocultural,16.5735,14.1643,19.3002,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Administrativa,13.7186,11.5133,16.2686,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Técnica,7.2474,5.6519,9.2491,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Servicios,25.9319,23.0232,29.0692,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Clase (tipo de trabajo),Organizativa,8.9013,7.124,11.069,1052,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Tamaño del centro,10-24,30.2441,27.1725,33.5032,1049,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Tamaño del centro,<10,35.6821,32.4493,39.0508,1049,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Tamaño del centro,25-99,20.4442,17.8028,23.366,1049,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Tamaño del centro,100-499,9.4413,7.6104,11.6572,1049,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Tamaño del centro,500+,4.1883,3.0087,5.8026,1049,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Sexo,Mujer,48.5151,44.7359,52.3113,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Sexo,Hombre,51.4849,47.6887,55.2641,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Edad,35-49,44.9774,41.236,48.7766,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Edad,50-64,20.9867,18.0627,24.244,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Edad,16-34,34.0358,30.5354,37.7197,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Estudios,Universitarios,33.901,30.4047,37.5822,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Estudios,Secundarios,36.74,33.1617,40.4706,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Estudios,FP,14.8455,12.3453,17.7496,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Estudios,Primarios,14.5135,12.04,17.3946,714,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Sector,Público,28.0052,24.7215,31.5424,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Sector,Privado,70.3041,66.7172,73.6571,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Sector,Otro,1.6906,0.9516,2.9862,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Contrato,Indefinido,74.9652,71.5304,78.1125,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Contrato,Temporal,22.8392,19.8058,26.1856,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Contrato,Sin contrato,2.1955,1.3252,3.6166,712,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Jornada,Completa,89.7275,87.1745,91.82,707,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Jornada,Parcial,10.2725,8.18,12.8255,707,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (cualificación),Trabajadores cualificados,50.5548,46.7603,54.343,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (cualificación),Trabajadores no cualificados,15.2117,12.6811,18.1425,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (cualificación),Servicio alto (directivos y profesionales),18.9008,16.1053,22.0539,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (cualificación),Servicio bajo (técnicos),15.3327,12.7925,18.2715,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Administrativa,15.2539,12.7199,18.1875,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Producción,22.4284,19.4199,25.7539,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Servicios,28.0843,24.8,31.6206,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Sociocultural,17.6387,14.9285,20.7211,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Organizativa,10.2041,8.1261,12.7397,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Clase (tipo de trabajo),Técnica,6.3907,4.7699,8.5131,713,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Tamaño del centro,10-24,25.3791,22.1973,28.8478,704,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Tamaño del centro,25-99,21.9584,18.9574,25.2862,704,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Tamaño del centro,500+,9.9502,7.8866,12.4806,704,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Tamaño del centro,<10,32.7504,29.2669,36.4349,704,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Tamaño del centro,100-499,9.9619,7.8971,12.4934,704,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Sexo,Mujer,47.8952,44.2161,51.5974,725,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Sexo,Hombre,52.1048,48.4026,55.7839,725,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Edad,16-34,27.0986,23.9376,30.5097,725,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Edad,50-64,27.7413,24.5529,31.1727,725,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Edad,35-49,45.1601,41.5098,48.8631,725,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Estudios,Universitarios,37.8025,34.2837,41.4546,724,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Estudios,FP,22.0331,19.118,25.254,724,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Estudios,Secundarios,31.8247,28.479,35.3691,724,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Estudios,Primarios,8.3397,6.5107,10.6241,724,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Sector,Privado,69.3193,65.8001,72.627,723,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Sector,Público,27.7712,24.5771,31.2085,723,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Sector,Otro,2.9095,1.8974,4.4372,723,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Contrato,Indefinido,71.9525,68.4969,75.1665,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Contrato,Temporal,25.4568,22.3574,28.8263,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Contrato,Sin contrato,2.5907,1.6446,4.0587,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Jornada,Completa,85.0331,82.1434,87.5262,699,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Jornada,Parcial,14.9669,12.4738,17.8566,699,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (cualificación),Servicio alto (directivos y profesionales),27.8845,24.673,31.3401,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (cualificación),Servicio bajo (técnicos),17.5002,14.8512,20.5079,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (cualificación),Trabajadores cualificados,44.5935,40.9307,48.3161,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (cualificación),Trabajadores no cualificados,10.0218,8.0007,12.4841,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Organizativa,18.9183,16.1752,22.0043,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Técnica,8.7078,6.8288,11.0425,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Sociocultural,17.7586,15.092,20.7811,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Producción,19.0008,16.2525,22.0913,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Servicios,26.3759,23.2301,29.7825,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Clase (tipo de trabajo),Administrativa,9.2386,7.3006,11.6264,717,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Tamaño del centro,10-24,20.7115,17.8624,23.883,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Tamaño del centro,25-99,24.3259,21.2814,27.6529,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Tamaño del centro,100-499,13.231,10.9118,15.9548,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Tamaño del centro,500+,9.4252,7.4697,11.8273,719,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Tamaño del centro,<10,32.3064,28.9335,35.874,719,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Sexo,Mujer,48.767,45.1957,52.3509,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Sexo,Hombre,51.233,47.6491,54.8043,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Edad,35-49,44.6367,41.106,48.2223,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Edad,16-34,24.2592,21.3202,27.4619,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Edad,50-64,31.1041,27.8862,34.5156,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Estudios,Universitarios,37.9986,34.5855,41.5347,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Estudios,Primarios,7.7464,6.0373,9.8885,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Estudios,FP,23.5506,20.6461,26.7261,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Estudios,Secundarios,30.7043,27.5002,34.1061,774,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Sector,Privado,72.6955,69.3771,75.7798,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Sector,Público,24.0424,21.1047,27.2479,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Sector,Otro,3.2621,2.2049,4.8013,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Contrato,Indefinido,73.0244,69.7164,76.095,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Contrato,Temporal,24.89,21.912,28.127,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Contrato,Sin contrato,2.0855,1.2771,3.3881,769,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Jornada,Completa,86.8356,84.1737,89.1077,749,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Jornada,Parcial,13.1644,10.8923,15.8263,749,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (cualificación),Servicio bajo (técnicos),17.9702,15.3693,20.9024,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (cualificación),Trabajadores cualificados,48.0842,44.5004,51.6879,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (cualificación),Trabajadores no cualificados,10.7216,8.6902,13.1594,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (cualificación),Servicio alto (directivos y profesionales),23.2241,20.3222,26.403,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Sociocultural,13.6011,11.3165,16.2623,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Servicios,28.2737,25.1451,31.6272,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Producción,22.6243,19.7531,25.7787,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Administrativa,7.9077,6.1723,10.0787,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Técnica,9.2308,7.349,11.5344,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Clase (tipo de trabajo),Organizativa,18.3624,15.7364,21.3157,766,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Tamaño del centro,10-24,19.4366,16.7418,22.4481,764,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Tamaño del centro,<10,34.0566,30.7266,37.5519,764,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Tamaño del centro,25-99,21.5015,18.6879,24.6105,764,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Tamaño del centro,100-499,15.4116,12.9854,18.1963,764,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Tamaño del centro,500+,9.5938,7.6727,11.9337,764,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Sexo,Hombre,53.8622,50.0307,57.6486,695,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Sexo,Mujer,46.1378,42.3514,49.9693,695,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Edad,35-49,44.0928,40.3336,47.9209,695,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Edad,50-64,30.6776,27.2651,34.3156,695,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Edad,16-34,25.2297,22.0526,28.696,695,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Estudios,Universitarios,37.7279,34.0905,41.509,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Estudios,Secundarios,32.0979,28.6292,35.7762,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Estudios,FP,22.5484,19.5076,25.9105,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Estudios,Primarios,7.6258,5.828,9.9196,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Sector,Privado,73.7275,70.2151,76.9615,692,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Sector,Público,23.2887,20.2048,26.6859,692,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Sector,Otro,2.9838,1.9277,4.5913,692,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Contrato,Indefinido,75.9718,72.5472,79.0922,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Contrato,Temporal,21.7231,18.7293,25.048,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Contrato,Sin contrato,2.3051,1.4027,3.766,693,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Jornada,Completa,87.7423,84.9613,90.0692,674,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Jornada,Parcial,12.2577,9.9308,15.0387,674,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (cualificación),Servicio alto (directivos y profesionales),30.3809,26.9375,34.0593,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (cualificación),Trabajadores cualificados,47.7075,43.856,51.5865,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (cualificación),Trabajadores no cualificados,12.0164,9.7174,14.7704,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (cualificación),Servicio bajo (técnicos),9.8952,7.8122,12.4585,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Técnica,10.5237,8.3738,13.1465,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Administrativa,10.3344,8.2043,12.9396,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Producción,22.8006,19.7127,26.2142,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Servicios,26.5889,23.3073,30.1509,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Organizativa,12.5365,10.1886,15.3331,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Clase (tipo de trabajo),Sociocultural,17.2158,14.4841,20.3402,677,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Tamaño del centro,500+,12.0112,9.7228,14.7502,684,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Tamaño del centro,100-499,14.0021,11.5348,16.8965,684,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Tamaño del centro,10-24,15.9545,13.3292,18.9837,684,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Tamaño del centro,<10,28.2086,24.8699,31.8059,684,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Tamaño del centro,25-99,29.8234,26.418,33.4683,684,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Sexo,Hombre,49.6162,46.2527,52.9832,920,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Sexo,Mujer,50.3838,47.0168,53.7473,920,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Edad,50-64,36.6037,33.4215,39.9073,920,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Edad,35-49,41.9722,38.6867,45.3304,920,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Edad,16-34,21.4241,18.7889,24.3182,920,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Estudios,Secundarios,29.8017,26.8118,32.9748,919,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Estudios,Universitarios,42.5522,39.2562,45.9157,919,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Estudios,Primarios,7.3283,5.7562,9.2874,919,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Estudios,FP,20.3178,17.7395,23.1654,919,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Sector,Privado,67.8652,64.6253,70.9418,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Sector,Público,28.7541,25.7897,31.9128,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Sector,Otro,3.3807,2.3534,4.8341,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Contrato,Temporal,19.1548,16.6314,21.9603,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Contrato,Indefinido,79.7205,76.8626,82.3066,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Contrato,Sin contrato,1.1247,0.6009,2.0953,912,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Jornada,Completa,85.1861,82.587,87.4563,890,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Jornada,Parcial,14.8139,12.5437,17.413,890,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (cualificación),Trabajadores cualificados,41.1522,37.7802,44.6094,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (cualificación),Servicio bajo (técnicos),17.3438,14.8693,20.1326,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (cualificación),Servicio alto (directivos y profesionales),31.8335,28.6878,35.1542,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (cualificación),Trabajadores no cualificados,9.6705,7.8049,11.9245,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Producción,16.5381,14.1164,19.2819,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Organizativa,15.9093,13.5303,18.6164,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Servicios,21.8527,19.1178,24.8586,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Administrativa,12.4319,10.3164,14.9091,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Técnica,12.9203,10.7647,15.4329,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Clase (tipo de trabajo),Sociocultural,20.3477,17.6936,23.2873,867,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Tamaño del centro,10-24,18.2322,15.7615,20.9937,911,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Tamaño del centro,100-499,18.9503,16.4374,21.7475,911,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Tamaño del centro,500+,16.3846,14.0297,19.0471,911,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Tamaño del centro,25-99,23.4555,20.7079,26.446,911,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Tamaño del centro,<10,22.9775,20.2525,25.9498,911,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Sexo,Mujer,49.2131,45.5694,52.8652,772,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Sexo,Hombre,50.7869,47.1348,54.4306,772,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Edad,35-49,41.4388,37.8896,45.0791,772,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Edad,50-64,32.5137,29.1876,36.0261,772,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Edad,16-34,26.0475,22.97,29.38,772,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Estudios,Secundarios,27.4265,24.287,30.8067,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Estudios,Universitarios,40.0946,36.5685,43.7263,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Estudios,Primarios,6.7437,5.1287,8.8199,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Estudios,FP,25.7352,22.6698,29.0594,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Sector,Público,22.0242,19.1439,25.2027,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Sector,Privado,75.7827,72.5144,78.7762,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Sector,Otro,2.1931,1.3487,3.5472,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Contrato,Indefinido,84.2813,81.4347,86.7623,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Contrato,Temporal,13.525,11.2149,16.2239,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Contrato,Sin contrato,2.1938,1.3492,3.5481,771,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Jornada,Parcial,12.6407,10.3937,15.2906,762,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Jornada,Completa,87.3593,84.7094,89.6063,762,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (cualificación),Trabajadores no cualificados,12.2349,10.0274,14.8481,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (cualificación),Trabajadores cualificados,45.823,42.1934,49.4975,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (cualificación),Servicio bajo (técnicos),12.1884,9.985,14.798,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (cualificación),Servicio alto (directivos y profesionales),29.7538,26.5099,33.2152,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Servicios,26.8599,23.7331,30.2353,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Producción,20.8143,17.9913,23.9509,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Técnica,9.8656,7.8849,12.2775,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Organizativa,13.4582,11.1454,16.1637,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Sociocultural,18.6184,15.9289,21.645,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Clase (tipo de trabajo),Administrativa,10.3837,8.3505,12.8426,765,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Tamaño del centro,25-99,20.5069,17.7035,23.6267,766,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Tamaño del centro,10-24,21.4208,18.5651,24.5832,766,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Tamaño del centro,<10,34.4992,31.0995,38.0652,766,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Tamaño del centro,100-499,13.2406,10.9475,15.9282,766,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Tamaño del centro,500+,10.3325,8.3057,12.7849,766,,pspwght
+Todos los asalariados,periodo,2002-2010,,,Edad media,Años,38.1692,,,3901,,pspwght
+Todos los asalariados,periodo,2014-2018,,,Edad media,Años,42.5963,,,2194,,pspwght
+Todos los asalariados,periodo,2020-2023,,,Edad media,Años,43.7364,,,1692,,pspwght
+Todos los asalariados,ronda,,1.0,2002.0,Edad media,Años,37.2686,,,601,,pspwght
+Todos los asalariados,ronda,,2.0,2004.0,Edad media,Años,37.4011,,,696,,pspwght
+Todos los asalariados,ronda,,3.0,2006.0,Edad media,Años,37.772,,,820,,pspwght
+Todos los asalariados,ronda,,4.0,2008.0,Edad media,Años,38.2445,,,1070,,pspwght
+Todos los asalariados,ronda,,5.0,2010.0,Edad media,Años,40.0604,,,714,,pspwght
+Todos los asalariados,ronda,,7.0,2014.0,Edad media,Años,42.2239,,,725,,pspwght
+Todos los asalariados,ronda,,8.0,2016.0,Edad media,Años,42.8101,,,774,,pspwght
+Todos los asalariados,ronda,,9.0,2018.0,Edad media,Años,42.7534,,,695,,pspwght
+Todos los asalariados,ronda,,10.0,2020.0,Edad media,Años,44.5528,,,920,,pspwght
+Todos los asalariados,ronda,,11.0,2023.0,Edad media,Años,42.8435,,,772,,pspwght

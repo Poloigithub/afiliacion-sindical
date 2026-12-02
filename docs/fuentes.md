@@ -60,7 +60,7 @@ Los DOI pendientes se copiarán de la página de cada fichero en el portal: se v
 
 ### CIS 3435 (descartado)
 
-El planteamiento inicial hablaba del «CIS 3436 (enero 2024)». El barómetro de enero de 2024 es el **3435**, y su cuestionario (`Cues3435.pdf`) **no incluye ninguna pregunta de afiliación sindical**, así que se descartó. Ver [decisiones.md](decisiones.md).
+El planteamiento inicial hablaba del «CIS 3436 (enero 2024)» como barómetro. El barómetro de enero de 2024 es el **3435**, y su cuestionario (`Cues3435.pdf`) **no incluye ninguna pregunta de afiliación sindical**, así que se descartó. El 3436 sí existe, pero es «Tendencias de asociacionismo en España», con una medida espontánea de pertenencia pasada o presente. Ver [decisiones.md](decisiones.md).
 
 ## ISSP: International Social Survey Programme (no usado)
 

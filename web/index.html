@@ -13,15 +13,16 @@
   <a href="#cuantos">1. Cuántos</a>
   <a href="#desafiliacion">2. Desafiliación</a>
   <a href="#quienes">3. Quiénes</a>
-  <a href="#genero">4. Género y edad</a>
-  <a href="#generaciones">5. Generaciones</a>
-  <a href="#clase">6. Clase y renta</a>
-  <a href="#factores">7. Qué pesa más</a>
-  <a href="#politica">8. Ideas y voto</a>
-  <a href="#participacion">9. Por qué se afilian</a>
-  <a href="#europa">10. Europa</a>
-  <a href="#cv">11. C. Valenciana</a>
-  <a href="#tipologia">12. Tipos de afiliados</a>
+  <a href="#perfil">4. Perfil</a>
+  <a href="#genero">5. Género y edad</a>
+  <a href="#generaciones">6. Generaciones</a>
+  <a href="#clase">7. Clase y renta</a>
+  <a href="#factores">8. Qué pesa más</a>
+  <a href="#politica">9. Ideas y voto</a>
+  <a href="#participacion">10. Por qué se afilian</a>
+  <a href="#europa">11. Europa</a>
+  <a href="#cv">12. C. Valenciana</a>
+  <a href="#tipologia">13. Tipos de afiliados</a>
   <a href="#metodo">Metodología</a>
 </nav>
 <main>
@@ -31,7 +32,8 @@
 <ul class="claves">
   <li><b>Uno de cada seis asalariados está afiliado</b> (16,8 % en la ESS 2002-2023; 23,3 % en el CIS de 2024), sin una tendencia clara en dos décadas.</li>
   <li><b>España no ha cambiado; Europa ha bajado hacia España.</b> La mediana europea cae del 29,7 % al 16,5 %. España pasa de ser la última de 21 países en 2002 a la 17.ª de 30 en 2023.</li>
-  <li><b>Las mujeres ya se afilian tanto o más que los hombres.</b> En 2002 la mitad (9,7 % frente a 18,8 %); en 2023, 17,4 % frente a 14,3 %. Hoy son el 54 % de los afiliados.</li>
+  <li><b>Las mujeres han alcanzado a los hombres.</b> En 2002 se afiliaban la mitad (9,7 % frente a 18,8 %); desde 2008 las dos tasas van casi parejas, y en 2023 las mujeres quedan algo por encima (17,4 % frente a 14,3 %, dentro del margen de error). Hoy son el 54 % de los afiliados.</li>
+  <li><b>El afiliado tipo ha cambiado:</b> de un hombre de 42 años con frecuencia obrero industrial (2002-2010) a una persona de 48 años, igual de a menudo mujer, más universitaria y más del sector público y de las grandes organizaciones (2020-2023).</li>
   <li><b>La afiliación envejece.</b> La edad media de los afiliados sube de 42 a 48 años. Los jóvenes se afilian poco, pero no menos que los jóvenes de generaciones anteriores a la misma edad.</li>
   <li><b>El empleo pesa más que la persona.</b> En el sector público la afiliación casi triplica la del privado; un contrato temporal o un centro de trabajo pequeño la reducen a la mitad o menos. A igualdad de empleo, el sexo no marca diferencias.</li>
   <li><b>Los afiliados votan más y más a la izquierda,</b> pero alrededor de un tercio vota al PP o a Vox.</li>
@@ -72,9 +74,28 @@
 <p class="nota">Tamaño del establecimiento (centro de trabajo), no de la empresa entera.</p>
 </section>
 
+<section id="perfil">
+<h2><span class="num">4.</span>Perfil: el afiliado tipo ya no es un obrero de cuarenta años</h2>
+<p class="entradilla">Entre 2002 y 2023 el retrato del afiliado ha cambiado: es más mayor, tan a menudo mujer como hombre, más universitario, y trabaja menos en la industria y más en la enseñanza, la sanidad y las grandes organizaciones. Lo que no cambia es su estabilidad: casi nueve de cada diez tienen contrato indefinido.</p>
+<p class="titulo-graf">El afiliado medio en tres periodos, frente al asalariado medio</p>
+<div id="t-perfil"></div>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años, % ponderados (peso pspwght) entre los afiliados de cada periodo y entre todos los asalariados de 2020-2023. 2002-2010: 602 afiliados; 2014-2018: 407; 2020-2023: 325. * Sector: solo desde 2008. 2012 sin dato.</p>
+<h3>Cómo ha cambiado cada rasgo</h3>
+<div class="botones" id="b-perfil" role="group" aria-label="Característica"></div>
+<p class="titulo-graf">Composición de los afiliados por periodo</p>
+<div class="grafico" id="g-perfil"></div>
+<p class="titulo-graf">Afiliados frente a todos los asalariados (2020-2023)</p>
+<div class="grafico" id="g-perfil-frente"></div>
+<p class="nota">Si la barra de los afiliados es más larga que la de todos los asalariados, ese grupo está sobrerrepresentado entre los afiliados.</p>
+<h3>Tres cambios, ronda a ronda</h3>
+<div class="grafico" id="g-perfil-rondas"></div>
+<p class="nota">% entre los afiliados de cada ronda (entre 95 y 193 afiliados por ronda, de ahí las bandas anchas). Producción: ocupaciones de la industria, la construcción, la agricultura y el transporte (clase de Oesch).</p>
+<div class="nota-metodo"><b>Retrato, no tasa.</b> Esta sección describe <b>quiénes son</b> los afiliados (de cada 100 afiliados, cuántos son mujeres, mayores…). Las secciones 3 y 5 a 8 miden <b>cuántos se afilian</b> dentro de cada grupo. Un grupo puede pesar más entre los afiliados simplemente porque crece entre los asalariados: por eso cada rasgo se compara con el asalariado medio.</div>
+</section>
+
 <section id="genero">
-<h2><span class="num">4.</span>Las mujeres han alcanzado a los hombres; la edad sigue marcando la distancia</h2>
-<p class="entradilla">En 2002 los hombres se afiliaban el doble que las mujeres. Veinte años después la brecha ha desaparecido e incluso se ha invertido, y las mujeres son ya más de la mitad de los afiliados.</p>
+<h2><span class="num">5.</span>Las mujeres han alcanzado a los hombres; la edad sigue marcando la distancia</h2>
+<p class="entradilla">En 2002 los hombres se afiliaban el doble que las mujeres. Desde 2008 las dos tasas van casi parejas; en 2023 la de las mujeres es algo más alta, pero la diferencia cabe dentro del margen de error. Lo que sí ha cambiado con claridad es su peso: las mujeres son ya más de la mitad de los afiliados.</p>
 <p class="titulo-graf">Tasa de afiliación de hombres y mujeres por ronda</p>
 <div class="grafico" id="g-sexo-ronda"></div>
 <p class="titulo-graf">Peso de las mujeres entre los afiliados y entre los asalariados</p>
@@ -82,6 +103,7 @@
 <p class="nota">ESS, asalariados ocupados de 16 a 64 años. Si los dos porcentajes coinciden, mujeres y hombres se afilian igual.</p>
 <h3>La edad pesa mucho más que el sexo</h3>
 <p>Entre los menores de 35 se afilia menos de uno de cada diez; entre los de 50 a 64, uno de cada cuatro. La pauta es la misma en hombres y mujeres.</p>
+<p class="nota">Estos gráficos agregan todo 2002-2023. Como los hombres iban por delante en la primera década, en el agregado su tasa sale algo más alta (17,8 % frente a 15,7 %) aunque hoy las tasas sean parecidas.</p>
 <div class="grafico" id="g-sexo-edad"></div>
 <div class="dos">
   <div><p class="titulo-graf">Por sector</p><div class="grafico" id="g-sexo-sector"></div></div>
@@ -100,7 +122,7 @@
 </section>
 
 <section id="generaciones">
-<h2><span class="num">5.</span>La afiliación envejece, pero los jóvenes no se afilian menos que antes</h2>
+<h2><span class="num">6.</span>La afiliación envejece, pero los jóvenes no se afilian menos que antes</h2>
 <p class="entradilla">La edad media de los afiliados sube de 42 a 48 años y casi la mitad tiene 50 o más. Pero no es que las nuevas generaciones rechacen el sindicato: a la misma edad, se afilian igual o algo más que las anteriores.</p>
 <p class="titulo-graf">Edad media de los afiliados y de los asalariados</p>
 <div class="grafico" id="g-edad-media"></div>
@@ -112,7 +134,7 @@
 </section>
 
 <section id="clase">
-<h2><span class="num">6.</span>Más cualificación y más renta, más afiliación (salvo en la cima)</h2>
+<h2><span class="num">7.</span>Más cualificación y más renta, más afiliación (salvo en la cima)</h2>
 <p class="entradilla">Los sindicatos no se concentran en los trabajadores con peores condiciones: los no cualificados y los hogares de menos renta se afilian menos.</p>
 <p class="titulo-graf">Por nivel de cualificación (clase)</p>
 <div class="grafico" id="g-clase-nivel"></div>
@@ -127,7 +149,7 @@
 </section>
 
 <section id="factores">
-<h2><span class="num">7.</span>Qué pesa más: el sector público y la estabilidad, no el sexo ni los estudios</h2>
+<h2><span class="num">8.</span>Qué pesa más: el sector público y la estabilidad, no el sexo ni los estudios</h2>
 <p class="entradilla">Un modelo de regresión logística mide el efecto de cada característica manteniendo las demás constantes. Un valor de 2 significa que se duplica la probabilidad relativa (odds) de estar afiliado; 0,5, que se reduce a la mitad.</p>
 <div class="grafico" id="g-modelo"></div>
 <p class="nota" id="n-modelo"></p>
@@ -135,7 +157,7 @@
 </section>
 
 <section id="politica">
-<h2><span class="num">8.</span>Los afiliados votan más y más a la izquierda, pero un tercio vota a la derecha</h2>
+<h2><span class="num">9.</span>Los afiliados votan más y más a la izquierda, pero un tercio vota a la derecha</h2>
 <p class="entradilla">Los afiliados se sitúan más a la izquierda, participan más en las elecciones y votan más al PSOE y a Sumar. Aun así, alrededor de un tercio votó al PP o a Vox en 2023.</p>
 <p class="titulo-graf">Voto en las generales de julio de 2023 (CIS 3490, asalariados de 18 a 64 años que votaron)</p>
 <div class="grafico" id="g-voto-cis"></div>
@@ -150,7 +172,7 @@
 </section>
 
 <section id="participacion">
-<h2><span class="num">9.</span>Un tercio participa activamente; se afilian para lograr más juntos y defender sus intereses</h2>
+<h2><span class="num">10.</span>Un tercio participa activamente; se afilian para lograr más juntos y defender sus intereses</h2>
 <p class="entradilla">El CIS 3490 es la única fuente que pregunta si el afiliado participa activamente y por qué pertenece al sindicato o lo dejó.</p>
 <div class="grafico" id="g-activos"></div>
 <p class="titulo-graf">Motivo principal para pertenecer (afiliados)</p>
@@ -165,7 +187,7 @@
 </section>
 
 <section id="europa">
-<h2><span class="num">10.</span>España no ha cambiado: Europa ha bajado hacia España</h2>
+<h2><span class="num">11.</span>España no ha cambiado: Europa ha bajado hacia España</h2>
 <p class="entradilla">En 2002 España era el país con menos afiliación de los 21 de la ESS. En 2023 es el 17.º de 30, casi en la mediana, porque la afiliación ha caído en buena parte de Europa mientras en España se mantenía.</p>
 <p class="titulo-graf">España frente a la mediana de los países europeos</p>
 <div class="grafico" id="g-eu-evolucion"></div>
@@ -181,7 +203,7 @@
 </section>
 
 <section id="cv">
-<h2><span class="num">11.</span>La Comunitat Valenciana, en la media española</h2>
+<h2><span class="num">12.</span>La Comunitat Valenciana, en la media española</h2>
 <p class="entradilla">Ninguna de las dos fuentes muestra una diferencia significativa entre la Comunitat Valenciana y el conjunto de España.</p>
 <div class="grafico" id="g-cv"></div>
 <p class="nota">ESS: asalariados ocupados de 16 a 64 años, rondas 3-11 (las rondas 1-2 no identifican la comunidad; 2012 sin dato). CIS 3490: asalariados de 18 a 64 años, peso autonómico PESOCCAA.</p>
@@ -191,7 +213,7 @@
 </section>
 
 <section id="tipologia">
-<h2><span class="num">12.</span>Tipos de afiliados: la estructura de Martín Artiles se mantiene, las proporciones no</h2>
+<h2><span class="num">13.</span>Tipos de afiliados: la estructura de Martín Artiles se mantiene, las proporciones no</h2>
 <p class="entradilla">Martín Artiles (2023) clasificó a los afiliados en cuatro clases con un análisis de correspondencias múltiples y un clúster jerárquico. Al replicarlo con los mismos datos aparecen los mismos ejes (estudios e ingresos; autónomos y microempresas), pero un reparto distinto.</p>
 <div id="t-tipologia"></div>
 <p class="nota">ESS, afiliados actuales de 16 años o más; cinco variables activas (tipo de organización, tamaño del centro, decil de ingresos, percepción de ingresos y estudios); 2 dimensiones; Ward con 4 grupos. La clase baja de servicios y el precariado salen fusionados en 2002-2020.</p>
