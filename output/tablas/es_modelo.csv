@@ -1,0 +1,24 @@
+termino,coef,odds_ratio,or_ic_inf,or_ic_sup,p_valor,variable,categoria,referencia,n,pseudo_r2_mcfadden
+Intercept,-1.5642,0.2093,0.1535,0.2853,0.0,,,,5271,0.117
+"C(sexo, Treatment('Hombre'))[T.Mujer]",-0.1024,0.9027,0.7725,1.0548,0.1975,sexo,Mujer,Hombre,5271,0.117
+"C(grupo_edad, Treatment('35-44'))[T.16-24]",-1.332,0.2639,0.1419,0.4909,0.0,grupo_edad,16-24,35-44,5271,0.117
+"C(grupo_edad, Treatment('35-44'))[T.25-34]",-0.4649,0.6282,0.4932,0.8002,0.0002,grupo_edad,25-34,35-44,5271,0.117
+"C(grupo_edad, Treatment('35-44'))[T.45-54]",0.3259,1.3852,1.1432,1.6785,0.0009,grupo_edad,45-54,35-44,5271,0.117
+"C(grupo_edad, Treatment('35-44'))[T.55-64]",0.3115,1.3655,1.0819,1.7235,0.0087,grupo_edad,55-64,35-44,5271,0.117
+"C(estudios4, Treatment('Secundarios'))[T.FP]",-0.025,0.9753,0.7821,1.2164,0.8247,estudios4,FP,Secundarios,5271,0.117
+"C(estudios4, Treatment('Secundarios'))[T.Primarios]",-0.0888,0.915,0.6785,1.2341,0.5606,estudios4,Primarios,Secundarios,5271,0.117
+"C(estudios4, Treatment('Secundarios'))[T.Universitarios]",-0.3233,0.7238,0.597,0.8775,0.001,estudios4,Universitarios,Secundarios,5271,0.117
+"C(contrato, Treatment('Indefinido'))[T.Sin contrato]",-1.415,0.2429,0.0646,0.9133,0.0362,contrato,Sin contrato,Indefinido,5271,0.117
+"C(contrato, Treatment('Indefinido'))[T.Temporal]",-0.545,0.5798,0.4646,0.7237,0.0,contrato,Temporal,Indefinido,5271,0.117
+"C(jornada, Treatment('Completa'))[T.Parcial]",-0.0587,0.943,0.707,1.2577,0.6895,jornada,Parcial,Completa,5271,0.117
+"C(sector, Treatment('Privado'))[T.Público]",1.1611,3.1933,2.698,3.7796,0.0,sector,Público,Privado,5271,0.117
+"C(tamano, Treatment('25-99'))[T.10-24]",-0.3074,0.7354,0.5902,0.9163,0.0062,tamano,10-24,25-99,5271,0.117
+"C(tamano, Treatment('25-99'))[T.100-499]",0.0498,1.051,0.8356,1.322,0.6706,tamano,100-499,25-99,5271,0.117
+"C(tamano, Treatment('25-99'))[T.500+]",0.232,1.2611,0.985,1.6145,0.0658,tamano,500+,25-99,5271,0.117
+"C(tamano, Treatment('25-99'))[T.<10]",-0.7761,0.4602,0.3646,0.5809,0.0,tamano,<10,25-99,5271,0.117
+"C(ronda, Treatment('11'))[T.10]",0.1594,1.1728,0.8943,1.5379,0.2492,ronda,10,11,5271,0.117
+"C(ronda, Treatment('11'))[T.4]",-0.0086,0.9914,0.7486,1.313,0.9522,ronda,4,11,5271,0.117
+"C(ronda, Treatment('11'))[T.5]",0.2566,1.2925,0.9652,1.7306,0.085,ronda,5,11,5271,0.117
+"C(ronda, Treatment('11'))[T.7]",0.1754,1.1918,0.894,1.5887,0.2317,ronda,7,11,5271,0.117
+"C(ronda, Treatment('11'))[T.8]",0.0924,1.0968,0.8238,1.4602,0.5269,ronda,8,11,5271,0.117
+"C(ronda, Treatment('11'))[T.9]",0.1959,1.2164,0.911,1.6241,0.1842,ronda,9,11,5271,0.117

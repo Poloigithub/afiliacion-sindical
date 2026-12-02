@@ -1,0 +1,33 @@
+variable,categoria,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso,periodo,sexo,peso
+Clase: nivel de cualificación,Servicio alto (directivos y profesionales),1683,317,18.6921,16.8009,20.7431,1501.3714,,2002-2023,,pspwght
+Clase: nivel de cualificación,Servicio bajo (técnicos),1147,213,18.4087,16.1274,20.9322,998.4473,,2002-2023,,pspwght
+Clase: nivel de cualificación,Trabajadores cualificados,3750,648,16.8611,15.6236,18.1754,3307.0019,,2002-2023,,pspwght
+Clase: nivel de cualificación,Trabajadores no cualificados,1007,125,12.2745,10.3058,14.5582,916.1861,,2002-2023,,pspwght
+Clase: lógica de trabajo,Técnica,600,94,15.0017,12.2033,18.308,525.5664,,2002-2023,,pspwght
+Clase: lógica de trabajo,Organizativa,1029,143,13.4063,11.3502,15.7686,914.3327,,2002-2023,,pspwght
+Clase: lógica de trabajo,Sociocultural,1201,293,24.5891,22.0928,27.2686,1061.09,,2002-2023,,pspwght
+Clase: lógica de trabajo,Administrativa,860,167,19.3305,16.6424,22.3366,737.4633,,2002-2023,,pspwght
+Clase: lógica de trabajo,Servicios,2018,314,15.2044,13.633,16.9214,1831.7572,,2002-2023,,pspwght
+Clase: lógica de trabajo,Producción,1879,292,14.985,13.3479,16.7841,1657.7308,,2002-2023,,pspwght
+Decil de ingresos del hogar,1,108,13,13.3786,8.0479,21.4178,100.0405,,2008-2023,,pspwght
+Decil de ingresos del hogar,2,285,40,13.3228,9.7367,17.9667,262.5327,,2008-2023,,pspwght
+Decil de ingresos del hogar,3,495,73,14.5835,11.6313,18.1312,453.0465,,2008-2023,,pspwght
+Decil de ingresos del hogar,4,562,97,16.8605,13.8212,20.4099,495.3293,,2008-2023,,pspwght
+Decil de ingresos del hogar,5,585,93,15.509,12.6421,18.8854,516.198,,2008-2023,,pspwght
+Decil de ingresos del hogar,6,534,106,19.5988,16.3306,23.3386,491.4211,,2008-2023,,pspwght
+Decil de ingresos del hogar,7,564,104,18.1281,15.0323,21.6986,511.963,,2008-2023,,pspwght
+Decil de ingresos del hogar,8,500,104,20.0873,16.693,23.9732,463.6595,,2008-2023,,pspwght
+Decil de ingresos del hogar,9,492,120,23.5483,19.8467,27.7017,445.9878,,2008-2023,,pspwght
+Decil de ingresos del hogar,10,442,77,16.9072,13.5327,20.9196,394.7389,,2008-2023,,pspwght
+Percepción de los ingresos,Confortable,2797,519,18.3324,16.8551,19.9082,2466.8096,,2002-2023,,pspwght
+Percepción de los ingresos,Suficiente,3608,627,16.9158,15.6552,18.256,3191.8572,,2002-2023,,pspwght
+Percepción de los ingresos,Difícil,1131,159,14.25,12.2364,16.5324,1017.5582,,2002-2023,,pspwght
+Percepción de los ingresos,Muy difícil,183,19,10.6251,6.8035,16.2199,166.77,,2002-2023,,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),817,129,15.4832,13.019,18.3157,716.353,,2002-2023,Hombre,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),866,188,21.9605,19.2134,24.979,790.1073,,2002-2023,Mujer,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),592,117,19.4308,16.2105,23.1144,503.136,,2002-2023,Hombre,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),555,96,17.3079,14.2337,20.8843,496.2207,,2002-2023,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,2157,418,18.9983,17.2919,20.8307,1886.7198,,2002-2023,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,1593,230,13.8879,12.1876,15.7827,1422.0921,,2002-2023,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,417,61,14.4892,11.2924,18.4032,376.5375,,2002-2023,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,590,64,10.6613,8.3307,13.5476,540.0764,,2002-2023,Mujer,pspwght

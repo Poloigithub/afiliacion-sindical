@@ -1,0 +1,67 @@
+analisis,ronda,anio,situacion,categoria,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso,eleccion,peso
+Votó en las últimas generales,1,2002,Afiliados,Sí,123,105,86.7043,78.3032,92.1774,92.4693,,,pspwght
+Votó en las últimas generales,1,2002,Antiguos afiliados,Sí,115,98,80.9674,71.5829,87.7817,88.7288,,,pspwght
+Votó en las últimas generales,1,2002,Nunca afiliados,Sí,1356,1055,76.1806,73.44,78.7204,997.5883,,,pspwght
+Votó en las últimas generales,2,2004,Afiliados,Sí,124,110,89.8349,83.0521,94.0961,117.5295,,,pspwght
+Votó en las últimas generales,2,2004,Antiguos afiliados,Sí,158,145,91.8171,86.231,95.2615,146.1627,,,pspwght
+Votó en las últimas generales,2,2004,Nunca afiliados,Sí,1232,984,79.3825,76.9586,81.6123,1159.4458,,,pspwght
+Votó en las últimas generales,3,2006,Afiliados,Sí,154,131,83.1066,76.0842,88.3819,141.7441,,,pspwght
+Votó en las últimas generales,3,2006,Antiguos afiliados,Sí,137,118,87.4694,80.5873,92.1494,126.8832,,,pspwght
+Votó en las últimas generales,3,2006,Nunca afiliados,Sí,1385,1078,78.1298,75.8042,80.2899,1302.7624,,,pspwght
+Votó en las últimas generales,4,2008,Afiliados,Sí,174,153,87.8553,81.22,92.3665,133.0887,,,pspwght
+Votó en las últimas generales,4,2008,Antiguos afiliados,Sí,129,106,85.2562,76.7642,91.0082,95.0148,,,pspwght
+Votó en las últimas generales,4,2008,Nunca afiliados,Sí,1937,1562,81.6006,79.5567,83.4827,1495.4628,,,pspwght
+Votó en las últimas generales,5,2010,Afiliados,Sí,163,142,87.408,81.1364,91.8051,149.4786,,,pspwght
+Votó en las últimas generales,5,2010,Antiguos afiliados,Sí,146,128,88.2064,81.6778,92.6189,134.8768,,,pspwght
+Votó en las últimas generales,5,2010,Nunca afiliados,Sí,1286,1060,82.0646,79.7871,84.1364,1194.4222,,,pspwght
+Votó en las últimas generales,7,2014,Afiliados,Sí,175,151,86.0891,80.0528,90.5152,168.3495,,,pspwght
+Votó en las últimas generales,7,2014,Antiguos afiliados,Sí,223,196,88.4498,83.5003,92.0557,216.0496,,,pspwght
+Votó en las últimas generales,7,2014,Nunca afiliados,Sí,1260,993,79.3305,76.9722,81.5054,1224.2258,,,pspwght
+Votó en las últimas generales,8,2016,Afiliados,Sí,160,143,89.6453,83.8376,93.5272,154.3239,,,pspwght
+Votó en las últimas generales,8,2016,Antiguos afiliados,Sí,264,234,88.9011,84.4521,92.1947,254.8327,,,pspwght
+Votó en las últimas generales,8,2016,Nunca afiliados,Sí,1338,1115,83.2895,81.159,85.2229,1294.1573,,,pspwght
+Votó en las últimas generales,9,2018,Afiliados,Sí,155,132,85.8341,79.0781,90.666,139.2425,,,pspwght
+Votó en las últimas generales,9,2018,Antiguos afiliados,Sí,172,143,83.2991,76.8079,88.2515,162.3996,,,pspwght
+Votó en las últimas generales,9,2018,Nunca afiliados,Sí,1181,907,77.5087,74.973,79.8564,1121.0669,,,pspwght
+Votó en las últimas generales,10,2020,Afiliados,Sí,255,236,92.2519,88.1287,95.0238,236.4004,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,PSOE,208,80,37.9175,31.3635,44.9442,192.5157,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,Sumar / Unidas Podemos,208,36,16.2795,11.7335,22.1449,192.5157,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,Nacionalistas y regionalistas,208,26,12.2981,8.3833,17.6881,192.5157,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,PP,208,22,11.3887,7.637,16.6512,192.5157,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,Vox,208,10,5.3389,2.9491,9.4761,192.5157,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Afiliados,"Otros, blanco y nulo",208,34,16.7773,12.1605,22.6939,192.5157,,Generales nov. 2019,pspwght
+Votó en las últimas generales,10,2020,Antiguos afiliados,Sí,312,287,90.9564,87.0671,93.76,285.9552,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,PSOE,259,105,39.9326,33.8877,46.3006,235.5304,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,Sumar / Unidas Podemos,259,40,15.1613,11.1428,20.298,235.5304,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,Nacionalistas y regionalistas,259,24,8.0928,5.2455,12.285,235.5304,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,PP,259,43,18.7821,14.31,24.2562,235.5304,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,Vox,259,10,3.9414,2.1072,7.254,235.5304,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Antiguos afiliados,"Otros, blanco y nulo",259,37,14.0898,10.2211,19.111,235.5304,,Generales nov. 2019,pspwght
+Votó en las últimas generales,10,2020,Nunca afiliados,Sí,1360,1189,86.623,84.6203,88.4007,1246.4274,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,PSOE,1055,312,30.1726,27.3669,33.1348,969.9813,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,Sumar / Unidas Podemos,1055,135,12.1038,10.1993,14.3074,969.9813,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,Nacionalistas y regionalistas,1055,124,11.0938,9.2688,13.2257,969.9813,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,PP,1055,219,21.0314,18.5835,23.7078,969.9813,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,Vox,1055,75,7.4999,6.0048,9.3303,969.9813,,Generales nov. 2019,pspwght
+Bloque votado (votantes),10,2020,Nunca afiliados,"Otros, blanco y nulo",1055,190,18.0984,15.8029,20.6457,969.9813,,Generales nov. 2019,pspwght
+Votó en las últimas generales,11,2023,Afiliados,Sí,174,157,90.2706,84.7511,93.9352,162.9626,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,PSOE,136,49,36.989,29.0798,45.6644,126.6447,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,Sumar / Unidas Podemos,136,16,11.5581,7.0885,18.2911,126.6447,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,Nacionalistas y regionalistas,136,14,8.7548,4.9699,14.9682,126.6447,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,PP,136,40,30.7772,23.4033,39.283,126.6447,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,Vox,136,5,2.8341,1.0548,7.3905,126.6447,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Afiliados,"Otros, blanco y nulo",136,12,9.0868,5.2147,15.3677,126.6447,,Generales jul. 2023,pspwght
+Votó en las últimas generales,11,2023,Antiguos afiliados,Sí,203,179,87.967,82.4857,91.9013,184.7114,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,PSOE,156,74,49.9219,41.7509,58.097,139.9282,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,Sumar / Unidas Podemos,156,31,20.0558,14.2619,27.4499,139.9282,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,Nacionalistas y regionalistas,156,14,7.3504,4.0746,12.9052,139.9282,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,PP,156,27,16.8004,11.5121,23.8628,139.9282,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,Vox,156,4,2.4476,0.8908,6.5455,139.9282,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Antiguos afiliados,"Otros, blanco y nulo",156,6,3.4239,1.446,7.8909,139.9282,,Generales jul. 2023,pspwght
+Votó en las últimas generales,11,2023,Nunca afiliados,Sí,1262,958,76.0652,73.5484,78.4128,1179.8057,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,PSOE,796,290,35.8745,32.5012,39.3935,740.6205,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,Sumar / Unidas Podemos,796,70,9.7327,7.8012,12.0798,740.6205,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,Nacionalistas y regionalistas,796,77,9.867,7.9219,12.2263,740.6205,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,PP,796,251,30.5941,27.3826,34.0059,740.6205,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,Vox,796,64,7.9981,6.2542,10.1754,740.6205,,Generales jul. 2023,pspwght
+Bloque votado (votantes),11,2023,Nunca afiliados,"Otros, blanco y nulo",796,44,5.9336,4.4487,7.8732,740.6205,,Generales jul. 2023,pspwght

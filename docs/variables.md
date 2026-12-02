@@ -80,7 +80,15 @@ Un registro por persona entrevistada en España: 21.296 en total. **No se filtra
 | `satisf_democracia`, `religiosidad` | `stfdem`, `rlgdgr` | 0–10, sin cambios | Todas |
 | `pspwght`, `pweight`, `dweight`, `anweight` | Mismos nombres | `anweight` reconstruido como `pspwght × pweight` donde falta (`anweight_reconstruido` = verdadero) | Todas |
 
+| `voto_participo` | `vote` | 1 Yes → 1; 2 No → 0; 3 Not eligible y perdidos → NaN | Todas |
+| `voto_bloque` | `prtvtfes` (R10), `prtvtges` (R11) | Bloques: PSOE · Sumar / Unidas Podemos (UP, En Comú Podem, Más País, Compromís) · Nacionalistas y regionalistas (ERC, Junts, CUP, PNV, Bildu, CC, BNG, PRC, Teruel Existe, UPN) · PP (en 2019 con Navarra Suma) · Vox · Otros, blanco y nulo (en 2019 incluye Ciudadanos; en 2023, PACMA) | R10–R11 |
+
 Resumen de n por ronda y variable: `data/interim/ess_es_resumen.csv`, generado por el script.
+
+**Variables derivadas en los análisis** (no se guardan en el parquet):
+- `edad3`: 16–34, 35–49 y 50–64.
+- `cohorte`: año de la ronda − edad, en 5 tramos.
+- `clase_logica` y `clase_nivel`: esquema de Oesch desde ISCO; ver [metodología](metodologia.md#clase-social-esquema-de-oesch).
 
 ### Rupturas de serie (ESS)
 
@@ -120,6 +128,13 @@ Variables adicionales que arma `src/03_load_cis.py` (`data/interim/cis3490.parqu
 | `ocupacion_cno1` | `OCU` | 1–10 (CNO-11 a 1 dígito); 11 «Otra», 99 y 0 → NaN |
 | `ccaa`, `cv` | `CCAA` | Nombre de la comunidad; `CCAA` = 10 |
 | `peso`, `peso_ccaa` | `PESO`, `PESOCCAA` | Sin cambios |
+
+| `motivo_pertenencia`, `motivo_pertenencia_pasada`, `motivo_abandono` | `ASOCIAPARTI_2`, `ASOCIAPASADO_2`, `ASOCIANOPAR_2` | Etiqueta literal del CIS; 0 N.P., 98 N.S. y 99 N.C. → NaN |
+| `voto_2023` | `RECUVOTOG` | PSOE · Sumar · Nacionalistas y regionalistas (ERC, Junts, BNG, PNV, Bildu, CCa, UPN) · PP · Vox · Otros, blanco y nulo; N.R. y N.C. → NaN |
+| `voto_participo` | `PARTICIPACIONG` | 1 Votó → 1; 2 No votó → 0; sin derecho, N.R. y N.C. → NaN |
+| `ideologia_1_10` | `ESCIDEOL` | 1 izquierda – 10 derecha; 98 y 99 → NaN |
+| `clase_subjetiva` | `CLASESOCIAL` | Alta o media-alta (1, 2) · Media-media (3) · Media-baja (4) · Trabajadora (5, 8 proletariado) · Baja o pobre (6, 7, 12); el resto de respuestas espontáneas («gente común», «los de abajo», no cree en las clases…) → NaN |
+| `fin_de_mes_dificil` | `FINMES` | 4, 5 (difícil, muy difícil) → 1; 1–3 → 0 |
 
 El 3490 **no tiene** tipo de contrato, jornada ni sector público/privado.
 

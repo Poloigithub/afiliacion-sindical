@@ -92,6 +92,20 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Por qué:** los tramos de R1–R3 no son deciles nacionales y convertirlos introduciría supuestos. Martín Artiles también presenta sus datos de ingresos para 2008–2020 (gráfico 3).
 - **Consecuencia:** una réplica de su MCA con los deciles se limita en la práctica a 2008–2020. `tporgwk` tampoco existe antes de 2008.
 
+### 2026-12-02 · Ampliación: género y edad, clase, voto, Europa y web **[consulta]**
+
+- **Qué:** a petición del usuario se añaden cuatro bloques:
+  - análisis de detalle para España: desafiliación, género y edad, generaciones, envejecimiento, tamaño, clase y renta, actitudes, voto y modelo logístico (`src/07_espana_detalle.py`);
+  - comparación europea con la ESS (`src/08_europa.py`);
+  - participación, motivos y voto con el CIS (`src/09_cis_politica.py`);
+  - una web estática publicada en GitHub Pages (`src/10_web.py`, `web/`).
+- **Clase:** se construye con el esquema de Oesch simplificado en lugar de usar el nivel de estudios o la clase subjetiva, porque es el estándar europeo y se aplica igual a todos los países. La clase subjetiva del CIS se analiza aparte.
+- **Generaciones:** se usan 5 cohortes de 15 años y solo los puntos con 50 casos o más. Las cohortes de antes de 1950 y de 1995 en adelante no se dibujan porque solo tienen 2–3 puntos.
+- **Modelo:** logit ponderado con errores robustos en lugar de un modelo multinivel. Es suficiente para un solo país y fácil de explicar en la web.
+- **Mediana europea sin ponderar:** responde a «cómo es un país europeo típico» y no depende del tamaño de Alemania o Francia.
+- **Web:** gráficos SVG propios en lugar de una librería externa, para que la página no dependa de terceros y funcione sin conexión. Firma como «@poloi» y declara el uso de Claude Opus 5.5.
+- **Privacidad:** antes del primer push se reescribió la autoría de todos los commits con la identidad «poloi» y la dirección privada de GitHub, y se eliminó del historial el PDF de la presentación. El PDF queda como copia local.
+
 ### 2026-12-02 · Pasos 3 y 6: CIS y Comunitat Valenciana en el pipeline
 
 - **Qué:** `src/03_load_cis.py` y `src/06_cv.py` sustituyen a los scripts provisionales de `src/exploracion/`, que se conservan como registro. Reproducen sus cifras exactamente (CV 18,3 % y 25,8 %; España 17,3 % y 23,3 %).

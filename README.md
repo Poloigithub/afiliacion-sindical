@@ -15,7 +15,8 @@ Réplica y actualización de dos análisis sobre quién está afiliado a un sind
 | ESS rondas 1–11 | Descargadas e inventariadas. Hay dos huecos para España: ESS6 sin afiliación y ESS10 solo en el fichero autocumplimentado. Ver [docs/variables.md](docs/variables.md) |
 | ISSP (GESIS) | **No descargado.** Las condiciones de uso de GESIS prohíben procesar sus datos con IA. Ver [docs/decisiones.md](docs/decisiones.md) |
 | CIS 3490 | Descargado y verificado. El «CIS 3436» del planteamiento inicial no existía como tal (ver decisiones) |
-| Pipeline `src/01`–`06` | Todos los pasos implementados salvo `02` (ISSP, bloqueado). `src/exploracion/` guarda los scripts provisionales previos |
+| Pipeline `src/01`–`10` | Todos los pasos implementados salvo `02` (ISSP, bloqueado). `src/exploracion/` guarda los scripts provisionales previos |
+| Web | <https://poloigithub.github.io/afiliacion-sindical/> (carpeta `web/`, GitHub Pages) |
 | Validación frente a lo publicado | Pendiente. Antes hay que comprobar las cifras de referencia en las publicaciones originales ([docs/validacion.md](docs/validacion.md)) |
 
 ## Instalación
@@ -92,7 +93,7 @@ Para ver qué microdatos encuentra el pipeline:
 
 ## Ejecución
 
-Pipeline completo, en orden. `run_pipeline.sh` ejecuta `00` (informativo), `01`, `03`, `04`, `05` y `06`. El `02` (ISSP) está bloqueado.
+Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el `02` (ISSP, bloqueado): `00` (informativo) y de `01` a `10`.
 
 ```bash
 ./run_pipeline.sh
@@ -107,6 +108,10 @@ Pipeline completo, en orden. `run_pipeline.sh` ejecuta `00` (informativo), `01`,
 | `src/04_tasas.py` | Tasas ponderadas y validación | `output/tablas/tasas_*.csv`, `output/graficos/` |
 | `src/05_tipologia.py` | MCA + Ward (Martín Artiles) | `output/tablas/tipologia_*.csv`, `output/graficos/` |
 | `src/06_cv.py` | Comunitat Valenciana | `output/tablas/cv_*.csv` |
+| `src/07_espana_detalle.py` | España: género y edad, generaciones, clase y renta, voto, modelo | `output/tablas/es_*.csv` |
+| `src/08_europa.py` | Comparación europea | `output/tablas/eu_*.csv`, `output/graficos/eu_ranking_2023.png` |
+| `src/09_cis_politica.py` | CIS: participación, motivos y voto | `output/tablas/cis_politica.csv` |
+| `src/10_web.py` | Datos de la web | `web/datos.js` |
 
 Scripts de exploración (fuera del pipeline, sirven para reproducir las cifras provisionales de la documentación):
 
@@ -121,6 +126,16 @@ Scripts de exploración (fuera del pipeline, sirven para reproducir las cifras p
 ```bash
 .venv/bin/python -I src/exploracion/cv_cis3490_provisional.py data/raw/cis/3490/3490.sav
 ```
+
+## Web
+
+La web (`web/index.html`) presenta los resultados en 12 secciones con gráficos interactivos y la metodología. Es estática: los datos están en `web/datos.js`, que genera `src/10_web.py` a partir de las tablas. Para verla en local:
+
+```bash
+.venv/bin/python -m http.server 8765 --directory web
+```
+
+Después se abre <http://localhost:8765>. Cada push a `main` la publica en GitHub Pages con el flujo `.github/workflows/pages.yml`.
 
 ## Estructura
 

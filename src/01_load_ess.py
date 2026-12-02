@@ -36,8 +36,29 @@ ORIGINALES = [
     "cntry", "essround", "idno", "mbtru", "agea", "gndr", "eisced", "pdwrk", "emplrel",
     "mnactic", "wrkctra", "tporgwk", "wkhtot", "estsz", "iscoco", "isco08", "region",
     "regioaes", "hinctnt", "hinctnta", "hincfel", "lrscale", "gincdif", "stfdem", "rlgdgr",
-    "pspwght", "pweight", "dweight", "anweight",
+    "pspwght", "pweight", "dweight", "anweight", "vote",
 ]
+# Partido votado en las últimas generales: la variable cambia de nombre y de lista en cada
+# ronda. Se armoniza solo en las dos últimas (elecciones de noviembre de 2019 y de julio de 2023).
+VOTO_VAR = {10: "prtvtfes", 11: "prtvtges"}
+VOTO_BLOQUE = {
+    10: {1: "PSOE", 2: "PP", 3: "Vox", 4: "Sumar / Unidas Podemos", 5: "Sumar / Unidas Podemos",
+         6: "Otros, blanco y nulo", 7: "Sumar / Unidas Podemos", 8: "Nacionalistas y regionalistas",
+         9: "Nacionalistas y regionalistas", 10: "Nacionalistas y regionalistas",
+         11: "Nacionalistas y regionalistas", 12: "Nacionalistas y regionalistas",
+         13: "Nacionalistas y regionalistas", 14: "PP", 15: "Sumar / Unidas Podemos",
+         16: "Nacionalistas y regionalistas", 17: "Nacionalistas y regionalistas",
+         18: "Nacionalistas y regionalistas", 53: "Otros, blanco y nulo", 54: "Otros, blanco y nulo",
+         55: "Otros, blanco y nulo"},
+    11: {1: "PP", 2: "PSOE", 3: "Vox", 4: "Sumar / Unidas Podemos", 5: "Nacionalistas y regionalistas",
+         6: "Nacionalistas y regionalistas", 7: "Nacionalistas y regionalistas",
+         8: "Nacionalistas y regionalistas", 9: "Nacionalistas y regionalistas",
+         10: "Nacionalistas y regionalistas", 11: "Nacionalistas y regionalistas",
+         12: "Otros, blanco y nulo", 50: "Otros, blanco y nulo", 51: "Otros, blanco y nulo",
+         52: "Otros, blanco y nulo"},
+}
+ORDEN_VOTO = ["PSOE", "Sumar / Unidas Podemos", "Nacionalistas y regionalistas", "PP", "Vox",
+              "Otros, blanco y nulo"]
 
 
 def cat(serie: pd.Series, mapa: dict, orden: list) -> pd.Series:
@@ -51,12 +72,15 @@ def leer_ronda(ronda: int) -> pd.DataFrame:
         sys.exit(f"Falta {ruta}. Descomprime los .zip de data/raw/ess/ en data/raw/ess/sav/ (README).")
     _, meta = pyreadstat.read_sav(str(ruta), metadataonly=True)
     cols = [c for c in ORIGINALES if c in meta.column_names]
+    if ronda in VOTO_VAR:
+        cols.append(VOTO_VAR[ronda])
     # Los perdidos de usuario (6/7/8/9, 66/77/88/99) se leen como NaN.
     d, _ = pyreadstat.read_sav(str(ruta), usecols=cols, apply_value_formats=False)
     d = d[d["cntry"] == "ES"].copy()
     for c in ORIGINALES:
         if c not in d:
             d[c] = np.nan
+    d["voto_partido"] = d[VOTO_VAR[ronda]].map(VOTO_BLOQUE[ronda]) if ronda in VOTO_VAR else np.nan
     d["ronda"] = ronda
     d["fichero"] = FICHEROS[ronda]
     return d
@@ -132,6 +156,10 @@ def armonizar(d: pd.DataFrame) -> pd.DataFrame:
     h["igualitarismo"] = 6 - d["gincdif"]     # gincdif 1 muy de acuerdo … 5 muy en desacuerdo → 5 = muy de acuerdo
     h["satisf_democracia"] = d["stfdem"]
     h["religiosidad"] = d["rlgdgr"]
+
+    # Comportamiento electoral: votó en las últimas generales (entre quienes podían votar) y bloque
+    h["voto_participo"] = d["vote"].map({1: 1.0, 2: 0.0})
+    h["voto_bloque"] = pd.Categorical(d["voto_partido"], categories=ORDEN_VOTO)
 
     # Pesos. anweight no existe en R2-R3: se reconstruye como pspwght × pweight.
     h["pspwght"] = d["pspwght"]

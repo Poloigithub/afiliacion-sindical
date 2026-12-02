@@ -1,0 +1,93 @@
+bloque,ambito,universo,grupo,categoria,n,n_si,valor,ic_inf,ic_sup,n_ef,aviso,peso
+Participación activa,España,Asalariados 18-64,Afiliados,Participa activamente,347,125.0,36.2,29.91,43.01,203.4,,peso
+Participación activa,España,Población 18+,Afiliados,Participa activamente,441,152.0,33.71,28.12,39.78,249.2,,peso
+Tasa de afiliación por clase subjetiva,España,Asalariados 18-64,Clase subjetiva,Alta o media-alta,88,17.0,20.26,11.96,32.21,58.7,n<100,peso
+Tasa de afiliación por clase subjetiva,España,Asalariados 18-64,Clase subjetiva,Media-media,635,160.0,23.21,19.0,28.02,334.6,,peso
+Tasa de afiliación por clase subjetiva,España,Asalariados 18-64,Clase subjetiva,Media-baja,170,51.0,23.58,15.84,33.59,85.5,,peso
+Tasa de afiliación por clase subjetiva,España,Asalariados 18-64,Clase subjetiva,Trabajadora,177,74.0,40.84,32.11,50.19,109.8,,peso
+Tasa de afiliación por clase subjetiva,España,Asalariados 18-64,Clase subjetiva,Baja o pobre,141,30.0,16.51,8.15,30.59,41.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,PP,292,67.0,21.78,16.21,28.6,168.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,PSOE,292,107.0,40.78,33.64,48.34,168.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,Nacionalistas y regionalistas,292,22.0,6.52,3.68,11.31,168.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,Vox,292,22.0,8.17,4.91,13.3,168.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,"Otros, blanco y nulo",292,19.0,5.33,2.83,9.83,168.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Afiliados,Sumar,292,55.0,17.42,12.43,23.86,168.2,,peso
+Votó en 2023,España,Asalariados 18-64,Afiliados,Sí,344,318.0,91.64,86.99,94.73,201.0,,peso
+Le cuesta llegar a fin de mes,España,Asalariados 18-64,Afiliados,Sí,344,124.0,42.17,35.55,49.07,201.4,,peso
+Ideología media (1-10),España,Asalariados 18-64,Afiliados,Media,337,,4.23,,,,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,PP,144,32.0,17.73,10.89,27.53,79.7,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,PSOE,144,51.0,45.1,34.66,56.0,79.7,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,Nacionalistas y regionalistas,144,10.0,6.76,3.01,14.48,79.7,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,Sumar,144,32.0,17.8,10.94,27.61,79.7,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,"Otros, blanco y nulo",144,10.0,4.38,1.61,11.33,79.7,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Antiguos afiliados,Vox,144,9.0,8.24,3.96,16.36,79.7,,peso
+Votó en 2023,España,Asalariados 18-64,Antiguos afiliados,Sí,167,154.0,88.82,80.76,93.76,91.8,,peso
+Le cuesta llegar a fin de mes,España,Asalariados 18-64,Antiguos afiliados,Sí,173,63.0,39.37,30.16,49.4,95.4,,peso
+Ideología media (1-10),España,Asalariados 18-64,Antiguos afiliados,Media,170,,4.42,,,,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,PSOE,562,136.0,27.24,20.63,35.02,144.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,PP,562,181.0,29.86,23.0,37.78,144.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,Nacionalistas y regionalistas,562,48.0,7.2,4.0,12.61,144.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,Sumar,562,68.0,13.26,8.67,19.76,144.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,"Otros, blanco y nulo",562,53.0,8.38,4.87,14.05,144.2,,peso
+Voto 2023 (votantes),España,Asalariados 18-64,Nunca afiliados,Vox,562,76.0,14.06,9.31,20.67,144.2,,peso
+Votó en 2023,España,Asalariados 18-64,Nunca afiliados,Sí,712,608.0,84.63,79.11,88.9,208.0,,peso
+Le cuesta llegar a fin de mes,España,Asalariados 18-64,Nunca afiliados,Sí,754,264.0,43.93,37.69,50.36,232.0,,peso
+Ideología media (1-10),España,Asalariados 18-64,Nunca afiliados,Media,723,,5.14,,,,,peso
+Participación activa,Comunitat Valenciana,Asalariados 18-64,Afiliados,Participa activamente,45,13.0,29.58,17.97,44.6,42.1,n<100,peso_ccaa
+Participación activa,Comunitat Valenciana,Población 18+,Afiliados,Participa activamente,57,16.0,28.63,18.23,41.92,52.9,n<100,peso_ccaa
+Tasa de afiliación por clase subjetiva,Comunitat Valenciana,Asalariados 18-64,Clase subjetiva,Alta o media-alta,11,2.0,16.08,4.07,46.4,10.4,n<100,peso_ccaa
+Tasa de afiliación por clase subjetiva,Comunitat Valenciana,Asalariados 18-64,Clase subjetiva,Media-media,79,23.0,27.71,18.81,38.81,74.0,n<100,peso_ccaa
+Tasa de afiliación por clase subjetiva,Comunitat Valenciana,Asalariados 18-64,Clase subjetiva,Media-baja,23,8.0,31.72,16.09,52.94,21.3,n<100,peso_ccaa
+Tasa de afiliación por clase subjetiva,Comunitat Valenciana,Asalariados 18-64,Clase subjetiva,Trabajadora,20,7.0,34.57,17.21,57.31,18.2,n<100,peso_ccaa
+Tasa de afiliación por clase subjetiva,Comunitat Valenciana,Asalariados 18-64,Clase subjetiva,Baja o pobre,26,5.0,16.71,6.7,35.91,24.0,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Afiliados,PP,39,13.0,31.05,18.44,47.28,36.3,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Afiliados,PSOE,39,16.0,42.66,28.05,58.67,36.3,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Afiliados,Sumar,39,7.0,19.53,9.85,35.05,36.3,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Afiliados,Vox,39,3.0,6.76,2.1,19.69,36.3,n<100,peso_ccaa
+Votó en 2023,Comunitat Valenciana,Asalariados 18-64,Afiliados,Sí,43,40.0,91.64,79.04,96.96,40.1,n<100,peso_ccaa
+Le cuesta llegar a fin de mes,Comunitat Valenciana,Asalariados 18-64,Afiliados,Sí,44,11.0,23.39,13.14,38.11,41.8,n<100,peso_ccaa
+Ideología media (1-10),Comunitat Valenciana,Asalariados 18-64,Afiliados,Media,45,,3.97,,,,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,PSOE,19,3.0,17.18,6.19,39.5,18.4,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,Sumar,19,7.0,38.09,19.87,60.41,18.4,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,PP,19,9.0,44.73,24.97,66.31,18.4,n<100,peso_ccaa
+Votó en 2023,Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,Sí,21,20.0,96.33,78.46,99.47,20.3,n<100,peso_ccaa
+Le cuesta llegar a fin de mes,Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,Sí,22,9.0,42.61,24.38,63.09,21.3,n<100,peso_ccaa
+Ideología media (1-10),Comunitat Valenciana,Asalariados 18-64,Antiguos afiliados,Media,22,,4.48,,,,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,Sumar,68,14.0,20.77,12.59,32.3,63.1,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,PSOE,68,19.0,29.26,19.49,41.41,63.1,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,"Otros, blanco y nulo",68,6.0,9.22,4.25,18.87,63.1,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,Vox,68,9.0,13.55,7.18,24.1,63.1,n<100,peso_ccaa
+Voto 2023 (votantes),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,PP,68,20.0,27.2,17.77,39.25,63.1,n<100,peso_ccaa
+Votó en 2023,Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,Sí,89,73.0,80.09,70.2,87.29,82.1,n<100,peso_ccaa
+Le cuesta llegar a fin de mes,Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,Sí,96,41.0,44.06,34.15,54.47,87.9,n<100,peso_ccaa
+Ideología media (1-10),Comunitat Valenciana,Asalariados 18-64,Nunca afiliados,Media,91,,4.83,,,,n<100,peso_ccaa
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por defender sus intereses,439,134.0,32.4,26.89,38.45,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por informarse,439,35.0,6.99,4.43,10.86,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Porque de forma conjunta se pueden lograr más objetivos que individualmente,439,160.0,35.63,29.93,41.76,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por obligación profesional,439,30.0,8.52,5.65,12.65,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Porque considera que la implicación personal o ciudadana es necesaria,439,27.0,5.87,3.56,9.52,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por ocupar el tiempo en una actividad que le gusta,439,3.0,0.59,0.14,2.55,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,"Por poner en práctica sus ideas, valores, principios",439,37.0,7.17,4.58,11.08,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por tradición familiar,439,4.0,1.1,0.36,3.33,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Otros motivos,439,7.0,1.45,0.54,3.84,248.4,,peso
+Motivo para pertenecer (afiliados),España,Población 18+,Afiliados,Por relacionarse con otras personas,439,2.0,0.28,0.04,2.04,248.4,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque consideraba que la implicación personal o ciudadana era necesaria,485,38.0,5.87,3.33,10.15,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,"Porque ponía en práctica sus ideas, valores, principios",485,61.0,11.08,7.38,16.31,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque defendía sus intereses,485,162.0,38.15,31.57,45.2,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por obligación profesional,485,43.0,8.9,5.63,13.78,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque de forma conjunta se podían lograr más objetivos que individualmente,485,142.0,24.87,19.28,31.44,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque se relacionaba con otras personas,485,4.0,0.98,0.26,3.63,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por informarse,485,17.0,5.17,2.82,9.28,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Otros motivos,485,10.0,2.87,1.28,6.32,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por tradición familiar,485,1.0,0.18,0.01,2.31,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por amistad,485,3.0,0.84,0.2,3.42,191.5,,peso
+Motivo por el que perteneció (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por ocupar el tiempo en una actividad que le gustaba,485,4.0,1.08,0.3,3.78,191.5,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,"Por circunstancias personales (edad, enfermedad, cambio de residencia, etc.)",483,134.0,31.76,25.57,38.67,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,"Por motivos profesionales (le relevaron de sus funciones, cambió de empleo, etc.)",483,107.0,24.47,18.91,31.03,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque no servía para nada,483,67.0,11.91,8.05,17.27,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,"Por extinción de la asociación o grupo (cierre de empresa, finalización de estudios, etc.)",483,19.0,2.49,1.05,5.81,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Otros motivos,483,31.0,6.44,3.75,10.86,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque surgieron discrepancias con otros miembros de la organización o asociación,483,51.0,9.02,5.73,13.94,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Por falta de tiempo,483,30.0,7.29,4.38,11.87,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque la causa o tema que defendía dejó de ser importante para Ud.,483,42.0,6.34,3.67,10.73,191.0,,peso
+Motivo para dejarlo (antiguos afiliados),España,Población 18+,Antiguos afiliados,Porque se aburría,483,2.0,0.27,0.03,2.48,191.0,,peso

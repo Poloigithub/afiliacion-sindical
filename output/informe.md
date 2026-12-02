@@ -101,6 +101,31 @@ Dos fuentes que **no se combinan**, porque difieren en pregunta, modo, universo 
 
 Las rondas sueltas, la jornada parcial, los menores de 25 y todos los grupos del CIS tienen menos de 100 casos y van marcados en la tabla.
 
+## 5 bis. Análisis ampliado
+
+Los resultados completos, con gráficos interactivos, están en la [web](https://poloigithub.github.io/afiliacion-sindical/) (código en `web/`). Las cifras salen de estas tablas:
+
+- **Desafiliación** ([es_desafiliacion](tablas/es_desafiliacion.md)): los antiguos afiliados oscilan entre el 4 % y el 10 % de los asalariados hasta 2010, y entre el 10 % y el 13 % desde 2014.
+- **Género y edad** ([es_genero_edad](tablas/es_genero_edad.md), [es_brechas_ajustadas](tablas/es_brechas_ajustadas.md)):
+  - En 2002 las mujeres se afiliaban la mitad que los hombres (9,7 % frente a 18,8 %); en 2023 más (17,4 % frente a 14,3 %). Son el 54 % de los afiliados.
+  - A igualdad de empleo la brecha de sexo no es significativa (odds ratio 0,90).
+  - La de edad es grande: menos del 10 % de los menores de 35 y una de cada cuatro personas de 50 a 64.
+- **Generaciones y envejecimiento** ([es_cohortes](tablas/es_cohortes.md), [es_envejecimiento](tablas/es_envejecimiento.md)): la edad media de los afiliados pasa de 42 a 48 años. A la misma edad, las generaciones jóvenes no se afilian menos que las anteriores.
+- **Clase, renta y tamaño** ([es_clase_renta](tablas/es_clase_renta.md), [es_tamano](tablas/es_tamano.md)):
+  - De 12,3 % entre los trabajadores no cualificados a 18,7 % entre directivos y profesionales.
+  - La lógica sociocultural (enseñanza, sanidad) es la más afiliada (24,6 %).
+  - De 8,2 % en centros de menos de 10 personas a 31,3 % en los de más de 500.
+- **Modelo** ([es_modelo](tablas/es_modelo.md)): sector público (odds ratio 3,2), centro de menos de 10 (0,46), temporal (0,58) y menores de 25 (0,26) son los efectos más fuertes.
+- **Voto** ([es_voto](tablas/es_voto.md), [cis_politica](tablas/cis_politica.md)): los afiliados votan más y más al PSOE y a Sumar, pero alrededor de un tercio votó al PP o a Vox en 2023. Ideología media en el CIS: 4,2 los afiliados frente a 5,1 quienes nunca lo han sido.
+- **Participación y motivos** ([cis_politica](tablas/cis_politica.md)):
+  - Un tercio de los afiliados participa activamente.
+  - Se afilian para lograr más juntos (36 %) o defender sus intereses (32 %).
+  - Lo dejan por circunstancias personales (32 %) o de empleo (25 %).
+- **Europa** ([eu_ranking_2023](tablas/eu_ranking_2023.md), [eu_mediana](tablas/eu_mediana.md), [eu_brechas](tablas/eu_brechas.md)):
+  - España es la 17.ª de 30 en 2023 (15,8 %); en 2002 era la última de 21.
+  - La mediana europea cae del 29,7 % al 16,5 %.
+  - La brecha de género española es nula; las de edad y sector siguen la pauta europea.
+
 ## 6. Diferencias con los estudios originales
 
 | Estudio | Qué se reproduce | Diferencias y por qué |

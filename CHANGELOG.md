@@ -4,6 +4,14 @@
 
 ## 2026-12-02
 
+### Pasos 7-10: análisis ampliado y web
+- `src/07_espana_detalle.py`: desafiliación, género y edad, generaciones, envejecimiento, tamaño del centro, clase (Oesch) y renta, actitudes, voto y modelo logístico. Ocho tablas `es_*.csv`.
+- `src/08_europa.py`: tasas por país y ronda, ranking 2023, mediana europea y brechas por país. Tablas `eu_*.csv` y gráfico `eu_ranking_2023.png`.
+- `src/09_cis_politica.py`: participación activa, motivos para pertenecer y para dejarlo, voto 2023, ideología y clase subjetiva (`cis_politica.csv`).
+- `src/01_load_ess.py`: añade `voto_participo` y `voto_bloque` (2019 y 2023). `src/03_load_cis.py`: añade motivos, voto, ideología, clase subjetiva y fin de mes. `src/comun.py`: `clase_oesch`.
+- `src/10_web.py` y `web/`: web estática con 12 secciones y metodología, publicada con GitHub Pages.
+- Documentación de cada tabla nueva y de la metodología (clase de Oesch, modelo, Europa, CIS, web).
+
 ### Informe y presentación
 - `output/informe.md`: secciones 1 (metodología breve) y 6 (diferencias con los estudios originales) y limitaciones ampliadas.
 - Presentación-resumen actualizada con las cifras finales (11 diapositivas, una nueva sobre grupos en España).

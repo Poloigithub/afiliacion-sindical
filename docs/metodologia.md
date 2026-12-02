@@ -114,6 +114,70 @@ En la variante, el nombre son las dos categorías más sobrerrepresentadas del c
 - 2020 es autocumplimentado.
 - La ocupación pasa de ISCO-88 a ISCO-08.
 
+## Análisis de detalle para España (paso 7)
+
+`src/07_espana_detalle.py`, sobre asalariados ocupados de 16 a 64 años (U1) con `pspwght`:
+
+- **Desafiliación:** % de afiliados actuales, antiguos y nunca afiliados por ronda (`mbtru` 1/2/3).
+- **Género y edad:** tasas por sexo, edad y sus cruces con ronda, sector, contrato, jornada y clase. Peso de las mujeres entre los afiliados frente a su peso entre los asalariados: si coinciden, mujeres y hombres se afilian igual.
+- **Generaciones:** la cohorte es el año de la ronda menos la edad, agrupado en 5 tramos. Se sigue a cada cohorte a lo largo de las rondas según su edad media. Si las curvas de distintas cohortes se superponen, la diferencia entre jóvenes y mayores es de edad (ciclo vital), no de generación. Solo se muestran puntos con 50 casos o más.
+- **Envejecimiento:** edad media, % de 50 años o más, % de mujeres, del sector público y de universitarios entre los afiliados de cada ronda.
+- **Modelo multivariante:** regresión logística (statsmodels, GLM binomial) de `afiliado` sobre sexo, grupo de edad, estudios, contrato, jornada, sector, tamaño del centro y efectos fijos de ronda.
+  - **Muestra:** rondas 4–11 sin la 6, porque el sector existe desde 2008; n = 5.271 casos completos.
+  - **Pesos y errores:** `pspwght` normalizado a media 1 como peso de frecuencia y errores robustos HC1.
+  - **Salidas:** odds ratios con IC 95 %, y **tasas ajustadas**: la probabilidad media predicha si todos los casos tuvieran la categoría, con el resto de características igual (efecto marginal medio). Comparar la tasa observada con la ajustada separa el efecto propio de un grupo del efecto de su composición.
+- **Voto:** participación en las últimas generales (`vote`, entre quienes podían votar) en todas las rondas, y bloque votado en las generales de 2019 y 2023 (rondas 10 y 11) para la población de 16 años o más. La armonización de partidos está en [variables.md](variables.md).
+
+### Clase social: esquema de Oesch
+
+La ESS no trae una variable de clase. `comun.clase_oesch` la construye para los asalariados a partir de la ocupación (ISCO-88 en las rondas 1–5 e ISCO-08 en las 6–11), siguiendo la lógica del esquema de Oesch (2006):
+
+- **Lógica de trabajo (horizontal):**
+
+| Lógica | ISCO-08 | ISCO-88 (cuando difiere) |
+|---|---|---|
+| Técnica | 21, 25, 31, 35 | 21, 31 |
+| Organizativa | 1, 24, 33 | 1, 241 y 341–344 |
+| Sociocultural | 22, 23, 26, 32, 34 | 22, 23, 32, 33, resto de 24 y de 34 |
+| Administrativa | 4 | |
+| Servicios | 5, 91, 94, 95, 96 | 5, 91 |
+| Producción | 6, 7, 8, 92, 93 | |
+
+- **Nivel de cualificación (vertical):** servicio alto (ISCO 1–2), servicio bajo (ISCO 3), trabajadores cualificados (ISCO 4–8) y no cualificados (ISCO 9).
+- **Simplificaciones:** las fuerzas armadas (ISCO 0) quedan sin clase. Es una simplificación del esquema de 16 clases, que distingue además autónomos y empleadores y usa el nivel de cualificación de cada ocupación concreta. Para asalariados ocupados, las dos dimensiones recogen lo esencial.
+
+## Comparación europea (paso 8)
+
+`src/08_europa.py` carga los ficheros integrados con todos los países (en la ronda 10, el cara a cara y el autocumplimentado) y aplica el mismo universo U1 con `pspwght`, que se usa dentro de cada país.
+
+- **Ranking:** tasas por país y ronda; ranking de 2023 (ronda 11, 30 países).
+- **Mediana europea:** se calcula sobre los países presentes en cada ronda, sin ponderar por población: cada país pesa igual y la composición cambia entre rondas (21 a 31 países).
+- **Brechas por país:** para 2018–2023 (rondas 9–11, países con al menos dos rondas) se calculan cinco diferencias en puntos:
+  - mujeres − hombres;
+  - 16–34 − 50–64 años;
+  - público − privado;
+  - temporal − indefinido;
+  - no cualificados − directivos y profesionales.
+
+  Se guarda el n del grupo más pequeño de cada brecha.
+- **Agrupación descriptiva:** países con sistema de Gante (DK, SE, FI, IS, BE: los sindicatos gestionan el seguro de desempleo), mediterráneos y resto.
+
+## CIS 3490: participación, motivos y política (paso 9)
+
+`src/09_cis_politica.py` analiza lo que solo tiene el CIS:
+- **Participación activa:** `ASOCIACIONES_2` = 1 frente a 2.
+- **Motivos:** el principal para pertenecer (`ASOCIAPARTI_2`), el de haber pertenecido (`ASOCIAPASADO_2`) y el de haberlo dejado (`ASOCIANOPAR_2`).
+- **Política:** recuerdo de voto en las generales de 2023 agrupado en bloques, participación, ideología (1–10) y dificultad para llegar a fin de mes, según la situación de afiliación.
+- **Clase subjetiva:** tasa de afiliación según la clase con la que se identifica cada persona.
+
+**Universos:** asalariados de 18 a 64 años, salvo los motivos, que usan a toda la población de 18 años o más (439 afiliados y 483 antiguos afiliados). En la Comunitat Valenciana solo se publica la participación activa, marcada como n < 100.
+
+## Web (paso 10)
+
+`src/10_web.py` reúne en `web/datos.js` las cifras de las tablas de `output/tablas/`, sin recalcular nada. `web/index.html`, `web/graficos.js` (gráficos SVG propios, sin dependencias) y `web/app.js` las dibujan.
+- **Gráficos:** paleta categórica validada para modo claro y oscuro; los grupos con n < 100 se pintan en color claro y con asterisco; tooltips con IC y n en cada elemento.
+- **Publicación:** se publica con GitHub Pages desde la carpeta `web/` (flujo `.github/workflows/pages.yml`).
+
 ## Diferencias con los estudios originales
 
 | Estudio | Diferencia | Por qué |

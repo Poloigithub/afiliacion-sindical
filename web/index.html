@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Quién está afiliado a un sindicato en España?</title>
+<meta name="description" content="Análisis de la afiliación sindical en España, la Comunitat Valenciana y Europa con la European Social Survey (2002-2023) y el CIS.">
+<meta name="author" content="@poloi">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice" aria-label="Secciones">
+  <a href="#cuantos">1. Cuántos</a>
+  <a href="#desafiliacion">2. Desafiliación</a>
+  <a href="#quienes">3. Quiénes</a>
+  <a href="#genero">4. Género y edad</a>
+  <a href="#generaciones">5. Generaciones</a>
+  <a href="#clase">6. Clase y renta</a>
+  <a href="#factores">7. Qué pesa más</a>
+  <a href="#politica">8. Ideas y voto</a>
+  <a href="#participacion">9. Por qué se afilian</a>
+  <a href="#europa">10. Europa</a>
+  <a href="#cv">11. C. Valenciana</a>
+  <a href="#tipologia">12. Tipos de afiliados</a>
+  <a href="#metodo">Metodología</a>
+</nav>
+<main>
+<p class="cabecera">Elaborado por <b>@poloi</b> · <a href="#autoria">usando Claude Opus 5.5</a> · 2 de diciembre de 2026 · <a href="https://github.com/Poloigithub/afiliacion-sindical">datos y código</a></p>
+<h1>¿Quién está afiliado a un sindicato en España?</h1>
+<p>Este análisis usa veinte años de la <b>European Social Survey</b> (ESS, 2002-2023) y un estudio del <b>CIS</b> de diciembre de 2024 para responder a cuatro preguntas: cuántos asalariados están afiliados, quiénes son, qué piensan y votan, y cómo se compara España con Europa y la Comunitat Valenciana con España. Las principales lecturas:</p>
+<ul class="claves">
+  <li><b>Uno de cada seis asalariados está afiliado</b> (16,8 % en la ESS 2002-2023; 23,3 % en el CIS de 2024), sin una tendencia clara en dos décadas.</li>
+  <li><b>España no ha cambiado; Europa ha bajado hacia España.</b> La mediana europea cae del 29,7 % al 16,5 %. España pasa de ser la última de 21 países en 2002 a la 17.ª de 30 en 2023.</li>
+  <li><b>Las mujeres ya se afilian tanto o más que los hombres.</b> En 2002 la mitad (9,7 % frente a 18,8 %); en 2023, 17,4 % frente a 14,3 %. Hoy son el 54 % de los afiliados.</li>
+  <li><b>La afiliación envejece.</b> La edad media de los afiliados sube de 42 a 48 años. Los jóvenes se afilian poco, pero no menos que los jóvenes de generaciones anteriores a la misma edad.</li>
+  <li><b>El empleo pesa más que la persona.</b> En el sector público la afiliación casi triplica la del privado; un contrato temporal o un centro de trabajo pequeño la reducen a la mitad o menos. A igualdad de empleo, el sexo no marca diferencias.</li>
+  <li><b>Los afiliados votan más y más a la izquierda,</b> pero alrededor de un tercio vota al PP o a Vox.</li>
+  <li><b>La Comunitat Valenciana está en la media española</b> en las dos fuentes.</li>
+</ul>
+<div class="nota-metodo"><b>Cómo leer los datos.</b> «Afiliado» es quien declara estar afiliado ahora a un sindicato (en la ESS, «u organización similar»). Salvo que se indique otra cosa, la población son los <b>asalariados ocupados de 16 a 64 años</b>. Todas las cifras están ponderadas y llevan un intervalo de confianza del 95 % (la línea fina o la banda). Las cifras con menos de 100 casos aparecen en color claro y con asterisco: son poco fiables. Pasa el ratón (o toca) para ver el detalle. <a href="#metodo">Metodología completa</a>.</div>
+
+<section id="cuantos">
+<h2><span class="num">1.</span>Uno de cada seis asalariados está afiliado, y así lleva veinte años</h2>
+<p class="entradilla">La afiliación declarada oscila entre el 13,5 % (2008) y el 21 % (2020) sin una tendencia clara: los intervalos de rondas consecutivas casi siempre se solapan.</p>
+<div class="grafico" id="g-evolucion"></div>
+<p class="nota">ESS, España. 2012: la encuesta no recogió la afiliación en España. 2020: cuestionario autocumplimentado (no presencial), con más respuestas de universitarios: el pico de ese año no debe leerse como una subida real.</p>
+<p>La serie azul es la población de referencia de este análisis. La naranja reproduce la de <a href="https://doi.org/10.5209/stra.85831">Martín Artiles (2023)</a>, que daba un 11,5 % en 2002 y un 14,4 % en 2020: con su definición obtenemos un 10,9 % y un 15,9 %.</p>
+<div class="cifras">
+  <div class="cifra"><b>16,8 %</b><span>ESS 2002-2023, asalariados ocupados 16-64 (n = 7.787)</span></div>
+  <div class="cifra"><b>15,8 %</b><span>ESS 2023 (ronda 11)</span></div>
+  <div class="cifra"><b>23,3 %</b><span>CIS 3490, diciembre de 2024, asalariados 18-64</span></div>
+</div>
+<div class="nota-metodo"><b>¿Por qué el CIS da más?</b> Pregunta por pertenecer a «un sindicato» dentro de una batería sobre asociaciones (la ESS añade «u organización similar»), es telefónica con cuotas (la ESS es presencial y probabilística) y su peso ajusta mucho por estudios. No se combinan: cada fuente se compara consigo misma.</div>
+</section>
+
+<section id="desafiliacion">
+<h2><span class="num">2.</span>Desde 2014 hay más asalariados que estuvieron afiliados y lo dejaron</h2>
+<p class="entradilla">La ESS distingue entre quien está afiliado ahora y quien lo estuvo. Los antiguos afiliados oscilan entre el 4 % y el 10 % de los asalariados hasta 2010, y entre el 10 % y el 13 % desde 2014 (9,7 % en 2023).</p>
+<div class="grafico" id="g-desafiliacion"></div>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años, % ponderado.</p>
+<p>Según el CIS, la mayoría de quienes lo dejan lo hacen por <b>circunstancias personales</b> (32 %) o <b>cambios de empleo</b> (25 %); solo el 12 % porque «no servía para nada» (sección 9).</p>
+</section>
+
+<section id="quienes">
+<h2><span class="num">3.</span>El sector público casi triplica la afiliación del privado</h2>
+<p class="entradilla">Las diferencias más grandes no son de sexo ni de estudios, sino de dónde y cómo se trabaja: sector, contrato, edad y tamaño de la empresa.</p>
+<div class="botones" id="b-grupos" role="group" aria-label="Variable"></div>
+<div class="grafico" id="g-grupos"></div>
+<p class="nota">ESS 2002-2023 agregada (sin 2012), asalariados ocupados de 16 a 64 años. El contrato existe desde 2004 y el sector desde 2008. Ocupación: ISCO-88 hasta 2010, ISCO-08 desde 2012.</p>
+<h3>Cuanto más grande la empresa, más afiliación</h3>
+<div class="grafico" id="g-tamano"></div>
+<p class="nota">Tamaño del establecimiento (centro de trabajo), no de la empresa entera.</p>
+</section>
+
+<section id="genero">
+<h2><span class="num">4.</span>Las mujeres han alcanzado a los hombres; la edad sigue marcando la distancia</h2>
+<p class="entradilla">En 2002 los hombres se afiliaban el doble que las mujeres. Veinte años después la brecha ha desaparecido e incluso se ha invertido, y las mujeres son ya más de la mitad de los afiliados.</p>
+<p class="titulo-graf">Tasa de afiliación de hombres y mujeres por ronda</p>
+<div class="grafico" id="g-sexo-ronda"></div>
+<p class="titulo-graf">Peso de las mujeres entre los afiliados y entre los asalariados</p>
+<div class="grafico" id="g-mujeres"></div>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años. Si los dos porcentajes coinciden, mujeres y hombres se afilian igual.</p>
+<h3>La edad pesa mucho más que el sexo</h3>
+<p>Entre los menores de 35 se afilia menos de uno de cada diez; entre los de 50 a 64, uno de cada cuatro. La pauta es la misma en hombres y mujeres.</p>
+<div class="grafico" id="g-sexo-edad"></div>
+<div class="dos">
+  <div><p class="titulo-graf">Por sector</p><div class="grafico" id="g-sexo-sector"></div></div>
+  <div><p class="titulo-graf">Por contrato</p><div class="grafico" id="g-sexo-contrato"></div></div>
+</div>
+<p class="titulo-graf">Por clase: las mujeres están más afiliadas arriba y menos abajo</p>
+<div class="grafico" id="g-sexo-clase"></div>
+<p>En las ocupaciones de directivos y profesionales las mujeres se afilian más que los hombres (22 % frente a 15,5 %), sobre todo por la enseñanza y la sanidad públicas. Entre los trabajadores cualificados y no cualificados ocurre lo contrario.</p>
+<h3>Brecha bruta frente a brecha ajustada</h3>
+<p>¿Las diferencias por sexo y edad se deben a la persona o a su empleo? Un modelo estadístico (sección 7) calcula la tasa que tendría cada grupo si tuviera el mismo empleo, estudios y contrato que el resto.</p>
+<div class="grafico" id="g-ajustadas"></div>
+<p class="nota">ESS 2008-2023 (sin 2012), asalariados de 16 a 64 años. «Ajustada»: probabilidad media predicha si todo el mundo perteneciera a ese grupo, manteniendo lo demás igual.</p>
+<p>La brecha de edad se reduce pero sigue siendo grande: un joven de 16 a 24 años con el mismo empleo que un adulto sigue afiliándose mucho menos. La brecha de sexo, a igualdad de empleo, es de poco más de un punto y no es estadísticamente significativa.</p>
+<div class="nota-metodo"><b>Los jóvenes y el contrato.</b> Entre los menores de 35 la diferencia entre temporales e indefinidos es pequeña (7,6 % frente a 9,8 %): incluso con contrato fijo, los jóvenes se afilian poco. Es a partir de los 35 cuando el contrato marca la diferencia (19,9 % frente a 11,8 % entre los 35 y los 49 años).</div>
+<div class="grafico" id="g-edad-contrato"></div>
+</section>
+
+<section id="generaciones">
+<h2><span class="num">5.</span>La afiliación envejece, pero los jóvenes no se afilian menos que antes</h2>
+<p class="entradilla">La edad media de los afiliados sube de 42 a 48 años y casi la mitad tiene 50 o más. Pero no es que las nuevas generaciones rechacen el sindicato: a la misma edad, se afilian igual o algo más que las anteriores.</p>
+<p class="titulo-graf">Edad media de los afiliados y de los asalariados</p>
+<div class="grafico" id="g-edad-media"></div>
+<p class="titulo-graf">Afiliación según la edad, por generación</p>
+<div class="grafico" id="g-cohortes"></div>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años. Cada línea sigue a una generación (año de nacimiento) a lo largo de las rondas; el eje horizontal es su edad media en cada ronda. Solo puntos con 50 casos o más.</p>
+<p>Las líneas de las distintas generaciones se superponen: lo que cambia es la edad, no la generación. El envejecimiento de los afiliados refleja sobre todo el envejecimiento de los propios asalariados y que la afiliación llega tarde, con la estabilidad laboral.</p>
+<div id="t-envejecimiento"></div>
+</section>
+
+<section id="clase">
+<h2><span class="num">6.</span>Más cualificación y más renta, más afiliación (salvo en la cima)</h2>
+<p class="entradilla">Los sindicatos no se concentran en los trabajadores con peores condiciones: los no cualificados y los hogares de menos renta se afilian menos.</p>
+<p class="titulo-graf">Por nivel de cualificación (clase)</p>
+<div class="grafico" id="g-clase-nivel"></div>
+<p class="titulo-graf">Por tipo de trabajo (clase)</p>
+<div class="grafico" id="g-clase-logica"></div>
+<p class="titulo-graf">Por decil de ingresos del hogar (2008-2023)</p>
+<div class="grafico" id="g-deciles"></div>
+<p class="titulo-graf">Por cómo se vive con los ingresos del hogar</p>
+<div class="grafico" id="g-percepcion"></div>
+<div class="nota-metodo"><b>Clase social.</b> La ESS no trae una variable de clase: la construimos con el esquema de Oesch, estándar en la sociología europea, a partir de la ocupación (ISCO). Distinguimos el nivel de cualificación (directivos y profesionales, técnicos, trabajadores cualificados y no cualificados) y la lógica de trabajo (técnica, organizativa, sociocultural, administrativa, servicios y producción). Es una versión simplificada para asalariados.</div>
+<p>La lógica sociocultural (enseñanza, sanidad, trabajo social, cultura) es la más afiliada (24,6 %), muy por encima de la producción industrial (15 %), el núcleo histórico del sindicalismo.</p>
+</section>
+
+<section id="factores">
+<h2><span class="num">7.</span>Qué pesa más: el sector público y la estabilidad, no el sexo ni los estudios</h2>
+<p class="entradilla">Un modelo de regresión logística mide el efecto de cada característica manteniendo las demás constantes. Un valor de 2 significa que se duplica la probabilidad relativa (odds) de estar afiliado; 0,5, que se reduce a la mitad.</p>
+<div class="grafico" id="g-modelo"></div>
+<p class="nota" id="n-modelo"></p>
+<p>Trabajar en el sector público multiplica por tres la probabilidad relativa de estar afiliado. Un centro de trabajo de menos de 10 personas, un contrato temporal o tener menos de 35 años la reducen a la mitad o menos. Los universitarios, a igualdad de sector y ocupación, se afilian algo menos. El sexo y la jornada parcial no tienen un efecto significativo una vez se tiene en cuenta todo lo demás.</p>
+</section>
+
+<section id="politica">
+<h2><span class="num">8.</span>Los afiliados votan más y más a la izquierda, pero un tercio vota a la derecha</h2>
+<p class="entradilla">Los afiliados se sitúan más a la izquierda, participan más en las elecciones y votan más al PSOE y a Sumar. Aun así, alrededor de un tercio votó al PP o a Vox en 2023.</p>
+<p class="titulo-graf">Voto en las generales de julio de 2023 (CIS 3490, asalariados de 18 a 64 años que votaron)</p>
+<div class="grafico" id="g-voto-cis"></div>
+<p class="titulo-graf">Voto en las generales de julio de 2023 (ESS ronda 11, población de 16 años o más que votó)</p>
+<div class="grafico" id="g-voto-ess"></div>
+<p class="nota">Las dos encuestas coinciden en lo principal (más PSOE y Sumar, menos Vox entre los afiliados) pero no en el peso del PP entre los afiliados (22 % en el CIS, 31 % en la ESS): las muestras de afiliados son pequeñas y los intervalos amplios.</p>
+<p class="titulo-graf">Participación en las últimas elecciones generales (ESS)</p>
+<div class="grafico" id="g-participacion"></div>
+<p class="titulo-graf">Actitudes según la situación de afiliación (ESS, población de 16 años o más)</p>
+<div id="t-actitudes"></div>
+<p class="nota">Medias ponderadas. Izquierda-derecha de 0 a 10; igualitarismo de 1 a 5 («el gobierno debería reducir las diferencias de ingresos»: 5 = muy de acuerdo); satisfacción con la democracia y religiosidad de 0 a 10. En el CIS (escala 1-10), la ideología media es 4,2 entre los afiliados y 5,1 entre quienes nunca lo estuvieron.</p>
+</section>
+
+<section id="participacion">
+<h2><span class="num">9.</span>Un tercio participa activamente; se afilian para lograr más juntos y defender sus intereses</h2>
+<p class="entradilla">El CIS 3490 es la única fuente que pregunta si el afiliado participa activamente y por qué pertenece al sindicato o lo dejó.</p>
+<div class="grafico" id="g-activos"></div>
+<p class="titulo-graf">Motivo principal para pertenecer (afiliados)</p>
+<div class="grafico" id="g-motivos"></div>
+<p class="titulo-graf">Motivo para dejarlo (antiguos afiliados)</p>
+<div class="grafico" id="g-abandono"></div>
+<p class="nota">CIS 3490, diciembre de 2024, población de 18 años o más (439 afiliados y 483 antiguos afiliados). Peso PESO.</p>
+<h3>Clase con la que se identifican</h3>
+<p>Entre quienes se consideran de <b>clase trabajadora</b> se afilia el 41 %, casi el doble que en las clases medias.</p>
+<div class="grafico" id="g-clase-subjetiva"></div>
+<p class="nota">CIS 3490, asalariados de 18 a 64 años: % de afiliados según la clase social con la que se identifican.</p>
+</section>
+
+<section id="europa">
+<h2><span class="num">10.</span>España no ha cambiado: Europa ha bajado hacia España</h2>
+<p class="entradilla">En 2002 España era el país con menos afiliación de los 21 de la ESS. En 2023 es el 17.º de 30, casi en la mediana, porque la afiliación ha caído en buena parte de Europa mientras en España se mantenía.</p>
+<p class="titulo-graf">España frente a la mediana de los países europeos</p>
+<div class="grafico" id="g-eu-evolucion"></div>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años. Banda: entre el percentil 25 y el 75 de los países. La lista de países cambia entre rondas.</p>
+<p class="titulo-graf">Afiliación en 2023 por país</p>
+<div class="grafico" id="g-eu-ranking"></div>
+<p class="nota">ESS ronda 11 (2023-2024). Los países nórdicos y Bélgica tienen sistemas de Gante, en los que los sindicatos gestionan el seguro de desempleo.</p>
+<h3>¿Es España un caso típico?</h3>
+<p>Diferencia en puntos entre dos grupos en cada país (2018-2023). En casi toda Europa los jóvenes se afilian menos y el sector público más; España sigue la pauta general. La brecha de género en España es prácticamente nula.</p>
+<div class="botones" id="b-brechas" role="group" aria-label="Brecha"></div>
+<div class="grafico" id="g-eu-brechas"></div>
+<p class="nota">ESS rondas 9-11 agregadas, asalariados ocupados de 16 a 64 años, peso pspwght. Puntos con casos insuficientes (menos de 100 en algún grupo) en color claro.</p>
+</section>
+
+<section id="cv">
+<h2><span class="num">11.</span>La Comunitat Valenciana, en la media española</h2>
+<p class="entradilla">Ninguna de las dos fuentes muestra una diferencia significativa entre la Comunitat Valenciana y el conjunto de España.</p>
+<div class="grafico" id="g-cv"></div>
+<p class="nota">ESS: asalariados ocupados de 16 a 64 años, rondas 3-11 (las rondas 1-2 no identifican la comunidad; 2012 sin dato). CIS 3490: asalariados de 18 a 64 años, peso autonómico PESOCCAA.</p>
+<div class="nota-metodo"><b>Muestras pequeñas.</b> La ESS solo entrevista a entre 65 y 91 asalariados valencianos por ronda, así que hay que agregar rondas. El CIS tiene 163. Por eso no damos la evolución año a año ni cruces finos.</div>
+<p class="titulo-graf">Por grupos (ESS 2006-2023 agregada)</p>
+<div class="grafico" id="g-cv-grupos"></div>
+</section>
+
+<section id="tipologia">
+<h2><span class="num">12.</span>Tipos de afiliados: la estructura de Martín Artiles se mantiene, las proporciones no</h2>
+<p class="entradilla">Martín Artiles (2023) clasificó a los afiliados en cuatro clases con un análisis de correspondencias múltiples y un clúster jerárquico. Al replicarlo con los mismos datos aparecen los mismos ejes (estudios e ingresos; autónomos y microempresas), pero un reparto distinto.</p>
+<div id="t-tipologia"></div>
+<p class="nota">ESS, afiliados actuales de 16 años o más; cinco variables activas (tipo de organización, tamaño del centro, decil de ingresos, percepción de ingresos y estudios); 2 dimensiones; Ward con 4 grupos. La clase baja de servicios y el precariado salen fusionados en 2002-2020.</p>
+<p>Las causas posibles de la diferencia (cómo se agruparon los estudios, cómo se trataron los datos que faltan, el procedimiento de SPSS) no están documentadas en el artículo. Detalle en la <a href="https://github.com/Poloigithub/afiliacion-sindical/blob/main/docs/validacion.md">validación</a>.</p>
+</section>
+
+<section id="metodo">
+<h2>Metodología</h2>
+<h3>Fuentes</h3>
+<ul>
+  <li><b>European Social Survey (ESS)</b>, rondas 1 a 11 (2002-2023), ficheros integrados de ESS ERIC (licencia CC BY-NC-SA 4.0). 21.296 entrevistas en España; 39 países en la comparación europea. En 2020 España está en el fichero autocumplimentado.</li>
+  <li><b>CIS, estudio 3490</b> «Participación política» (diciembre de 2024), 2.562 entrevistas telefónicas, 312 en la Comunitat Valenciana. Origen de los datos: Centro de Investigaciones Sociológicas.</li>
+  <li>No se usa el <b>ISSP</b>: las condiciones de uso de GESIS prohíben procesar sus datos con sistemas de inteligencia artificial.</li>
+</ul>
+<h3>Definiciones</h3>
+<ul>
+  <li><b>Afiliado</b>: ESS, «¿Es o ha sido miembro de un sindicato u organización similar?» = «Sí, actualmente». CIS: pertenece a un sindicato, participe o no.</li>
+  <li><b>Población</b>: asalariados que trabajaron la semana anterior, de 16 a 64 años (CIS: 18 a 64). Para comparar con Martín Artiles se usa también la de asalariados actuales o pasados de 16 años o más.</li>
+  <li><b>Pesos</b>: ESS <code>pspwght</code> (post-estratificación); CIS <code>PESO</code> y, para la Comunitat Valenciana, <code>PESOCCAA</code>.</li>
+  <li><b>Intervalos de confianza</b> al 95 % de Wilson, con el tamaño efectivo de Kish para tener en cuenta los pesos (no recogen el diseño por conglomerados, así que pueden ser algo estrechos).</li>
+  <li><b>Modelo</b>: regresión logística ponderada con errores robustos, ESS 2008-2023 (n = 5.271).</li>
+  <li><b>Tipología</b>: análisis de correspondencias múltiples (2 dimensiones) y clúster jerárquico de Ward con k = 4, datos que faltan tratados como pasivos.</li>
+</ul>
+<h3>Limitaciones</h3>
+<ul>
+  <li>Es <b>afiliación declarada</b> en encuestas, no registrada por los sindicatos; no distingue entre sindicatos.</li>
+  <li>Rupturas de serie: sin dato en 2012; cuestionario distinto en 2020; la clasificación de ocupaciones cambia en 2012.</li>
+  <li>Las muestras de afiliados son pequeñas en cada ronda y muy pequeñas en la Comunitat Valenciana.</li>
+  <li>ESS y CIS no son comparables entre sí: el CIS da 6-7 puntos más.</li>
+</ul>
+<p>Todo el proceso es reproducible: el <a href="https://github.com/Poloigithub/afiliacion-sindical">repositorio</a> contiene el código, la documentación de cada variable y decisión, y las tablas con todas las cifras de esta página. Los microdatos se descargan de las fuentes oficiales.</p>
+<h3 id="autoria">Autoría</h3>
+<p>Análisis dirigido por <b>@poloi</b>. El código, las tablas, los gráficos y los textos los ha elaborado Claude Opus 5.5 (Anthropic) siguiendo sus indicaciones y decisiones, que están registradas en el <a href="https://github.com/Poloigithub/afiliacion-sindical/blob/main/docs/decisiones.md">registro de decisiones</a>.</p>
+</section>
+<footer>
+<p>Cómo citar los datos: European Social Survey European Research Infrastructure (ESS ERIC), rondas 1-11, Sikt. Centro de Investigaciones Sociológicas, estudio 3490. Martín Artiles, A. (2023), «¿Representan los sindicatos a la clase trabajadora?», <i>Sociología del Trabajo</i>, 102, 37-52.</p>
+</footer>
+</main>
+<script src="datos.js"></script>
+<script src="graficos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

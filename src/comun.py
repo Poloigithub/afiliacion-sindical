@@ -74,3 +74,65 @@ def tabla_tasas(df, por: list, y: str = "afiliado", peso: str = "pspwght"):
         clave = clave if isinstance(clave, tuple) else (clave,)
         filas.append({**dict(zip(por, clave)), **tasa_ponderada(g, y, peso)})
     return pd.DataFrame(filas)
+
+
+# ---------------------------------------------------------------------------
+# Clase social a partir de la ocupación (esquema de Oesch, versión simplificada)
+# ---------------------------------------------------------------------------
+# Horizontal (lógica de trabajo, Oesch 2006) para asalariados, a partir de ISCO a 2-3 dígitos.
+# Vertical (cualificación) en 4 niveles: gran grupo ISCO 1-2 / 3 / 4-8 / 9.
+# Se aplica igual a ISCO-88 (rondas 1-5) e ISCO-08 (rondas 6-11) con las diferencias de
+# códigos de cada versión; las fuerzas armadas (gran grupo 0) quedan sin clase.
+OESCH_LOGICA = ["Técnica", "Organizativa", "Sociocultural", "Administrativa", "Servicios", "Producción"]
+OESCH_NIVEL = ["Servicio alto (directivos y profesionales)", "Servicio bajo (técnicos)",
+               "Trabajadores cualificados", "Trabajadores no cualificados"]
+
+
+def _logica(isco: float, version: str):
+    import math
+    if isco is None or (isinstance(isco, float) and math.isnan(isco)):
+        return None
+    c = int(isco)
+    g1, g2, g3 = c // 1000, c // 100, c // 10
+    if g1 == 0:
+        return None
+    if g1 == 1:
+        return "Organizativa"
+    if version == "ISCO-08":
+        tecnica = {21, 25, 31, 35}
+        org = {24, 33}
+        socio = {22, 23, 26, 32, 34}
+    else:  # ISCO-88: los subgrupos 24 y 34 mezclan lógicas
+        tecnica = {21, 31}
+        org = set()
+        socio = {22, 23, 32, 33}
+        if g2 == 24:
+            return "Organizativa" if g3 == 241 else "Sociocultural"
+        if g2 == 34:
+            return "Organizativa" if g3 in (341, 342, 343, 344) else "Sociocultural"
+    if g2 in tecnica:
+        return "Técnica"
+    if g2 in org:
+        return "Organizativa"
+    if g2 in socio:
+        return "Sociocultural"
+    if g1 == 4:
+        return "Administrativa"
+    if g1 == 5 or g2 in (91, 94, 95, 96):
+        return "Servicios"
+    if g1 in (6, 7, 8) or g2 in (92, 93):
+        return "Producción"
+    return None
+
+
+def clase_oesch(isco, isco_version):
+    """Devuelve (lógica de trabajo, nivel vertical) para un código ISCO de asalariado."""
+    import pandas as pd
+
+    logica = [(_logica(i, v) if pd.notna(i) else None) for i, v in zip(isco, isco_version)]
+    g1 = pd.Series(isco).floordiv(1000)
+    nivel = g1.map({1: OESCH_NIVEL[0], 2: OESCH_NIVEL[0], 3: OESCH_NIVEL[1], 4: OESCH_NIVEL[2],
+                    5: OESCH_NIVEL[2], 6: OESCH_NIVEL[2], 7: OESCH_NIVEL[2], 8: OESCH_NIVEL[2],
+                    9: OESCH_NIVEL[3]})
+    return (pd.Categorical(logica, categories=OESCH_LOGICA),
+            pd.Categorical(nivel, categories=OESCH_NIVEL, ordered=True))
