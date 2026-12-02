@@ -4,7 +4,7 @@
 
 > Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
 
-> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Por ahora solo hay estimaciones provisionales de exploración. No hay tablas en `output/tablas/` ni gráficos en `output/graficos/`.
+> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: carga de la ESS (paso 1) y tasas (paso 4). Pendientes: tipología (paso 5), CIS (paso 3) y Comunitat Valenciana en el pipeline (paso 6). La presentación-resumen es anterior a las tasas del paso 4.
 
 ## 1. Metodología breve
 
@@ -12,7 +12,27 @@
 
 ## 2. Tasas de afiliación (ESS)
 
-*Pendiente* (paso 4, `src/04_tasas.py`).
+Afiliación sindical actual (`mbtru` = 1), peso `pspwght`, IC 95 % de Wilson con n efectivo de Kish. La ronda de 2012 no tiene dato para España y la de 2020 es autocumplimentada.
+
+| Universo | Agregado 2002–2023 (sin 2012) | n | 2002 | 2023 |
+|---|---|---|---|---|
+| U1. Asalariados ocupados de 16 a 64 años | 16,8 % (IC 16,0–17,8) | 7.787 | 15,3 % | 15,8 % |
+| U2. Asalariados actuales o pasados de 16 años o más | 11,9 % (IC 11,4–12,5) | 13.255 | 10,9 % | 11,5 % |
+
+![Afiliación por ronda](graficos/tasas_ronda.png)
+
+**Por ronda** ([tasas_ronda.csv](tablas/tasas_ronda.csv), [descripción](tablas/tasas_ronda.md)). En U1 la tasa se mueve entre el 13,5 % (2008) y el 21,0 % (2020, autocumplimentado), sin una tendencia clara. Los intervalos de rondas consecutivas se solapan casi siempre.
+
+**Por grupo** (U1, agregado; [tasas_grupo.csv](tablas/tasas_grupo.csv), [descripción](tablas/tasas_grupo.md)):
+- **Edad:** la afiliación sube del 4,6 % (16–24 años) al 25,1 % (55–64).
+- **Sector:** el público (34,1 %) casi triplica el privado (12,0 %).
+- **Contrato:** indefinidos 19,7 %, temporales 10,0 %, sin contrato 3,1 %.
+- **Jornada:** completa 17,5 %, parcial 10,8 %.
+- **Sexo:** hombres 17,8 %, mujeres 15,7 %.
+- **Estudios:** de primarios (14,1 %) a universitarios (19,0 %).
+- **Ocupación:** las tasas más altas están en operadores y montadores (22,2 %), profesionales (19,9 %) y administrativos (19,3 %).
+
+![Afiliación por grupo](graficos/tasas_grupo.png)
 
 ## 3. Réplica de Funcas (ISSP)
 

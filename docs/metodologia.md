@@ -12,7 +12,11 @@
 | CIS 3490 | Trabaja (`SITLAB` = 1), asalariado (`RELALAB` = 1) y edad 18–64 | La muestra del CIS empieza a los 18 años |
 | ISSP | No aplicado | Bloqueado (ver [decisiones](decisiones.md)) |
 
-**Pendiente:** comprobar qué universo usan Martín Artiles (2023) y Funcas. Puede ser toda la población, los ocupados, los asalariados con otra franja de edad o los afiliados para la tipología. Hay que ajustar la réplica a cada estudio y documentar la diferencia.
+**Universos implementados en el paso 4** (`src/04_tasas.py`):
+- **U1, asalariados ocupados de 16 a 64 años:** el universo del planteamiento.
+- **U2, asalariados actuales o pasados de 16 años o más** (`emplrel` = 1): la mejor aproximación a las tasas publicadas por Martín Artiles (ver [validacion.md](validacion.md#universo-de-martín-artiles-hipótesis)).
+
+**Pendiente:** comprobar qué universo usa Funcas. Puede ser toda la población, los ocupados, los asalariados con otra franja de edad o los afiliados para la tipología. Hay que ajustar la réplica a cada estudio y documentar la diferencia.
 
 ## Afiliación
 

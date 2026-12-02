@@ -4,6 +4,11 @@
 
 ## 2026-12-01
 
+### Paso 4: tasas ponderadas
+- `src/04_tasas.py`: tasas con IC 95 % (Wilson con n efectivo de Kish) y n sin ponderar, por ronda y por edad, sexo, estudios, contrato, jornada, sector y ocupación, para U1 (asalariados ocupados de 16 a 64 años) y U2 (asalariados actuales o pasados de 16 años o más). Validación automática frente a Martín Artiles, dentro de 2 puntos en 2002 y 2020.
+- `src/comun.py`: funciones `tasa_ponderada` y `tabla_tasas`.
+- Salidas: `output/tablas/tasas_{ronda,grupo,validacion}.csv` con su `.md`, y `output/graficos/tasas_{ronda,grupo}.png`. Sección 2 del informe.
+
 ### Paso 1: carga de la ESS
 - `src/01_load_ess.py` implementado: lee las 11 rondas (la 10 autocumplimentada), filtra España, armoniza 42 variables y guarda `data/interim/ess_es.parquet` y `ess_es_resumen.csv`.
 - `pyarrow` añadido a `requirements.txt`.

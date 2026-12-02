@@ -15,8 +15,8 @@ Umbral de aviso: una desviación de más de **2 puntos**.
 | ISSP 2022–24: 25–44, jornada parcial | 10 % | No | — | — | Bloqueado (GESIS) |
 | ISSP 2022–24: 45–64, jornada completa | 26 % | No | — | — | Bloqueado (GESIS) |
 | ISSP 2022–24: 45–64, jornada parcial | 24 % | No | — | — | Bloqueado (GESIS) |
-| ESS 2002 | 11,5 % | Sí (p. 42) | 11,3 % | −0,2 | Dentro del umbral, pero con un universo **hipotético** (ver abajo) |
-| ESS 2020 | 14,4 % | Sí (p. 42) | 15,9 % | +1,5 | Dentro del umbral, con el mismo universo hipotético. Ruptura de modo |
+| ESS 2002 | 11,5 % | Sí (p. 42) | 10,9 % (IC 8,9–13,2) | −0,7 | OK, pero con un universo **hipotético** (U2; ver abajo) |
+| ESS 2020 | 14,4 % | Sí (p. 42) | 15,9 % (IC 14,1–18,0) | +1,5 | OK, con el mismo universo hipotético. Ruptura de modo |
 | Tipología: obrera tradicional | 51 % (fila «Medias»: 50 %) | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
 | Tipología: media funcionarial | 27 % | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
 | Tipología: «clase baja de servicios» | 20 % | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
@@ -34,7 +34,7 @@ El artículo dice que el universo «está formado por personas de más de 16 añ
 | Asalariados ocupados de 16 a 64 años | 15,3 % | 21,0 % |
 | **Asalariados actuales o pasados (`emplrel` = 1, cualquier edad)** | **11,3 %** | **15,9 %** |
 
-La única opción que se acerca en los dos años es la última. Es una hipótesis, no una réplica exacta: 2020 se desvía 1,5 puntos. La tabla 1 del artículo da para 2020 un n de 2.285 (el fichero actual tiene 2.283) e incluye 2012, aunque `mbtru` está vacía para España en esa ronda.
+La única opción que se acerca en los dos años es la última. En el pipeline (`src/04_tasas.py`, universo U2) se le añade la condición de tener 16 años o más, como dice el artículo. Con ella, 2002 queda en 10,9 %. La comparación automática está en [output/tablas/tasas_validacion.csv](../output/tablas/tasas_validacion.csv). Es una hipótesis, no una réplica exacta: 2020 se desvía 1,5 puntos. La tabla 1 del artículo da para 2020 un n de 2.285 (el fichero actual tiene 2.283) e incluye 2012, aunque `mbtru` está vacía para España en esa ronda.
 
 ## Observaciones previas
 

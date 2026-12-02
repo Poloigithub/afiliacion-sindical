@@ -1,0 +1,23 @@
+universo,universo_desc,ronda,anio,modo,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso,peso
+U1,Asalariados ocupados 16-64,1,2002,cara a cara,601,95,15.27,12.18,18.98,428.7,,pspwght
+U1,Asalariados ocupados 16-64,2,2004,cara a cara,696,102,14.31,11.84,17.19,658.4,,pspwght
+U1,Asalariados ocupados 16-64,3,2006,cara a cara,820,134,16.42,13.95,19.22,758.5,,pspwght
+U1,Asalariados ocupados 16-64,4,2008,cara a cara,1070,139,13.46,11.29,15.97,819.8,,pspwght
+U1,Asalariados ocupados 16-64,5,2010,cara a cara,714,132,18.29,15.54,21.41,665.0,,pspwght
+U1,Asalariados ocupados 16-64,6,2012,cara a cara,0,0,,,,,sin datos,pspwght
+U1,Asalariados ocupados 16-64,7,2014,cara a cara,725,141,18.9,16.18,21.97,700.0,,pspwght
+U1,Asalariados ocupados 16-64,8,2016,cara a cara,774,135,17.06,14.53,19.93,746.0,,pspwght
+U1,Asalariados ocupados 16-64,9,2018,cara a cara,695,131,18.87,16.05,22.04,654.2,,pspwght
+U1,Asalariados ocupados 16-64,10,2020,autocumplimentado,920,193,20.98,18.37,23.85,844.1,,pspwght
+U1,Asalariados ocupados 16-64,11,2023,cara a cara,772,132,15.82,13.33,18.67,717.7,,pspwght
+U2,Asalariados actuales o pasados 16+,1,2002,cara a cara,1101,117,10.85,8.89,13.18,810.1,,pspwght
+U2,Asalariados actuales o pasados 16+,2,2004,cara a cara,1078,115,10.5,8.76,12.54,1014.5,,pspwght
+U2,Asalariados actuales o pasados 16+,3,2006,cara a cara,1297,148,11.59,9.91,13.51,1214.9,,pspwght
+U2,Asalariados actuales o pasados 16+,4,2008,cara a cara,1714,167,10.29,8.77,12.04,1323.9,,pspwght
+U2,Asalariados actuales o pasados 16+,5,2010,cara a cara,1292,161,12.32,10.58,14.29,1202.7,,pspwght
+U2,Asalariados actuales o pasados 16+,6,2012,cara a cara,0,0,,,,,sin datos,pspwght
+U2,Asalariados actuales o pasados 16+,7,2014,cara a cara,1349,172,12.6,10.91,14.51,1308.5,,pspwght
+U2,Asalariados actuales o pasados 16+,8,2016,cara a cara,1397,154,11.01,9.45,12.79,1347.5,,pspwght
+U2,Asalariados actuales o pasados 16+,9,2018,cara a cara,1205,149,12.55,10.75,14.61,1133.7,,pspwght
+U2,Asalariados actuales o pasados 16+,10,2020,autocumplimentado,1491,245,15.92,14.07,17.96,1358.0,,pspwght
+U2,Asalariados actuales o pasados 16+,11,2023,cara a cara,1331,161,11.48,9.82,13.38,1234.2,,pspwght

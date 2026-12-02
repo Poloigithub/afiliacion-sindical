@@ -1,0 +1,614 @@
+universo,universo_desc,variable,categoria,ronda,anio,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso,peso
+U1,Asalariados ocupados 16-64,Edad,16-24,Todas (R1-R11 sin R6),2002-2023,620,29,4.63,3.15,6.77,533.4,,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,Todas (R1-R11 sin R6),2002-2023,1905,185,9.8,8.45,11.34,1625.6,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,Todas (R1-R11 sin R6),2002-2023,2158,369,16.84,15.24,18.57,1942.9,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,Todas (R1-R11 sin R6),2002-2023,2025,477,23.36,21.48,25.34,1841.2,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,Todas (R1-R11 sin R6),2002-2023,1079,274,25.14,22.51,27.96,971.0,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,1,2002,62,4,7.14,2.56,18.38,45.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,1,2002,179,17,8.92,5.05,15.28,122.9,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,1,2002,197,36,18.82,13.32,25.91,146.6,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,1,2002,102,26,26.67,18.08,37.47,77.2,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,1,2002,61,12,17.36,9.27,30.18,49.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,2,2004,83,4,4.73,1.78,11.98,77.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,2,2004,228,22,9.42,6.21,14.05,216.4,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,2,2004,190,29,14.74,10.32,20.63,181.4,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,2,2004,142,30,20.58,14.61,28.18,134.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,2,2004,53,17,32.41,21.02,46.35,49.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,3,2006,103,8,7.1,3.4,14.26,91.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,3,2006,248,28,11.48,7.96,16.29,226.6,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,3,2006,223,40,18.37,13.72,24.16,209.9,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,3,2006,182,47,25.89,19.91,32.93,171.2,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,3,2006,64,11,16.98,9.53,28.42,59.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,4,2008,112,4,4.14,1.55,10.55,88.2,,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,4,2008,318,27,8.56,5.6,12.87,231.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,4,2008,307,41,12.94,9.32,17.7,247.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,4,2008,222,44,21.33,15.93,27.96,176.1,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,4,2008,111,23,23.98,15.99,34.34,80.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,5,2010,46,1,1.5,0.19,10.72,43.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,5,2010,192,25,13.17,9.01,18.85,182.1,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,5,2010,219,44,18.86,14.07,24.81,202.2,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,5,2010,180,50,29.0,22.65,36.3,166.6,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,5,2010,77,12,16.06,9.31,26.29,71.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,7,2014,32,1,3.5,0.66,16.47,31.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,7,2014,158,13,8.86,5.31,14.41,153.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,7,2014,201,34,16.55,11.97,22.44,192.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,7,2014,217,55,25.04,19.65,31.34,208.6,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,7,2014,117,38,30.8,23.08,39.76,114.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,8,2016,41,2,4.36,1.11,15.66,39.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,8,2016,133,8,6.11,3.13,11.59,131.0,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,8,2016,223,33,15.18,10.99,20.58,214.7,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,8,2016,247,64,25.55,20.42,31.46,237.1,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,8,2016,130,28,21.34,15.09,29.3,125.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,9,2018,44,2,4.52,1.23,15.28,42.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,9,2018,139,18,12.92,8.24,19.7,132.3,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,9,2018,192,37,19.6,14.45,26.04,178.4,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,9,2018,194,40,20.49,15.27,26.93,182.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,9,2018,126,34,26.56,19.46,35.11,119.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,10,2020,45,2,3.72,0.88,14.38,41.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,10,2020,164,15,10.96,6.83,17.13,143.4,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,10,2020,217,44,20.48,15.52,26.54,204.3,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,10,2020,299,72,22.97,18.43,28.25,279.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,10,2020,195,60,30.9,24.56,38.06,176.8,,pspwght
+U1,Asalariados ocupados 16-64,Edad,16-24,11,2023,52,1,1.68,0.26,10.18,48.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Edad,25-34,11,2023,146,12,8.11,4.61,13.88,138.1,,pspwght
+U1,Asalariados ocupados 16-64,Edad,35-44,11,2023,189,31,15.02,10.48,21.05,175.5,,pspwght
+U1,Asalariados ocupados 16-64,Edad,45-54,11,2023,240,49,18.98,14.38,24.64,223.3,,pspwght
+U1,Asalariados ocupados 16-64,Edad,55-64,11,2023,145,39,26.1,19.48,34.03,137.4,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,Todas (R1-R11 sin R6),2002-2023,4106,750,17.82,16.6,19.1,3587.2,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,Todas (R1-R11 sin R6),2002-2023,3681,584,15.73,14.53,17.01,3316.2,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,1,2002,349,68,18.84,14.47,24.16,248.7,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,1,2002,252,27,9.67,6.17,14.83,181.9,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,2,2004,400,67,16.43,13.03,20.5,378.2,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,2,2004,296,35,11.61,8.37,15.88,280.6,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,3,2006,447,77,16.9,13.58,20.84,408.6,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,3,2006,373,57,15.8,12.36,19.98,351.4,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,4,2008,548,72,13.31,10.37,16.92,415.0,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,4,2008,522,67,13.64,10.66,17.3,411.0,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,5,2010,373,74,19.77,15.94,24.26,351.2,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,5,2010,341,58,16.72,13.0,21.25,314.3,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,7,2014,390,92,23.06,19.06,27.62,370.4,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,7,2014,335,49,14.38,11.0,18.58,329.7,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,8,2016,402,74,17.31,13.85,21.41,384.6,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,8,2016,372,61,16.8,13.3,21.0,361.5,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,9,2018,388,74,18.96,15.27,23.3,365.1,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,9,2018,307,57,18.75,14.68,23.64,290.1,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,10,2020,440,95,21.98,18.24,26.25,408.8,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,10,2020,480,98,19.99,16.5,24.0,435.8,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Hombre,11,2023,369,57,14.31,10.98,18.44,339.4,,pspwght
+U1,Asalariados ocupados 16-64,Sexo,Mujer,11,2023,403,75,17.38,13.91,21.5,382.3,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,Todas (R1-R11 sin R6),2002-2023,911,126,14.09,11.89,16.63,826.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,Todas (R1-R11 sin R6),2002-2023,2592,406,15.35,13.95,16.87,2343.5,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,Todas (R1-R11 sin R6),2002-2023,1678,305,17.23,15.41,19.22,1509.3,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,Todas (R1-R11 sin R6),2002-2023,2590,497,19.02,17.46,20.69,2274.7,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,1,2002,86,12,15.29,8.72,25.43,70.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,1,2002,223,35,13.74,9.31,19.82,165.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,1,2002,141,22,14.57,8.99,22.75,101.0,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,1,2002,150,26,17.89,11.87,26.04,111.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,2,2004,150,21,14.27,9.48,20.91,143.9,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,2,2004,217,32,14.79,10.59,20.27,206.3,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,2,2004,122,20,15.69,10.18,23.41,115.8,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,2,2004,200,29,13.86,9.67,19.47,191.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,3,2006,131,16,12.93,8.19,19.84,128.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,3,2006,276,36,13.09,9.54,17.69,263.9,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,3,2006,184,31,16.01,11.28,22.21,172.3,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,3,2006,226,51,21.85,16.85,27.82,215.9,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,4,2008,148,12,7.94,4.27,14.29,116.6,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,4,2008,431,47,11.24,8.36,14.95,355.4,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,4,2008,203,31,14.27,9.74,20.42,165.0,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,4,2008,288,49,17.0,12.77,22.28,239.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,5,2010,107,22,20.31,13.6,29.2,100.5,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,5,2010,259,48,18.25,13.9,23.59,242.9,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,5,2010,101,13,11.72,6.7,19.72,95.2,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,5,2010,247,49,20.36,15.63,26.07,226.7,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,7,2014,67,12,17.74,10.37,28.67,65.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,7,2014,255,38,14.21,10.42,19.08,250.0,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,7,2014,166,43,25.54,19.43,32.78,161.3,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,7,2014,236,48,19.31,14.74,24.89,231.0,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,8,2016,64,11,17.63,10.15,28.87,62.5,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,8,2016,249,47,18.01,13.67,23.35,241.1,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,8,2016,199,33,15.8,11.32,21.63,191.5,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,8,2016,262,44,16.96,12.86,22.04,256.1,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,9,2018,55,1,2.25,0.45,10.54,52.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,9,2018,247,51,20.3,15.68,25.87,237.7,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,9,2018,162,30,17.3,12.11,24.11,151.6,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,9,2018,229,49,22.05,17.06,28.02,217.7,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,10,2020,51,12,23.86,14.15,37.35,49.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,10,2020,223,44,19.52,14.76,25.35,213.9,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,10,2020,190,44,21.21,15.74,27.95,170.4,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,10,2020,455,93,21.47,17.86,25.59,431.5,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Primarios,11,2023,52,7,11.17,5.1,22.74,50.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Secundarios,11,2023,212,28,12.6,8.69,17.93,199.4,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,FP,11,2023,210,38,16.27,11.75,22.09,195.0,,pspwght
+U1,Asalariados ocupados 16-64,Estudios,Universitarios,11,2023,297,59,18.57,14.41,23.61,273.3,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,Todas (R1-R11 sin R6),2002-2023,5308,1059,19.7,18.6,20.85,4790.9,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,Todas (R1-R11 sin R6),2002-2023,1612,165,9.99,8.56,11.62,1473.0,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,Todas (R1-R11 sin R6),2002-2023,227,8,3.06,1.43,6.44,202.8,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,2,2004,503,85,16.65,13.56,20.27,473.1,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,2,2004,154,13,7.88,4.53,13.37,147.7,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,2,2004,35,3,7.56,2.41,21.34,34.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,3,2006,545,114,20.95,17.62,24.73,501.5,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,3,2006,220,19,8.49,5.39,13.1,205.2,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,3,2006,49,1,2.25,0.41,11.35,46.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,4,2008,752,114,15.88,13.1,19.12,567.2,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,4,2008,262,23,9.17,5.96,13.86,208.7,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,4,2008,51,2,2.42,0.42,12.78,39.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,5,2010,534,114,21.38,18.0,25.2,497.0,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,5,2010,162,18,10.11,6.25,15.95,151.0,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,5,2010,16,0,0.0,0.0,20.36,15.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,7,2014,520,128,23.58,20.07,27.48,501.1,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,7,2014,180,11,7.08,4.13,11.88,174.4,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,7,2014,19,0,0.0,0.0,16.99,18.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,8,2016,563,119,20.83,17.62,24.45,541.9,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,8,2016,190,15,7.48,4.49,12.2,184.7,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,8,2016,16,1,5.14,0.74,28.24,14.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,9,2018,521,108,20.69,17.33,24.5,488.6,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,9,2018,156,22,14.2,9.48,20.72,148.4,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,9,2018,16,0,0.0,0.0,19.59,15.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,10,2020,722,159,22.01,19.02,25.31,664.2,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,10,2020,181,30,16.4,11.51,22.83,163.7,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,10,2020,9,1,12.03,2.22,45.14,8.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Indefinido,11,2023,648,118,16.9,14.12,20.1,601.6,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Temporal,11,2023,107,14,11.78,6.85,19.52,100.7,,pspwght
+U1,Asalariados ocupados 16-64,Contrato,Sin contrato,11,2023,16,0,0.0,0.0,20.82,14.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,Todas (R1-R11 sin R6),2002-2023,6698,1192,17.53,16.58,18.52,5925.4,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,Todas (R1-R11 sin R6),2002-2023,839,94,10.83,8.82,13.23,765.4,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,1,2002,504,86,16.7,13.21,20.9,360.7,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,1,2002,48,3,5.85,1.63,18.87,34.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,2,2004,628,95,14.89,12.25,17.98,594.1,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,2,2004,59,5,8.22,3.45,18.36,56.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,3,2006,719,127,17.53,14.83,20.61,664.3,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,3,2006,74,6,9.71,4.71,18.97,68.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,4,2008,947,124,13.38,11.09,16.06,721.2,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,4,2008,77,5,6.42,2.47,15.68,59.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,5,2010,634,121,19.13,16.16,22.49,592.2,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,5,2010,73,11,12.88,6.83,22.97,66.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,7,2014,597,121,19.66,16.61,23.1,574.9,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,7,2014,102,12,11.9,6.92,19.7,99.9,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,8,2016,651,120,18.04,15.23,21.24,627.3,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,8,2016,98,8,7.82,3.92,15.01,94.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,9,2018,588,114,19.46,16.38,22.97,552.2,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,9,2018,86,13,14.59,8.56,23.76,82.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,10,2020,763,166,21.95,19.04,25.17,697.9,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,10,2020,127,19,15.14,9.81,22.63,119.8,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Completa,11,2023,667,118,16.42,13.72,19.55,619.8,,pspwght
+U1,Asalariados ocupados 16-64,Jornada,Parcial,11,2023,95,12,10.98,6.03,19.16,88.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,Todas (R1-R11 sin R6),2002-2023,1418,477,34.08,31.53,36.72,1279.3,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,Todas (R1-R11 sin R6),2002-2023,4084,512,12.01,11.0,13.1,3655.1,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,Todas (R1-R11 sin R6),2002-2023,143,7,4.88,2.31,10.01,131.7,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,4,2008,226,59,28.83,22.75,35.78,182.9,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,4,2008,818,78,9.12,7.09,11.65,616.6,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,4,2008,22,1,4.14,0.56,25.0,16.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,5,2010,204,64,32.43,26.09,39.48,184.4,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,5,2010,497,68,13.18,10.41,16.54,468.6,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,5,2010,11,0,0.0,0.0,27.47,10.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,7,2014,193,66,33.53,27.15,40.58,186.4,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,7,2014,509,75,13.91,11.13,17.25,491.4,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,7,2014,21,0,0.0,0.0,15.67,20.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,8,2016,188,64,34.92,28.36,42.11,181.0,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,8,2016,556,67,11.43,9.01,14.4,535.8,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,8,2016,25,3,11.04,3.63,29.04,24.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,9,2018,153,57,38.1,30.55,46.27,143.1,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,9,2018,518,72,13.27,10.55,16.57,488.7,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,9,2018,21,0,0.0,0.0,15.99,20.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,10,2020,281,100,36.51,30.89,42.52,259.9,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,10,2020,606,87,14.66,11.96,17.85,555.7,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,10,2020,25,3,12.04,4.07,30.62,23.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Sector,Público,11,2023,173,67,36.04,28.97,43.78,158.1,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Privado,11,2023,580,65,10.42,8.12,13.28,541.4,,pspwght
+U1,Asalariados ocupados 16-64,Sector,Otro,11,2023,18,0,0.0,0.0,18.05,17.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,Todas (R1-R11 sin R6),2002-2023,26,1,2.75,0.34,18.76,22.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,Todas (R1-R11 sin R6),2002-2023,291,38,12.86,9.33,17.46,261.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,Todas (R1-R11 sin R6),2002-2023,1392,279,19.9,17.77,22.21,1240.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,Todas (R1-R11 sin R6),2002-2023,1147,213,18.41,16.13,20.93,998.4,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,Todas (R1-R11 sin R6),2002-2023,860,167,19.33,16.64,22.34,737.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,Todas (R1-R11 sin R6),2002-2023,1391,229,15.81,13.9,17.93,1255.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,Todas (R1-R11 sin R6),2002-2023,99,11,9.73,4.92,18.31,78.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,Todas (R1-R11 sin R6),2002-2023,890,127,13.88,11.64,16.46,788.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,Todas (R1-R11 sin R6),2002-2023,510,114,22.19,18.61,26.24,454.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,Todas (R1-R11 sin R6),2002-2023,1007,125,12.27,10.31,14.56,916.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,1,2002,2,1,53.4,10.61,91.71,2.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,1,2002,7,0,0.0,0.0,38.51,6.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,1,2002,85,17,20.75,12.58,32.27,63.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,1,2002,100,18,16.94,9.73,27.84,64.9,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,1,2002,56,9,14.69,6.5,29.87,34.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,1,2002,87,9,10.82,5.31,20.82,63.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,1,2002,17,1,2.45,0.16,27.99,11.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,1,2002,96,15,15.59,9.06,25.5,74.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,1,2002,43,11,28.58,15.7,46.21,30.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,1,2002,100,12,9.8,4.98,18.38,78.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,2,2004,24,1,4.02,0.67,20.62,22.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,2,2004,118,18,15.22,9.74,23.01,112.4,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,2,2004,128,14,10.99,6.58,17.79,121.6,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,2,2004,36,8,23.26,12.2,39.82,33.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,2,2004,93,9,8.8,4.49,16.54,88.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,2,2004,7,1,15.89,3.05,53.19,6.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,2,2004,90,25,27.86,19.43,38.2,84.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,2,2004,35,5,12.89,5.28,28.21,33.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,2,2004,91,11,12.47,7.08,21.04,87.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,3,2006,2,0,0.0,0.0,65.78,2.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,3,2006,28,6,21.92,10.39,40.47,26.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,3,2006,81,16,19.74,12.37,30.0,76.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,3,2006,105,29,27.33,19.25,37.24,91.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,3,2006,135,20,15.23,10.0,22.52,126.1,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,3,2006,165,26,14.72,9.98,21.17,154.1,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,3,2006,5,2,37.11,10.22,75.36,4.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,3,2006,138,10,6.47,3.37,12.06,130.4,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,3,2006,52,10,18.69,10.21,31.72,49.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,3,2006,108,15,14.87,9.28,22.97,103.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,4,2008,4,0,0.0,0.0,50.43,3.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,4,2008,32,2,4.75,0.94,20.72,24.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,4,2008,104,25,23.7,16.07,33.51,88.9,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,4,2008,135,21,17.41,11.31,25.84,103.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,4,2008,153,17,10.11,5.74,17.19,109.0,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,4,2008,190,16,6.38,3.4,11.65,142.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,4,2008,17,2,8.95,1.89,33.45,14.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,4,2008,161,20,13.08,8.25,20.11,124.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,4,2008,77,14,19.29,11.38,30.78,62.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,4,2008,183,21,11.79,7.62,17.8,155.6,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,5,2010,1,0,0.0,0.0,79.35,1.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,5,2010,29,4,12.76,4.79,29.83,27.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,5,2010,108,22,20.68,13.83,29.75,97.6,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,5,2010,106,21,21.43,14.42,30.62,96.6,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,5,2010,107,24,20.15,13.46,29.06,99.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,5,2010,135,22,16.64,11.19,24.03,128.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,5,2010,7,1,14.64,2.65,51.9,6.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,5,2010,76,9,10.84,5.54,20.13,71.5,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,5,2010,37,10,28.94,16.63,45.4,35.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,5,2010,108,19,16.76,10.74,25.2,101.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,7,2014,5,0,0.0,0.0,44.14,4.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,7,2014,23,2,6.54,1.48,24.58,21.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,7,2014,154,26,15.74,10.78,22.41,150.3,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,7,2014,124,27,20.79,14.49,28.91,119.9,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,7,2014,64,14,23.66,14.83,35.55,62.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,7,2014,142,35,23.97,17.62,31.73,138.2,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,7,2014,14,1,7.34,1.29,32.53,13.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,7,2014,65,13,21.52,13.21,33.06,63.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,7,2014,55,16,28.83,18.45,42.03,53.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,7,2014,76,6,7.63,3.48,15.91,75.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,8,2016,4,0,0.0,0.0,50.84,3.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,8,2016,15,4,26.98,10.95,52.62,14.6,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,8,2016,146,23,15.43,10.41,22.26,142.4,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,8,2016,136,21,14.56,9.5,21.65,129.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,8,2016,61,19,32.08,21.6,44.74,59.2,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,8,2016,164,38,22.2,16.44,29.28,158.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,8,2016,14,1,7.28,1.3,31.88,13.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,8,2016,85,9,10.11,5.28,18.49,82.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,8,2016,57,14,23.42,14.22,36.05,55.5,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,8,2016,88,4,4.84,1.93,11.62,85.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,9,2018,3,0,0.0,0.0,57.85,2.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,9,2018,38,4,10.84,4.21,25.21,35.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,9,2018,151,35,24.35,18.03,32.01,142.4,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,9,2018,66,6,8.36,3.7,17.83,62.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,9,2018,65,18,27.27,17.73,39.49,61.5,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,9,2018,136,28,20.19,14.15,27.97,128.0,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,9,2018,9,1,9.26,1.43,41.7,8.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,9,2018,67,11,15.53,8.67,26.23,64.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,9,2018,58,15,26.23,16.49,39.04,55.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,9,2018,87,9,10.14,5.31,18.49,83.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,10,2020,1,0,0.0,0.0,79.35,1.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,10,2020,47,6,14.86,7.26,28.02,44.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,10,2020,268,60,22.22,17.53,27.73,253.1,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,10,2020,153,28,17.99,12.51,25.17,140.3,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,10,2020,106,22,21.13,14.06,30.49,92.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,10,2020,127,26,20.39,14.1,28.56,117.5,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,10,2020,2,1,60.75,13.03,94.11,1.9,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,10,2020,52,12,21.78,12.44,35.3,48.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,10,2020,43,13,28.68,17.0,44.13,39.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,10,2020,69,15,21.58,13.42,32.81,67.1,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,11,2023,4,0,0.0,0.0,51.16,3.7,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),1 Directores y gerentes,11,2023,48,9,18.37,9.75,31.91,45.5,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),2 Profesionales científicos,11,2023,177,37,20.05,14.64,26.84,163.7,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,11,2023,94,28,27.24,19.03,37.35,87.8,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),4 Administrativos,11,2023,77,16,20.79,12.9,31.75,69.3,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),5 Servicios y ventas,11,2023,152,20,11.37,7.15,17.62,142.8,,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,11,2023,7,0,0.0,0.0,35.57,7.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,11,2023,60,3,3.26,0.86,11.63,56.4,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),8 Operadores y montadores,11,2023,53,6,9.11,3.77,20.39,49.0,n<100,pspwght
+U1,Asalariados ocupados 16-64,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,11,2023,97,13,12.13,6.9,20.45,90.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,Todas (R1-R11 sin R6),2002-2023,1055,42,3.99,2.91,5.45,925.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,Todas (R1-R11 sin R6),2002-2023,2447,211,8.65,7.52,9.93,2105.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,Todas (R1-R11 sin R6),2002-2023,2741,407,14.69,13.35,16.14,2472.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,Todas (R1-R11 sin R6),2002-2023,2636,511,19.47,17.94,21.1,2405.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,Todas (R1-R11 sin R6),2002-2023,1973,334,16.63,14.97,18.44,1777.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,1,2002,102,5,5.71,2.35,13.21,78.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,1,2002,225,21,8.29,4.9,13.68,156.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,1,2002,252,40,15.94,11.4,21.85,188.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,1,2002,162,30,20.14,14.13,27.89,128.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,1,2002,123,12,8.98,4.82,16.12,101.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,2,2004,123,4,3.25,1.23,8.32,114.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,2,2004,275,25,8.83,5.96,12.91,259.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,2,2004,231,30,12.73,8.97,17.77,221.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,2,2004,183,32,17.23,12.33,23.54,173.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,2,2004,99,20,20.18,13.25,29.49,92.2,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,3,2006,143,9,6.23,3.2,11.79,129.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,3,2006,291,31,10.93,7.72,15.23,267.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,3,2006,282,41,15.09,11.29,19.89,265.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,3,2006,229,48,21.18,16.26,27.12,215.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,3,2006,146,15,10.12,6.13,16.26,138.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,4,2008,164,6,3.54,1.48,8.25,131.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,4,2008,396,30,7.88,5.3,11.57,288.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,4,2008,381,47,12.35,9.14,16.49,309.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,4,2008,272,48,18.86,14.21,24.6,216.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,4,2008,216,28,15.03,10.35,21.33,162.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,5,2010,101,2,1.59,0.37,6.63,93.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,5,2010,276,28,10.27,7.15,14.54,261.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,5,2010,297,49,15.89,12.05,20.67,275.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,5,2010,267,59,23.81,18.93,29.48,248.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,5,2010,162,20,11.64,7.44,17.77,149.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,7,2014,70,2,2.69,0.71,9.68,68.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,7,2014,224,16,7.64,4.81,11.94,218.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,7,2014,281,43,15.05,11.27,19.81,269.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,7,2014,294,59,20.0,15.75,25.04,283.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,7,2014,222,44,18.87,14.23,24.59,217.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,8,2016,90,4,4.13,1.55,10.55,87.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,8,2016,181,8,4.45,2.26,8.55,178.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,8,2016,287,36,12.85,9.41,17.31,276.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,8,2016,325,64,19.79,15.75,24.57,312.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,8,2016,244,36,14.6,10.66,19.67,236.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,9,2018,83,2,2.4,0.65,8.47,80.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,9,2018,180,20,11.27,7.37,16.87,171.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,9,2018,238,38,16.24,11.97,21.66,221.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,9,2018,256,43,17.13,12.9,22.4,240.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,9,2018,215,39,18.41,13.62,24.41,197.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,10,2020,84,7,8.44,4.03,16.83,76.4,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,10,2020,215,19,9.73,6.26,14.83,186.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,10,2020,264,50,18.58,14.21,23.93,244.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,10,2020,362,77,19.95,16.05,24.53,339.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,10,2020,294,72,24.05,19.3,29.55,264.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,16-24,11,2023,95,1,0.95,0.15,5.78,89.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,25-34,11,2023,184,13,6.9,4.0,11.66,174.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,35-44,11,2023,228,33,13.28,9.35,18.51,211.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,45-54,11,2023,286,51,16.72,12.72,21.66,267.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Edad,55-64,11,2023,252,48,18.03,13.64,23.45,235.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,Todas (R1-R11 sin R6),2002-2023,6735,893,13.3,12.46,14.19,5933.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,Todas (R1-R11 sin R6),2002-2023,6520,696,10.51,9.76,11.32,5909.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,1,2002,593,80,14.44,11.43,18.07,431.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,1,2002,508,37,6.33,4.3,9.24,381.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,2,2004,591,76,12.95,10.41,16.0,556.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,2,2004,487,39,7.79,5.67,10.6,460.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,3,2006,649,88,13.44,10.94,16.4,601.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,3,2006,648,60,9.63,7.54,12.22,615.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,4,2008,859,85,10.53,8.39,13.13,648.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,4,2008,855,82,10.03,7.99,12.52,680.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,5,2010,674,91,13.4,10.97,16.27,633.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,5,2010,618,70,11.16,8.83,14.01,569.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,7,2014,706,114,16.29,13.7,19.26,676.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,7,2014,643,58,8.96,6.97,11.43,634.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,8,2016,710,83,11.37,9.2,13.98,679.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,8,2016,687,71,10.66,8.54,13.22,668.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,9,2018,619,82,13.35,10.83,16.36,581.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,9,2018,586,67,11.78,9.35,14.73,554.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,10,2020,708,121,17.0,14.32,20.08,653.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,10,2020,783,124,14.91,12.47,17.73,704.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Hombre,11,2023,626,73,11.21,8.87,14.06,569.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Sexo,Mujer,11,2023,705,88,11.74,9.52,14.4,669.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,Todas (R1-R11 sin R6),2002-2023,3181,188,6.21,5.39,7.14,2900.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,Todas (R1-R11 sin R6),2002-2023,4241,483,11.1,10.15,12.13,3854.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,Todas (R1-R11 sin R6),2002-2023,2410,359,14.26,12.85,15.79,2166.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,Todas (R1-R11 sin R6),2002-2023,3388,559,16.6,15.31,17.98,2968.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,1,2002,371,21,7.5,5.02,11.05,299.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,1,2002,340,40,10.63,7.41,15.02,254.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,1,2002,199,28,13.5,8.88,20.0,145.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,1,2002,190,28,15.08,10.1,21.91,140.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,2,2004,345,28,8.3,5.77,11.8,326.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,2,2004,320,35,11.3,8.22,15.36,303.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,2,2004,152,21,13.34,8.72,19.89,142.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,2,2004,246,31,12.02,8.46,16.79,235.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,3,2006,392,21,5.69,3.78,8.48,383.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,3,2006,405,37,9.19,6.7,12.47,387.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,3,2006,231,34,13.74,9.78,18.97,216.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,3,2006,266,56,20.43,15.93,25.81,254.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,4,2008,487,24,5.14,3.36,7.8,391.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,4,2008,640,56,8.57,6.48,11.26,532.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,4,2008,255,34,12.26,8.46,17.45,205.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,4,2008,332,53,16.25,12.34,21.1,271.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,5,2010,347,26,7.06,4.75,10.38,324.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,5,2010,459,60,12.83,9.98,16.33,427.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,5,2010,157,22,14.08,9.37,20.62,147.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,5,2010,328,53,16.45,12.7,21.05,302.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,7,2014,324,17,5.14,3.21,8.14,318.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,7,2014,451,50,10.41,7.9,13.61,442.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,7,2014,256,49,18.81,14.44,24.13,248.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,7,2014,315,56,17.14,13.34,21.76,307.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,8,2016,293,14,4.91,2.95,8.06,287.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,8,2016,448,53,11.22,8.59,14.54,434.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,8,2016,305,38,12.18,8.91,16.43,291.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,8,2016,350,49,14.37,11.04,18.51,338.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,9,2018,237,7,3.2,1.58,6.36,228.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,9,2018,397,58,13.95,10.82,17.82,376.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,9,2018,246,33,13.23,9.42,18.28,225.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,9,2018,320,51,17.09,13.27,21.73,303.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,10,2020,179,17,9.36,5.83,14.68,169.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,10,2020,384,56,14.47,11.24,18.45,365.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,10,2020,292,57,17.98,13.8,23.07,262.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,10,2020,633,115,19.1,16.16,22.44,600.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Primarios,11,2023,206,13,5.8,3.28,10.04,192.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Secundarios,11,2023,397,38,9.2,6.66,12.57,371.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,FP,11,2023,317,43,12.4,9.1,16.67,292.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Estudios,Universitarios,11,2023,408,67,15.82,12.48,19.85,376.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,Todas (R1-R11 sin R6),2002-2023,8009,1217,15.17,14.37,16.02,7245.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,Todas (R1-R11 sin R6),2002-2023,3304,235,6.92,6.08,7.88,3046.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,Todas (R1-R11 sin R6),2002-2023,751,13,1.63,0.92,2.88,686.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,2,2004,680,95,13.85,11.38,16.75,637.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,2,2004,296,15,4.78,2.84,7.93,282.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,2,2004,91,4,4.21,1.57,10.84,84.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,3,2006,781,124,15.94,13.46,18.77,727.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,3,2006,375,23,6.3,4.21,9.34,353.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,3,2006,131,1,0.83,0.15,4.43,125.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,4,2008,1093,135,13.13,11.0,15.61,827.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,4,2008,474,29,6.32,4.29,9.21,383.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,4,2008,129,3,1.96,0.53,7.03,97.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,5,2010,834,134,16.02,13.6,18.76,774.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,5,2010,381,27,6.64,4.49,9.72,355.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,5,2010,72,0,0.0,0.0,5.35,67.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,7,2014,860,149,16.95,14.55,19.65,831.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,7,2014,395,21,5.79,3.86,8.6,384.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,7,2014,85,0,0.0,0.0,4.38,83.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,8,2016,901,133,14.96,12.74,17.49,866.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,8,2016,426,20,4.55,2.93,7.01,414.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,8,2016,61,1,1.33,0.2,8.44,58.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,9,2018,803,118,14.88,12.52,17.61,749.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,9,2018,338,30,9.03,6.37,12.66,323.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,9,2018,60,0,0.0,0.0,6.19,58.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,10,2020,1052,189,17.83,15.55,20.38,964.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,10,2020,363,50,12.57,9.4,16.62,324.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,10,2020,59,3,4.96,1.63,14.16,55.2,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Indefinido,11,2023,1005,140,13.33,11.29,15.67,925.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Temporal,11,2023,256,20,6.95,4.38,10.86,243.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Contrato,Sin contrato,11,2023,63,1,1.26,0.18,8.23,59.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,Todas (R1-R11 sin R6),2002-2023,10975,1414,12.85,12.2,13.53,9781.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,Todas (R1-R11 sin R6),2002-2023,1505,117,7.49,6.22,9.0,1387.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,1,2002,842,105,12.82,10.41,15.69,616.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,1,2002,102,5,4.07,1.44,10.93,79.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,2,2004,943,108,11.39,9.46,13.64,887.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,2,2004,99,5,4.92,2.06,11.31,94.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,3,2006,1100,138,12.65,10.75,14.82,1029.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,3,2006,119,7,7.17,3.67,13.53,110.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,4,2008,1478,147,10.39,8.75,12.31,1135.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,4,2008,120,7,5.66,2.5,12.3,93.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,5,2010,1126,146,12.9,11.01,15.06,1049.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,5,2010,136,15,10.16,6.0,16.69,125.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,7,2014,1090,148,13.43,11.5,15.62,1055.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,7,2014,181,16,8.71,5.39,13.79,177.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,8,2016,1138,137,12.05,10.26,14.11,1097.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,8,2016,176,10,5.41,2.9,9.88,171.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,9,2018,969,131,13.81,11.72,16.21,907.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,9,2018,172,13,7.11,4.09,12.07,165.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,10,2020,1173,211,17.63,15.46,20.03,1066.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,10,2020,240,24,9.98,6.7,14.61,223.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Completa,11,2023,1116,143,12.23,10.37,14.37,1032.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Jornada,Parcial,11,2023,160,15,8.2,4.79,13.67,151.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,Todas (R1-R11 sin R6),2002-2023,2160,543,25.71,23.81,27.7,1943.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,Todas (R1-R11 sin R6),2002-2023,7254,651,8.71,8.05,9.41,6554.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,Todas (R1-R11 sin R6),2002-2023,316,8,2.68,1.36,5.24,292.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,4,2008,323,68,23.45,18.65,29.04,252.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,4,2008,1333,97,7.12,5.7,8.86,1024.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,4,2008,47,1,2.05,0.3,12.72,37.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,5,2010,283,70,24.93,20.05,30.56,257.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,5,2010,977,90,8.98,7.3,11.01,915.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,5,2010,28,1,5.0,1.06,20.49,26.1,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,7,2014,296,76,25.99,21.24,31.36,286.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,7,2014,1009,96,9.08,7.44,11.05,979.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,7,2014,39,0,0.0,0.0,9.09,38.4,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,8,2016,286,70,25.42,20.64,30.87,275.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,8,2016,1042,80,7.49,6.02,9.28,1004.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,8,2016,59,3,4.76,1.56,13.63,57.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,9,2018,256,61,25.2,20.13,31.05,240.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,9,2018,912,86,9.19,7.44,11.31,857.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,9,2018,34,0,0.0,0.0,10.46,32.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,10,2020,429,123,28.98,24.72,33.65,393.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,10,2020,979,116,11.7,9.76,13.97,894.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,10,2020,69,3,4.53,1.52,12.75,63.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Público,11,2023,287,75,25.36,20.5,30.93,264.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Privado,11,2023,1002,86,8.12,6.54,10.06,929.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Sector,Otro,11,2023,40,0,0.0,0.0,9.06,38.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,Todas (R1-R11 sin R6),2002-2023,47,1,1.64,0.22,11.42,40.6,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,Todas (R1-R11 sin R6),2002-2023,438,45,10.41,7.76,13.82,393.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,Todas (R1-R11 sin R6),2002-2023,1825,312,17.24,15.48,19.16,1622.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,Todas (R1-R11 sin R6),2002-2023,1668,241,14.42,12.71,16.31,1459.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,Todas (R1-R11 sin R6),2002-2023,1330,201,15.28,13.33,17.46,1165.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,Todas (R1-R11 sin R6),2002-2023,2353,271,11.17,9.91,12.58,2140.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,Todas (R1-R11 sin R6),2002-2023,251,16,6.19,3.64,10.33,207.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,Todas (R1-R11 sin R6),2002-2023,1698,174,10.08,8.67,11.7,1513.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,Todas (R1-R11 sin R6),2002-2023,1018,136,13.18,11.15,15.52,922.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,Todas (R1-R11 sin R6),2002-2023,2327,156,6.72,5.73,7.86,2123.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,1,2002,5,1,20.36,3.61,63.59,4.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,1,2002,11,0,0.0,0.0,27.6,10.1,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,1,2002,104,19,19.43,12.18,29.56,78.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,1,2002,141,20,13.4,7.94,21.74,94.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,1,2002,77,10,11.61,5.44,23.07,51.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,1,2002,153,13,8.21,4.47,14.61,116.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,1,2002,49,3,5.45,1.41,18.86,32.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,1,2002,200,20,11.34,7.24,17.33,153.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,1,2002,95,12,15.52,8.92,25.62,71.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,1,2002,252,17,6.47,3.8,10.81,196.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,2,2004,3,0,0.0,0.0,57.21,2.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,2,2004,26,1,3.67,0.61,19.16,24.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,2,2004,152,19,12.43,8.01,18.79,144.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,2,2004,163,16,9.86,6.08,15.6,153.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,2,2004,52,9,17.83,9.58,30.76,48.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,2,2004,148,11,7.18,3.95,12.7,139.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,2,2004,37,1,3.26,0.64,14.93,35.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,2,2004,140,31,22.29,16.01,30.15,131.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,2,2004,66,5,6.66,2.66,15.69,62.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,2,2004,171,11,6.59,3.7,11.49,163.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,3,2006,3,0,0.0,0.0,56.22,3.0,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,3,2006,30,6,20.51,9.71,38.25,28.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,3,2006,92,16,16.99,10.54,26.23,87.0,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,3,2006,139,32,22.62,16.14,30.75,123.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,3,2006,197,22,11.41,7.6,16.79,185.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,3,2006,239,28,11.41,7.89,16.24,224.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,3,2006,13,2,15.82,4.47,43.02,12.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,3,2006,229,14,5.49,3.17,9.35,218.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,3,2006,103,12,11.25,6.42,18.99,98.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,3,2006,251,16,6.79,4.25,10.67,242.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,4,2008,8,0,0.0,0.0,38.4,6.2,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,4,2008,46,2,3.47,0.7,15.48,34.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,4,2008,119,26,21.44,14.52,30.48,99.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,4,2008,176,23,14.59,9.57,21.63,131.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,4,2008,209,21,9.45,5.77,15.11,153.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,4,2008,295,18,4.83,2.73,8.4,232.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,4,2008,30,2,5.13,1.05,21.57,24.0,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,4,2008,298,27,9.29,6.21,13.67,235.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,4,2008,140,18,13.77,8.55,21.44,110.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,4,2008,369,29,8.48,5.86,12.13,308.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,5,2010,2,0,0.0,0.0,66.53,1.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,5,2010,39,5,12.44,5.27,26.62,37.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,5,2010,140,25,17.79,12.11,25.35,126.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,5,2010,147,24,17.65,12.13,24.97,134.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,5,2010,184,31,16.35,11.56,22.63,170.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,5,2010,236,25,10.91,7.44,15.7,220.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,5,2010,22,1,4.45,0.75,22.28,20.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,5,2010,190,17,8.12,4.94,13.05,179.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,5,2010,76,12,16.11,9.37,26.3,71.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,5,2010,254,21,7.54,4.82,11.6,238.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,7,2014,7,0,0.0,0.0,36.08,6.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,7,2014,34,3,7.44,2.29,21.62,32.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,7,2014,200,30,14.41,10.16,20.04,194.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,7,2014,204,30,14.45,10.23,20.03,197.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,7,2014,116,18,16.83,11.05,24.79,113.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,7,2014,258,42,15.67,11.7,20.66,252.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,7,2014,27,2,8.82,2.65,25.57,26.1,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,7,2014,139,16,11.75,7.36,18.25,135.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,7,2014,141,21,14.19,9.33,20.99,137.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,7,2014,218,9,3.83,1.97,7.32,214.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,8,2016,4,0,0.0,0.0,50.84,3.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,8,2016,27,5,20.38,9.16,39.38,25.4,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,8,2016,196,26,13.44,9.3,19.04,188.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,8,2016,218,24,10.37,6.92,15.25,208.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,8,2016,106,23,22.92,15.85,31.94,102.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,8,2016,305,41,13.05,9.68,17.37,295.5,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,8,2016,30,1,3.1,0.51,16.65,29.0,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,8,2016,161,12,7.21,4.1,12.38,156.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,8,2016,117,14,11.61,6.94,18.78,113.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,8,2016,228,6,2.7,1.25,5.77,222.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,9,2018,5,0,0.0,0.0,44.76,4.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,9,2018,66,4,6.63,2.63,15.72,61.6,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,9,2018,204,36,19.06,14.14,25.19,192.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,9,2018,105,7,6.19,2.9,12.75,99.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,9,2018,107,19,19.28,12.72,28.13,99.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,9,2018,235,31,13.11,9.27,18.23,218.7,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,9,2018,25,2,5.91,1.31,22.91,23.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,9,2018,130,17,12.07,7.44,18.99,123.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,9,2018,94,16,16.52,10.28,25.49,90.8,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,9,2018,214,13,5.91,3.42,10.01,205.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,10,2020,3,0,0.0,0.0,56.16,3.0,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,10,2020,74,7,10.57,5.31,19.94,69.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,10,2020,370,71,19.54,15.72,24.01,349.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,10,2020,226,36,15.66,11.35,21.22,207.6,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,10,2020,163,31,18.2,12.76,25.29,144.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,10,2020,216,34,15.28,10.94,20.93,198.8,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,10,2020,5,1,22.62,4.41,64.93,4.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,10,2020,94,15,14.94,8.93,23.94,86.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,10,2020,81,17,19.21,11.92,29.46,75.9,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,10,2020,156,18,11.49,7.29,17.65,147.0,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),0 Fuerzas armadas,11,2023,7,0,0.0,0.0,37.07,6.5,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),1 Directores y gerentes,11,2023,85,12,14.48,8.39,23.83,79.7,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),2 Profesionales científicos,11,2023,248,44,17.34,12.98,22.77,228.9,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),3 Técnicos de nivel medio,11,2023,149,29,18.27,12.73,25.52,139.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),4 Administrativos,11,2023,119,17,14.81,9.31,22.73,107.4,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),5 Servicios y ventas,11,2023,268,28,9.68,6.59,13.99,248.3,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),6 Agricultura cualificada,11,2023,13,1,5.94,0.84,32.07,12.3,n<100,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),7 Oficiales y artesanos,11,2023,117,5,3.31,1.23,8.59,108.1,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),8 Operadores y montadores,11,2023,105,9,6.89,3.34,13.69,98.2,,pspwght
+U2,Asalariados actuales o pasados 16+,Ocupación (ISCO 1 dígito),9 Ocupaciones elementales,11,2023,214,16,6.75,4.03,11.1,200.7,,pspwght
