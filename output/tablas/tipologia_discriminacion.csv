@@ -1,0 +1,23 @@
+version,periodo,variable,dim1,dim2,media,inercia_dim1_pct,inercia_dim2_pct,ma_dim1,ma_dim2
+replica,R1-R10 (2002-2020),Tipo de organización,0.391,0.339,0.365,7.864,5.64,0.167,0.062
+replica,R1-R10 (2002-2020),Tamaño del establecimiento,0.21,0.271,0.24,7.864,5.64,0.282,0.064
+replica,R1-R10 (2002-2020),Ingresos (decil),0.559,0.388,0.474,7.864,5.64,0.402,0.386
+replica,R1-R10 (2002-2020),Percepción de ingresos,0.484,0.339,0.411,7.864,5.64,0.734,0.831
+replica,R1-R10 (2002-2020),Estudios,0.562,0.273,0.417,7.864,5.64,0.76,0.29
+replica,R1-R11 (2002-2023),Tipo de organización,0.386,0.346,0.366,7.888,5.629,0.167,0.062
+replica,R1-R11 (2002-2023),Tamaño del establecimiento,0.201,0.308,0.255,7.888,5.629,0.282,0.064
+replica,R1-R11 (2002-2023),Ingresos (decil),0.565,0.423,0.494,7.888,5.629,0.402,0.386
+replica,R1-R11 (2002-2023),Percepción de ingresos,0.481,0.331,0.406,7.888,5.629,0.734,0.831
+replica,R1-R11 (2002-2023),Estudios,0.553,0.199,0.376,7.888,5.629,0.76,0.29
+variante,R1-R10 (2002-2020),Ocupación (ISCO agrupada),0.739,0.323,0.531,12.349,8.858,,
+variante,R1-R10 (2002-2020),Estudios,0.689,0.12,0.404,12.349,8.858,,
+variante,R1-R10 (2002-2020),Sector,0.403,0.038,0.221,12.349,8.858,,
+variante,R1-R10 (2002-2020),Contrato,0.014,0.422,0.218,12.349,8.858,,
+variante,R1-R10 (2002-2020),Edad,0.022,0.479,0.251,12.349,8.858,,
+variante,R1-R10 (2002-2020),Sexo,0.289,0.119,0.204,12.349,8.858,,
+variante,R1-R11 (2002-2023),Ocupación (ISCO agrupada),0.736,0.305,0.521,12.402,8.687,,
+variante,R1-R11 (2002-2023),Estudios,0.692,0.085,0.388,12.402,8.687,,
+variante,R1-R11 (2002-2023),Sector,0.415,0.037,0.226,12.402,8.687,,
+variante,R1-R11 (2002-2023),Contrato,0.014,0.448,0.231,12.402,8.687,,
+variante,R1-R11 (2002-2023),Edad,0.022,0.469,0.245,12.402,8.687,,
+variante,R1-R11 (2002-2023),Sexo,0.276,0.124,0.2,12.402,8.687,,

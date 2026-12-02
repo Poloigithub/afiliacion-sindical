@@ -17,10 +17,34 @@ Umbral de aviso: una desviación de más de **2 puntos**.
 | ISSP 2022–24: 45–64, jornada parcial | 24 % | No | — | — | Bloqueado (GESIS) |
 | ESS 2002 | 11,5 % | Sí (p. 42) | 10,9 % (IC 8,9–13,2) | −0,7 | OK, pero con un universo **hipotético** (U2; ver abajo) |
 | ESS 2020 | 14,4 % | Sí (p. 42) | 15,9 % (IC 14,1–18,0) | +1,5 | OK, con el mismo universo hipotético. Ruptura de modo |
-| Tipología: obrera tradicional | 51 % (fila «Medias»: 50 %) | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
-| Tipología: media funcionarial | 27 % | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
-| Tipología: «clase baja de servicios» | 20 % | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
-| Tipología: precariado | 3 % | Sí (p. 46, tabla 5) | — | — | Pendiente (paso 5) |
+| Tipología: obrera tradicional | 51 % (fila «Medias»: 50 %) | Sí (p. 46, tabla 5) | 29,5 % | −21,5 | **AVISO** |
+| Tipología: media funcionarial | 27 % | Sí (p. 46, tabla 5) | 20,8 % | −6,2 | **AVISO** |
+| Tipología: «clase baja de servicios» | 20 % | Sí (p. 46, tabla 5) | 14,4 % (fusionada con el precariado) | −8,6 frente a 20 + 3 | **AVISO** |
+| Tipología: precariado | 3 % | Sí (p. 46, tabla 5) | (fusionado con la anterior) | — | **AVISO** |
+
+## Tipología de Martín Artiles: la réplica no reproduce el reparto
+
+Réplica con k = 4 y 2002–2020 ([tipologia_clusters.csv](../output/tablas/tipologia_clusters.csv), [gráfico](../output/graficos/tipologia_comparacion.png)): media funcionarial 20,8 %, **clase intermedia 35,3 %**, clase baja de servicios y precariado 14,4 % y clase trabajadora tradicional 29,5 %.
+
+**Lo que coincide:**
+- Las mismas dimensiones de fondo: la 1 opone estudios universitarios e ingresos altos a estudios primarios e ingresos bajos; la 2 separa a los autónomos y las microempresas.
+- Una clase media funcionarial (universitarios, AAPP, sanidad y educación, ingresos confortables) de tamaño parecido (21 % frente a 27 %).
+- Un grupo de microempresas e ingresos difíciles.
+
+**Lo que no coincide:**
+- Aparece una **clase intermedia** (35 %) que el artículo no tiene: estudios mixtos, ingresos confortables o suficientes, sector público y privado. Si se sumara a la trabajadora tradicional daría el 65 %.
+- La clase baja de servicios y el precariado salen **fusionados**.
+- En 2002–2023 la media funcionarial crece hasta el 39 % y absorbe a la intermedia. Las cuatro clases del artículo aparecen, pero con otros tamaños (trabajadora 27 %, baja de servicios 24 %, precariado 10 %).
+- Medidas de discriminación (tabla 4, [tipologia_discriminacion.csv](../output/tablas/tipologia_discriminacion.csv)): en el artículo la percepción de ingresos domina las dos dimensiones (0,73 y 0,83). Aquí pesan más los estudios y los deciles en la dimensión 1 y la organización en la 2.
+
+**Posibles causas, sin poder distinguirlas:**
+1. La codificación de estudios en 4 categorías (supuesta; ver [decisiones](decisiones.md)).
+2. El tratamiento de los perdidos: el artículo no lo explica.
+3. El procedimiento de SPSS, posiblemente HOMALS o CATPCA, frente a un MCA estándar. Su «81 % de varianza explicada» no es una inercia de MCA.
+4. Las ediciones de los ficheros: la ESS revisa sus ediciones y la tabla 1 da n distintos para 2006 y 2020.
+5. La regla de corte de Ward.
+
+La comparación es cualitativa: la estructura es parecida, los porcentajes no.
 
 ## Universo de Martín Artiles: hipótesis
 

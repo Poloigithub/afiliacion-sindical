@@ -92,6 +92,15 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Por qué:** los tramos de R1–R3 no son deciles nacionales y convertirlos introduciría supuestos. Martín Artiles también presenta sus datos de ingresos para 2008–2020 (gráfico 3).
 - **Consecuencia:** una réplica de su MCA con los deciles se limita en la práctica a 2008–2020. `tporgwk` tampoco existe antes de 2008.
 
+### 2026-12-02 · Tipología: dos versiones, perdidos pasivos y k = 4 **[consulta]**
+
+- **Qué:** se estiman la réplica (5 variables del artículo) y la variante (variables del planteamiento), las dos para 2002–2020 y 2002–2023. El usuario aceptó hacer ambas.
+- **Perdidos:** tratamiento pasivo, porque el n del artículo (1.532) coincide con el de todos los afiliados (1.528) y no con el de los casos completos (863).
+- **k:** se elige 4 por comparabilidad e interpretabilidad. Silueta y Calinski-Harabasz no señalan un óptimo claro. Se guardan k = 3 y k = 5.
+- **Nombres:** reglas explícitas, documentadas en [metodologia.md](metodologia.md#nombre-de-los-clústeres), en vez de nombrar a mano. Así el nombre no depende del número arbitrario de Ward y sobrevive a una reejecución.
+- **SVD exacta** (`engine="scipy"`): el motor aleatorizado de `prince` cambiaba los clústeres entre ejecuciones.
+- **Resultado:** la réplica no reproduce los porcentajes publicados (ver [validacion.md](validacion.md#tipología-de-martín-artiles-la-réplica-no-reproduce-el-reparto)).
+
 ### 2026-12-01 · Comunitat Valenciana: dos fuentes por separado
 
 - **Qué:** la ESS (rondas 3–11 sin la 6, agregadas) y el CIS 3490 se presentan por separado, no combinadas.

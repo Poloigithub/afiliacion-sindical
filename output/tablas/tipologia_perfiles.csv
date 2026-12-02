@@ -1,0 +1,537 @@
+version,periodo,k,tipo,variable,categoria,etiqueta,n,pct_columna,pct_fila
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,AAPP,Clase baja de servicios y precariado,6,4.196,2.715
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,AAPP,Clase intermedia,110,26.253,49.774
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,AAPP,Clase media funcionarial,86,36.287,38.914
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,AAPP,Clase trabajadora tradicional,19,6.419,8.597
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Autónomo,Clase baja de servicios y precariado,43,30.07,97.727
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Autónomo,Clase intermedia,1,0.239,2.273
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Autónomo,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Autónomo,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa privada,Clase baja de servicios y precariado,81,56.643,14.136
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa privada,Clase intermedia,194,46.301,33.857
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa privada,Clase media funcionarial,55,23.207,9.599
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa privada,Clase trabajadora tradicional,243,82.095,42.408
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa pública,Clase baja de servicios y precariado,2,1.399,2.857
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa pública,Clase intermedia,33,7.876,47.143
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa pública,Clase media funcionarial,7,2.954,10.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Empresa pública,Clase trabajadora tradicional,28,9.459,40.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Otro,Clase baja de servicios y precariado,5,3.497,62.5
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Otro,Clase intermedia,1,0.239,12.5
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Otro,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Otro,Clase trabajadora tradicional,2,0.676,25.0
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Sanidad y educación,Clase baja de servicios y precariado,6,4.196,3.352
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Sanidad y educación,Clase intermedia,80,19.093,44.693
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Sanidad y educación,Clase media funcionarial,89,37.553,49.721
+replica,R1-R10 (2002-2020),4,activa,Tipo de organización,Sanidad y educación,Clase trabajadora tradicional,4,1.351,2.235
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,10-24,Clase baja de servicios y precariado,33,16.176,12.222
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,10-24,Clase intermedia,88,16.635,32.593
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,10-24,Clase media funcionarial,64,20.579,23.704
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,10-24,Clase trabajadora tradicional,85,19.63,31.481
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,100-499,Clase baja de servicios y precariado,8,3.922,3.089
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,100-499,Clase intermedia,95,17.958,36.68
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,100-499,Clase media funcionarial,46,14.791,17.761
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,100-499,Clase trabajadora tradicional,110,25.404,42.471
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,25-99,Clase baja de servicios y precariado,21,10.294,5.344
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,25-99,Clase intermedia,155,29.301,39.44
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,25-99,Clase media funcionarial,92,29.582,23.41
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,25-99,Clase trabajadora tradicional,125,28.868,31.807
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,500+,Clase baja de servicios y precariado,14,6.863,5.738
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,500+,Clase intermedia,92,17.391,37.705
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,500+,Clase media funcionarial,106,34.084,43.443
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,500+,Clase trabajadora tradicional,32,7.39,13.115
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,<10,Clase baja de servicios y precariado,128,62.745,41.158
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,<10,Clase intermedia,99,18.715,31.833
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,<10,Clase media funcionarial,3,0.965,0.965
+replica,R1-R10 (2002-2020),4,activa,Tamaño del establecimiento,<10,Clase trabajadora tradicional,81,18.707,26.045
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D1,Clase baja de servicios y precariado,27,23.276,96.429
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D1,Clase intermedia,1,0.289,3.571
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D1,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D1,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D10,Clase baja de servicios y precariado,3,2.586,4.054
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D10,Clase intermedia,16,4.624,21.622
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D10,Clase media funcionarial,55,28.947,74.324
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D10,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D2,Clase baja de servicios y precariado,23,19.828,42.593
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D2,Clase intermedia,12,3.468,22.222
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D2,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D2,Clase trabajadora tradicional,19,7.692,35.185
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D3,Clase baja de servicios y precariado,18,15.517,23.077
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D3,Clase intermedia,15,4.335,19.231
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D3,Clase media funcionarial,1,0.526,1.282
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D3,Clase trabajadora tradicional,44,17.814,56.41
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D4,Clase baja de servicios y precariado,14,12.069,11.765
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D4,Clase intermedia,32,9.249,26.891
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D4,Clase media funcionarial,3,1.579,2.521
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D4,Clase trabajadora tradicional,70,28.34,58.824
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D5,Clase baja de servicios y precariado,17,14.655,15.741
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D5,Clase intermedia,41,11.85,37.963
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D5,Clase media funcionarial,16,8.421,14.815
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D5,Clase trabajadora tradicional,34,13.765,31.481
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D6,Clase baja de servicios y precariado,5,4.31,4.63
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D6,Clase intermedia,60,17.341,55.556
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D6,Clase media funcionarial,9,4.737,8.333
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D6,Clase trabajadora tradicional,34,13.765,31.481
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D7,Clase baja de servicios y precariado,4,3.448,3.922
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D7,Clase intermedia,54,15.607,52.941
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D7,Clase media funcionarial,14,7.368,13.725
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D7,Clase trabajadora tradicional,30,12.146,29.412
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D8,Clase baja de servicios y precariado,4,3.448,3.478
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D8,Clase intermedia,68,19.653,59.13
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D8,Clase media funcionarial,29,15.263,25.217
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D8,Clase trabajadora tradicional,14,5.668,12.174
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D9,Clase baja de servicios y precariado,1,0.862,0.885
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D9,Clase intermedia,47,13.584,41.593
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D9,Clase media funcionarial,63,33.158,55.752
+replica,R1-R10 (2002-2020),4,activa,Ingresos (decil),D9,Clase trabajadora tradicional,2,0.81,1.77
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Confortable,Clase baja de servicios y precariado,27,12.5,4.874
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Confortable,Clase intermedia,242,45.149,43.682
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Confortable,Clase media funcionarial,283,89.557,51.083
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Confortable,Clase trabajadora tradicional,2,0.45,0.361
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Difícil,Clase baja de servicios y precariado,89,41.204,44.724
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Difícil,Clase intermedia,38,7.09,19.095
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Difícil,Clase media funcionarial,3,0.949,1.508
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Difícil,Clase trabajadora tradicional,69,15.541,34.673
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Muy difícil,Clase baja de servicios y precariado,34,15.741,97.143
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Muy difícil,Clase intermedia,1,0.187,2.857
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Muy difícil,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Muy difícil,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Suficiente,Clase baja de servicios y precariado,66,30.556,9.116
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Suficiente,Clase intermedia,255,47.575,35.221
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Suficiente,Clase media funcionarial,30,9.494,4.144
+replica,R1-R10 (2002-2020),4,activa,Percepción de ingresos,Suficiente,Clase trabajadora tradicional,373,84.009,51.519
+replica,R1-R10 (2002-2020),4,activa,Estudios,FP,Clase baja de servicios y precariado,31,14.091,9.118
+replica,R1-R10 (2002-2020),4,activa,Estudios,FP,Clase intermedia,154,28.519,45.294
+replica,R1-R10 (2002-2020),4,activa,Estudios,FP,Clase media funcionarial,21,6.604,6.176
+replica,R1-R10 (2002-2020),4,activa,Estudios,FP,Clase trabajadora tradicional,134,29.778,39.412
+replica,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Clase baja de servicios y precariado,115,52.273,57.5
+replica,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Clase intermedia,34,6.296,17.0
+replica,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Clase media funcionarial,0,0.0,0.0
+replica,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Clase trabajadora tradicional,51,11.333,25.5
+replica,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Clase baja de servicios y precariado,54,24.545,11.368
+replica,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Clase intermedia,139,25.741,29.263
+replica,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Clase media funcionarial,20,6.289,4.211
+replica,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Clase trabajadora tradicional,262,58.222,55.158
+replica,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Clase baja de servicios y precariado,20,9.091,3.899
+replica,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Clase intermedia,213,39.444,41.52
+replica,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Clase media funcionarial,277,87.107,53.996
+replica,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Clase trabajadora tradicional,3,0.667,0.585
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Hombre,Clase baja de servicios y precariado,135,61.644,15.237
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Hombre,Clase intermedia,291,53.889,32.844
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Hombre,Clase media funcionarial,145,45.597,16.366
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Hombre,Clase trabajadora tradicional,315,70.0,35.553
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Mujer,Clase baja de servicios y precariado,84,38.356,13.105
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Mujer,Clase intermedia,249,46.111,38.846
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Mujer,Clase media funcionarial,173,54.403,26.989
+replica,R1-R10 (2002-2020),4,ilustrativa,Sexo,Mujer,Clase trabajadora tradicional,135,30.0,21.061
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,16-24,Clase baja de servicios y precariado,7,3.59,14.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,16-24,Clase intermedia,15,2.918,30.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,16-24,Clase media funcionarial,7,2.303,14.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,16-24,Clase trabajadora tradicional,21,4.884,42.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,25-34,Clase baja de servicios y precariado,21,10.769,10.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,25-34,Clase intermedia,63,12.257,30.0
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,25-34,Clase media funcionarial,55,18.092,26.19
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,25-34,Clase trabajadora tradicional,71,16.512,33.81
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,35-44,Clase baja de servicios y precariado,38,19.487,9.596
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,35-44,Clase intermedia,160,31.128,40.404
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,35-44,Clase media funcionarial,71,23.355,17.929
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,35-44,Clase trabajadora tradicional,127,29.535,32.071
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,45-54,Clase baja de servicios y precariado,67,34.359,13.929
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,45-54,Clase intermedia,170,33.074,35.343
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,45-54,Clase media funcionarial,110,36.184,22.869
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,45-54,Clase trabajadora tradicional,134,31.163,27.859
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,55-64,Clase baja de servicios y precariado,62,31.795,20.261
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,55-64,Clase intermedia,106,20.623,34.641
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,55-64,Clase media funcionarial,61,20.066,19.935
+replica,R1-R10 (2002-2020),4,ilustrativa,Edad,55-64,Clase trabajadora tradicional,77,17.907,25.163
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,AAPP,Clase baja de servicios,33,11.263,13.693
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,AAPP,Clase media funcionarial,162,31.274,67.22
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,AAPP,Clase trabajadora tradicional,41,11.919,17.012
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,AAPP,Precariado,5,4.386,2.075
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Autónomo,Clase baja de servicios,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Autónomo,Clase media funcionarial,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Autónomo,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Autónomo,Precariado,52,45.614,100.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa privada,Clase baja de servicios,230,78.498,34.639
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa privada,Clase media funcionarial,154,29.73,23.193
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa privada,Clase trabajadora tradicional,232,67.442,34.94
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa privada,Precariado,48,42.105,7.229
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa pública,Clase baja de servicios,9,3.072,8.911
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa pública,Clase media funcionarial,42,8.108,41.584
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa pública,Clase trabajadora tradicional,49,14.244,48.515
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Empresa pública,Precariado,1,0.877,0.99
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Otro,Clase baja de servicios,5,1.706,62.5
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Otro,Clase media funcionarial,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Otro,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Otro,Precariado,3,2.632,37.5
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Sanidad y educación,Clase baja de servicios,16,5.461,7.882
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Sanidad y educación,Clase media funcionarial,160,30.888,78.818
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Sanidad y educación,Clase trabajadora tradicional,22,6.395,10.837
+replica,R1-R11 (2002-2023),4,activa,Tipo de organización,Sanidad y educación,Precariado,5,4.386,2.463
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,10-24,Clase baja de servicios,65,16.582,21.523
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,10-24,Clase media funcionarial,138,21.037,45.695
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,10-24,Clase trabajadora tradicional,84,18.962,27.815
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,10-24,Precariado,15,9.494,4.967
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,100-499,Clase baja de servicios,54,13.776,18.947
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,100-499,Clase media funcionarial,94,14.329,32.982
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,100-499,Clase trabajadora tradicional,132,29.797,46.316
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,100-499,Precariado,5,3.165,1.754
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,25-99,Clase baja de servicios,65,16.582,14.84
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,25-99,Clase media funcionarial,198,30.183,45.205
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,25-99,Clase trabajadora tradicional,159,35.892,36.301
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,25-99,Precariado,16,10.127,3.653
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,500+,Clase baja de servicios,38,9.694,13.523
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,500+,Clase media funcionarial,171,26.067,60.854
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,500+,Clase trabajadora tradicional,67,15.124,23.843
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,500+,Precariado,5,3.165,1.779
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,<10,Clase baja de servicios,170,43.367,49.563
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,<10,Clase media funcionarial,55,8.384,16.035
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,<10,Clase trabajadora tradicional,1,0.226,0.292
+replica,R1-R11 (2002-2023),4,activa,Tamaño del establecimiento,<10,Precariado,117,74.051,34.111
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D1,Clase baja de servicios,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D1,Clase media funcionarial,1,0.228,3.03
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D1,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D1,Precariado,32,34.783,96.97
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D10,Clase baja de servicios,3,1.2,3.297
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D10,Clase media funcionarial,84,19.178,92.308
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D10,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D10,Precariado,4,4.348,4.396
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D2,Clase baja de servicios,35,14.0,58.333
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D2,Clase media funcionarial,3,0.685,5.0
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D2,Clase trabajadora tradicional,3,1.075,5.0
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D2,Precariado,19,20.652,31.667
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D3,Clase baja de servicios,50,20.0,54.348
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D3,Clase media funcionarial,10,2.283,10.87
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D3,Clase trabajadora tradicional,25,8.961,27.174
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D3,Precariado,7,7.609,7.609
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D4,Clase baja de servicios,59,23.6,43.066
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D4,Clase media funcionarial,11,2.511,8.029
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D4,Clase trabajadora tradicional,60,21.505,43.796
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D4,Precariado,7,7.609,5.109
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D5,Clase baja de servicios,42,16.8,33.071
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D5,Clase media funcionarial,27,6.164,21.26
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D5,Clase trabajadora tradicional,47,16.846,37.008
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D5,Precariado,11,11.957,8.661
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D6,Clase baja de servicios,21,8.4,16.535
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D6,Clase media funcionarial,44,10.046,34.646
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D6,Clase trabajadora tradicional,60,21.505,47.244
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D6,Precariado,2,2.174,1.575
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D7,Clase baja de servicios,23,9.2,18.11
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D7,Clase media funcionarial,55,12.557,43.307
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D7,Clase trabajadora tradicional,46,16.487,36.22
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D7,Precariado,3,3.261,2.362
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D8,Clase baja de servicios,11,4.4,8.527
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D8,Clase media funcionarial,83,18.95,64.341
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D8,Clase trabajadora tradicional,31,11.111,24.031
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D8,Precariado,4,4.348,3.101
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D9,Clase baja de servicios,6,2.4,4.412
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D9,Clase media funcionarial,120,27.397,88.235
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D9,Clase trabajadora tradicional,7,2.509,5.147
+replica,R1-R11 (2002-2023),4,activa,Ingresos (decil),D9,Precariado,3,3.261,2.206
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Confortable,Clase baja de servicios,60,15.038,9.419
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Confortable,Clase media funcionarial,490,73.244,76.923
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Confortable,Clase trabajadora tradicional,55,12.168,8.634
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Confortable,Precariado,32,19.162,5.024
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Difícil,Clase baja de servicios,122,30.576,56.481
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Difícil,Clase media funcionarial,12,1.794,5.556
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Difícil,Clase trabajadora tradicional,18,3.982,8.333
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Difícil,Precariado,64,38.323,29.63
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Muy difícil,Clase baja de servicios,10,2.506,25.641
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Muy difícil,Clase media funcionarial,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Muy difícil,Clase trabajadora tradicional,0,0.0,0.0
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Muy difícil,Precariado,29,17.365,74.359
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Suficiente,Clase baja de servicios,207,51.88,26.038
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Suficiente,Clase media funcionarial,167,24.963,21.006
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Suficiente,Clase trabajadora tradicional,379,83.85,47.673
+replica,R1-R11 (2002-2023),4,activa,Percepción de ingresos,Suficiente,Precariado,42,25.15,5.283
+replica,R1-R11 (2002-2023),4,activa,Estudios,FP,Clase baja de servicios,88,21.836,22.68
+replica,R1-R11 (2002-2023),4,activa,Estudios,FP,Clase media funcionarial,97,14.456,25.0
+replica,R1-R11 (2002-2023),4,activa,Estudios,FP,Clase trabajadora tradicional,171,37.255,44.072
+replica,R1-R11 (2002-2023),4,activa,Estudios,FP,Precariado,32,18.713,8.247
+replica,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Clase baja de servicios,121,30.025,56.279
+replica,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Clase media funcionarial,5,0.745,2.326
+replica,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Clase trabajadora tradicional,9,1.961,4.186
+replica,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Precariado,80,46.784,37.209
+replica,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Clase baja de servicios,153,37.965,29.594
+replica,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Clase media funcionarial,79,11.773,15.28
+replica,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Clase trabajadora tradicional,248,54.031,47.969
+replica,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Precariado,37,21.637,7.157
+replica,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Clase baja de servicios,41,10.174,7.021
+replica,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Clase media funcionarial,490,73.025,83.904
+replica,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Clase trabajadora tradicional,31,6.754,5.308
+replica,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Precariado,22,12.865,3.767
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Hombre,Clase baja de servicios,247,61.29,25.543
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Hombre,Clase media funcionarial,315,46.945,32.575
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Hombre,Clase trabajadora tradicional,308,67.102,31.851
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Hombre,Precariado,97,57.059,10.031
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Mujer,Clase baja de servicios,156,38.71,21.196
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Mujer,Clase media funcionarial,356,53.055,48.37
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Mujer,Clase trabajadora tradicional,151,32.898,20.516
+replica,R1-R11 (2002-2023),4,ilustrativa,Sexo,Mujer,Precariado,73,42.941,9.918
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,16-24,Clase baja de servicios,17,4.545,32.692
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,16-24,Clase media funcionarial,16,2.528,30.769
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,16-24,Clase trabajadora tradicional,13,2.921,25.0
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,16-24,Precariado,6,4.054,11.538
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,25-34,Clase baja de servicios,56,14.973,24.779
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,25-34,Clase media funcionarial,101,15.956,44.69
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,25-34,Clase trabajadora tradicional,53,11.91,23.451
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,25-34,Precariado,16,10.811,7.08
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,35-44,Clase baja de servicios,96,25.668,22.171
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,35-44,Clase media funcionarial,168,26.54,38.799
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,35-44,Clase trabajadora tradicional,135,30.337,31.178
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,35-44,Precariado,34,22.973,7.852
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,45-54,Clase baja de servicios,118,31.551,22.139
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,45-54,Clase media funcionarial,215,33.965,40.338
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,45-54,Clase trabajadora tradicional,155,34.831,29.081
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,45-54,Precariado,45,30.405,8.443
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,55-64,Clase baja de servicios,87,23.262,24.438
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,55-64,Clase media funcionarial,133,21.011,37.36
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,55-64,Clase trabajadora tradicional,89,20.0,25.0
+replica,R1-R11 (2002-2023),4,ilustrativa,Edad,55-64,Precariado,47,31.757,13.202
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Administrativos y servicios · Secundarios,293,50.604,70.944
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Directivos y profesionales · Universitarios,33,8.943,7.99
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Manuales cualificados · Hombre,13,5.019,3.148
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Temporal · Administrativos y servicios,74,62.712,17.918
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Administrativos y servicios · Secundarios,20,3.454,6.969
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Directivos y profesionales · Universitarios,266,72.087,92.683
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Manuales cualificados · Hombre,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Temporal · Administrativos y servicios,1,0.847,0.348
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Administrativos y servicios · Secundarios,64,11.054,22.378
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Manuales cualificados · Hombre,217,83.784,75.874
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Temporal · Administrativos y servicios,5,4.237,1.748
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Administrativos y servicios · Secundarios,111,19.171,54.412
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Directivos y profesionales · Universitarios,70,18.97,34.314
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Manuales cualificados · Hombre,16,6.178,7.843
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Temporal · Administrativos y servicios,7,5.932,3.431
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Administrativos y servicios · Secundarios,91,15.717,67.407
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Manuales cualificados · Hombre,13,5.019,9.63
+variante,R1-R10 (2002-2020),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Temporal · Administrativos y servicios,31,26.271,22.963
+variante,R1-R10 (2002-2020),4,activa,Estudios,FP,Administrativos y servicios · Secundarios,192,32.378,63.366
+variante,R1-R10 (2002-2020),4,activa,Estudios,FP,Directivos y profesionales · Universitarios,5,1.33,1.65
+variante,R1-R10 (2002-2020),4,activa,Estudios,FP,Manuales cualificados · Hombre,54,20.149,17.822
+variante,R1-R10 (2002-2020),4,activa,Estudios,FP,Temporal · Administrativos y servicios,52,42.623,17.162
+variante,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Administrativos y servicios · Secundarios,59,9.949,39.865
+variante,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Manuales cualificados · Hombre,86,32.09,58.108
+variante,R1-R10 (2002-2020),4,activa,Estudios,Primarios,Temporal · Administrativos y servicios,3,2.459,2.027
+variante,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Administrativos y servicios · Secundarios,256,43.17,58.851
+variante,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Directivos y profesionales · Universitarios,1,0.266,0.23
+variante,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Manuales cualificados · Hombre,126,47.015,28.966
+variante,R1-R10 (2002-2020),4,activa,Estudios,Secundarios,Temporal · Administrativos y servicios,52,42.623,11.954
+variante,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Administrativos y servicios · Secundarios,86,14.503,18.182
+variante,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Directivos y profesionales · Universitarios,370,98.404,78.224
+variante,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Manuales cualificados · Hombre,2,0.746,0.423
+variante,R1-R10 (2002-2020),4,activa,Estudios,Universitarios,Temporal · Administrativos y servicios,15,12.295,3.171
+variante,R1-R10 (2002-2020),4,activa,Sector,Otro,Administrativos y servicios · Secundarios,4,0.891,50.0
+variante,R1-R10 (2002-2020),4,activa,Sector,Otro,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Sector,Otro,Manuales cualificados · Hombre,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Sector,Otro,Temporal · Administrativos y servicios,4,5.333,50.0
+variante,R1-R10 (2002-2020),4,activa,Sector,Privado,Administrativos y servicios · Secundarios,285,63.474,52.974
+variante,R1-R10 (2002-2020),4,activa,Sector,Privado,Directivos y profesionales · Universitarios,56,19.512,10.409
+variante,R1-R10 (2002-2020),4,activa,Sector,Privado,Manuales cualificados · Hombre,157,88.202,29.182
+variante,R1-R10 (2002-2020),4,activa,Sector,Privado,Temporal · Administrativos y servicios,40,53.333,7.435
+variante,R1-R10 (2002-2020),4,activa,Sector,Público,Administrativos y servicios · Secundarios,160,35.635,36.117
+variante,R1-R10 (2002-2020),4,activa,Sector,Público,Directivos y profesionales · Universitarios,231,80.488,52.144
+variante,R1-R10 (2002-2020),4,activa,Sector,Público,Manuales cualificados · Hombre,21,11.798,4.74
+variante,R1-R10 (2002-2020),4,activa,Sector,Público,Temporal · Administrativos y servicios,31,41.333,6.998
+variante,R1-R10 (2002-2020),4,activa,Contrato,Indefinido,Administrativos y servicios · Secundarios,489,88.748,47.707
+variante,R1-R10 (2002-2020),4,activa,Contrato,Indefinido,Directivos y profesionales · Universitarios,291,83.381,28.39
+variante,R1-R10 (2002-2020),4,activa,Contrato,Indefinido,Manuales cualificados · Hombre,233,97.49,22.732
+variante,R1-R10 (2002-2020),4,activa,Contrato,Indefinido,Temporal · Administrativos y servicios,12,11.429,1.171
+variante,R1-R10 (2002-2020),4,activa,Contrato,Sin contrato,Administrativos y servicios · Secundarios,3,0.544,27.273
+variante,R1-R10 (2002-2020),4,activa,Contrato,Sin contrato,Directivos y profesionales · Universitarios,2,0.573,18.182
+variante,R1-R10 (2002-2020),4,activa,Contrato,Sin contrato,Manuales cualificados · Hombre,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Contrato,Sin contrato,Temporal · Administrativos y servicios,6,5.714,54.545
+variante,R1-R10 (2002-2020),4,activa,Contrato,Temporal,Administrativos y servicios · Secundarios,59,10.708,28.365
+variante,R1-R10 (2002-2020),4,activa,Contrato,Temporal,Directivos y profesionales · Universitarios,56,16.046,26.923
+variante,R1-R10 (2002-2020),4,activa,Contrato,Temporal,Manuales cualificados · Hombre,6,2.51,2.885
+variante,R1-R10 (2002-2020),4,activa,Contrato,Temporal,Temporal · Administrativos y servicios,87,82.857,41.827
+variante,R1-R10 (2002-2020),4,activa,Edad,16-24,Administrativos y servicios · Secundarios,5,0.843,12.195
+variante,R1-R10 (2002-2020),4,activa,Edad,16-24,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Edad,16-24,Manuales cualificados · Hombre,0,0.0,0.0
+variante,R1-R10 (2002-2020),4,activa,Edad,16-24,Temporal · Administrativos y servicios,36,29.508,87.805
+variante,R1-R10 (2002-2020),4,activa,Edad,25-34,Administrativos y servicios · Secundarios,94,15.852,47.475
+variante,R1-R10 (2002-2020),4,activa,Edad,25-34,Directivos y profesionales · Universitarios,56,14.894,28.283
+variante,R1-R10 (2002-2020),4,activa,Edad,25-34,Manuales cualificados · Hombre,16,5.97,8.081
+variante,R1-R10 (2002-2020),4,activa,Edad,25-34,Temporal · Administrativos y servicios,32,26.23,16.162
+variante,R1-R10 (2002-2020),4,activa,Edad,35-44,Administrativos y servicios · Secundarios,174,29.342,46.524
+variante,R1-R10 (2002-2020),4,activa,Edad,35-44,Directivos y profesionales · Universitarios,103,27.394,27.54
+variante,R1-R10 (2002-2020),4,activa,Edad,35-44,Manuales cualificados · Hombre,59,22.015,15.775
+variante,R1-R10 (2002-2020),4,activa,Edad,35-44,Temporal · Administrativos y servicios,38,31.148,10.16
+variante,R1-R10 (2002-2020),4,activa,Edad,45-54,Administrativos y servicios · Secundarios,218,36.762,47.391
+variante,R1-R10 (2002-2020),4,activa,Edad,45-54,Directivos y profesionales · Universitarios,143,38.032,31.087
+variante,R1-R10 (2002-2020),4,activa,Edad,45-54,Manuales cualificados · Hombre,86,32.09,18.696
+variante,R1-R10 (2002-2020),4,activa,Edad,45-54,Temporal · Administrativos y servicios,13,10.656,2.826
+variante,R1-R10 (2002-2020),4,activa,Edad,55-64,Administrativos y servicios · Secundarios,102,17.201,35.664
+variante,R1-R10 (2002-2020),4,activa,Edad,55-64,Directivos y profesionales · Universitarios,74,19.681,25.874
+variante,R1-R10 (2002-2020),4,activa,Edad,55-64,Manuales cualificados · Hombre,107,39.925,37.413
+variante,R1-R10 (2002-2020),4,activa,Edad,55-64,Temporal · Administrativos y servicios,3,2.459,1.049
+variante,R1-R10 (2002-2020),4,activa,Sexo,Hombre,Administrativos y servicios · Secundarios,342,57.673,44.072
+variante,R1-R10 (2002-2020),4,activa,Sexo,Hombre,Directivos y profesionales · Universitarios,142,37.766,18.299
+variante,R1-R10 (2002-2020),4,activa,Sexo,Hombre,Manuales cualificados · Hombre,263,98.134,33.892
+variante,R1-R10 (2002-2020),4,activa,Sexo,Hombre,Temporal · Administrativos y servicios,29,23.77,3.737
+variante,R1-R10 (2002-2020),4,activa,Sexo,Mujer,Administrativos y servicios · Secundarios,251,42.327,43.053
+variante,R1-R10 (2002-2020),4,activa,Sexo,Mujer,Directivos y profesionales · Universitarios,234,62.234,40.137
+variante,R1-R10 (2002-2020),4,activa,Sexo,Mujer,Manuales cualificados · Hombre,5,1.866,0.858
+variante,R1-R10 (2002-2020),4,activa,Sexo,Mujer,Temporal · Administrativos y servicios,93,76.23,15.952
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,10-24,Administrativos y servicios · Secundarios,107,18.259,41.473
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,10-24,Directivos y profesionales · Universitarios,72,19.251,27.907
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,10-24,Manuales cualificados · Hombre,52,19.549,20.155
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,10-24,Temporal · Administrativos y servicios,27,22.5,10.465
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,100-499,Administrativos y servicios · Secundarios,112,19.113,44.622
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,100-499,Directivos y profesionales · Universitarios,63,16.845,25.1
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,100-499,Manuales cualificados · Hombre,59,22.18,23.506
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,100-499,Temporal · Administrativos y servicios,17,14.167,6.773
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,25-99,Administrativos y servicios · Secundarios,161,27.474,44.11
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,25-99,Directivos y profesionales · Universitarios,117,31.283,32.055
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,25-99,Manuales cualificados · Hombre,66,24.812,18.082
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,25-99,Temporal · Administrativos y servicios,21,17.5,5.753
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,500+,Administrativos y servicios · Secundarios,94,16.041,40.171
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,500+,Directivos y profesionales · Universitarios,84,22.46,35.897
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,500+,Manuales cualificados · Hombre,38,14.286,16.239
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,500+,Temporal · Administrativos y servicios,18,15.0,7.692
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,<10,Administrativos y servicios · Secundarios,112,19.113,47.059
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,<10,Directivos y profesionales · Universitarios,38,10.16,15.966
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,<10,Manuales cualificados · Hombre,51,19.173,21.429
+variante,R1-R10 (2002-2020),4,ilustrativa,Tamaño del establecimiento,<10,Temporal · Administrativos y servicios,37,30.833,15.546
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Confortable,Administrativos y servicios · Secundarios,181,30.835,36.789
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Confortable,Directivos y profesionales · Universitarios,219,58.556,44.512
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Confortable,Manuales cualificados · Hombre,69,26.236,14.024
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Confortable,Temporal · Administrativos y servicios,23,19.167,4.675
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Difícil,Administrativos y servicios · Secundarios,101,17.206,56.111
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Difícil,Directivos y profesionales · Universitarios,18,4.813,10.0
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Difícil,Manuales cualificados · Hombre,46,17.49,25.556
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Difícil,Temporal · Administrativos y servicios,15,12.5,8.333
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Muy difícil,Administrativos y servicios · Secundarios,13,2.215,46.429
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Muy difícil,Directivos y profesionales · Universitarios,2,0.535,7.143
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Muy difícil,Manuales cualificados · Hombre,6,2.281,21.429
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Muy difícil,Temporal · Administrativos y servicios,7,5.833,25.0
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Suficiente,Administrativos y servicios · Secundarios,292,49.744,45.342
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Suficiente,Directivos y profesionales · Universitarios,135,36.096,20.963
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Suficiente,Manuales cualificados · Hombre,142,53.992,22.05
+variante,R1-R10 (2002-2020),4,ilustrativa,Percepción de ingresos,Suficiente,Temporal · Administrativos y servicios,75,62.5,11.646
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Administrativos y servicios · Mujer,175,71.429,38.546
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Directivos y profesionales · Universitarios,50,10.893,11.013
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Manuales cualificados · Hombre,148,23.053,32.599
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Administrativos y servicios,Temporal · Administrativos y servicios,81,64.8,17.841
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Administrativos y servicios · Mujer,5,2.041,1.493
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Directivos y profesionales · Universitarios,311,67.756,92.836
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Manuales cualificados · Hombre,18,2.804,5.373
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Directivos y profesionales,Temporal · Administrativos y servicios,1,0.8,0.299
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Administrativos y servicios · Mujer,3,1.224,1.003
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Manuales cualificados · Hombre,291,45.327,97.324
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Manuales cualificados,Temporal · Administrativos y servicios,5,4.0,1.672
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Administrativos y servicios · Mujer,28,11.429,12.069
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Directivos y profesionales · Universitarios,95,20.697,40.948
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Manuales cualificados · Hombre,102,15.888,43.966
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Militares y técnicos,Temporal · Administrativos y servicios,7,5.6,3.017
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Administrativos y servicios · Mujer,34,13.878,22.517
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Directivos y profesionales · Universitarios,3,0.654,1.987
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Manuales cualificados · Hombre,83,12.928,54.967
+variante,R1-R11 (2002-2023),4,activa,Ocupación (ISCO agrupada),Ocupaciones elementales,Temporal · Administrativos y servicios,31,24.8,20.53
+variante,R1-R11 (2002-2023),4,activa,Estudios,FP,Administrativos y servicios · Mujer,93,37.652,27.114
+variante,R1-R11 (2002-2023),4,activa,Estudios,FP,Directivos y profesionales · Universitarios,16,3.433,4.665
+variante,R1-R11 (2002-2023),4,activa,Estudios,FP,Manuales cualificados · Hombre,176,26.546,51.312
+variante,R1-R11 (2002-2023),4,activa,Estudios,FP,Temporal · Administrativos y servicios,58,44.961,16.91
+variante,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Administrativos y servicios · Mujer,13,5.263,8.228
+variante,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Manuales cualificados · Hombre,141,21.267,89.241
+variante,R1-R11 (2002-2023),4,activa,Estudios,Primarios,Temporal · Administrativos y servicios,4,3.101,2.532
+variante,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Administrativos y servicios · Mujer,97,39.271,20.638
+variante,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Directivos y profesionales · Universitarios,4,0.858,0.851
+variante,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Manuales cualificados · Hombre,317,47.813,67.447
+variante,R1-R11 (2002-2023),4,activa,Estudios,Secundarios,Temporal · Administrativos y servicios,52,40.31,11.064
+variante,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Administrativos y servicios · Mujer,44,17.814,8.24
+variante,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Directivos y profesionales · Universitarios,446,95.708,83.521
+variante,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Manuales cualificados · Hombre,29,4.374,5.431
+variante,R1-R11 (2002-2023),4,activa,Estudios,Universitarios,Temporal · Administrativos y servicios,15,11.628,2.809
+variante,R1-R11 (2002-2023),4,activa,Sector,Otro,Administrativos y servicios · Mujer,0,0.0,0.0
+variante,R1-R11 (2002-2023),4,activa,Sector,Otro,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R11 (2002-2023),4,activa,Sector,Otro,Manuales cualificados · Hombre,4,0.823,50.0
+variante,R1-R11 (2002-2023),4,activa,Sector,Otro,Temporal · Administrativos y servicios,4,4.938,50.0
+variante,R1-R11 (2002-2023),4,activa,Sector,Privado,Administrativos y servicios · Mujer,116,58.291,18.893
+variante,R1-R11 (2002-2023),4,activa,Sector,Privado,Directivos y profesionales · Universitarios,74,20.054,12.052
+variante,R1-R11 (2002-2023),4,activa,Sector,Privado,Manuales cualificados · Hombre,379,77.984,61.726
+variante,R1-R11 (2002-2023),4,activa,Sector,Privado,Temporal · Administrativos y servicios,45,55.556,7.329
+variante,R1-R11 (2002-2023),4,activa,Sector,Público,Administrativos y servicios · Mujer,83,41.709,16.179
+variante,R1-R11 (2002-2023),4,activa,Sector,Público,Directivos y profesionales · Universitarios,295,79.946,57.505
+variante,R1-R11 (2002-2023),4,activa,Sector,Público,Manuales cualificados · Hombre,103,21.193,20.078
+variante,R1-R11 (2002-2023),4,activa,Sector,Público,Temporal · Administrativos y servicios,32,39.506,6.238
+variante,R1-R11 (2002-2023),4,activa,Contrato,Indefinido,Administrativos y servicios · Mujer,205,88.362,17.811
+variante,R1-R11 (2002-2023),4,activa,Contrato,Indefinido,Directivos y profesionales · Universitarios,367,83.599,31.885
+variante,R1-R11 (2002-2023),4,activa,Contrato,Indefinido,Manuales cualificados · Hombre,564,92.916,49.001
+variante,R1-R11 (2002-2023),4,activa,Contrato,Indefinido,Temporal · Administrativos y servicios,15,13.393,1.303
+variante,R1-R11 (2002-2023),4,activa,Contrato,Sin contrato,Administrativos y servicios · Mujer,1,0.431,9.091
+variante,R1-R11 (2002-2023),4,activa,Contrato,Sin contrato,Directivos y profesionales · Universitarios,2,0.456,18.182
+variante,R1-R11 (2002-2023),4,activa,Contrato,Sin contrato,Manuales cualificados · Hombre,2,0.329,18.182
+variante,R1-R11 (2002-2023),4,activa,Contrato,Sin contrato,Temporal · Administrativos y servicios,6,5.357,54.545
+variante,R1-R11 (2002-2023),4,activa,Contrato,Temporal,Administrativos y servicios · Mujer,26,11.207,11.404
+variante,R1-R11 (2002-2023),4,activa,Contrato,Temporal,Directivos y profesionales · Universitarios,70,15.945,30.702
+variante,R1-R11 (2002-2023),4,activa,Contrato,Temporal,Manuales cualificados · Hombre,41,6.755,17.982
+variante,R1-R11 (2002-2023),4,activa,Contrato,Temporal,Temporal · Administrativos y servicios,91,81.25,39.912
+variante,R1-R11 (2002-2023),4,activa,Edad,16-24,Administrativos y servicios · Mujer,1,0.405,2.381
+variante,R1-R11 (2002-2023),4,activa,Edad,16-24,Directivos y profesionales · Universitarios,0,0.0,0.0
+variante,R1-R11 (2002-2023),4,activa,Edad,16-24,Manuales cualificados · Hombre,5,0.754,11.905
+variante,R1-R11 (2002-2023),4,activa,Edad,16-24,Temporal · Administrativos y servicios,36,27.907,85.714
+variante,R1-R11 (2002-2023),4,activa,Edad,25-34,Administrativos y servicios · Mujer,44,17.814,20.853
+variante,R1-R11 (2002-2023),4,activa,Edad,25-34,Directivos y profesionales · Universitarios,67,14.378,31.754
+variante,R1-R11 (2002-2023),4,activa,Edad,25-34,Manuales cualificados · Hombre,63,9.502,29.858
+variante,R1-R11 (2002-2023),4,activa,Edad,25-34,Temporal · Administrativos y servicios,37,28.682,17.536
+variante,R1-R11 (2002-2023),4,activa,Edad,35-44,Administrativos y servicios · Mujer,89,36.032,21.867
+variante,R1-R11 (2002-2023),4,activa,Edad,35-44,Directivos y profesionales · Universitarios,128,27.468,31.45
+variante,R1-R11 (2002-2023),4,activa,Edad,35-44,Manuales cualificados · Hombre,152,22.926,37.346
+variante,R1-R11 (2002-2023),4,activa,Edad,35-44,Temporal · Administrativos y servicios,38,29.457,9.337
+variante,R1-R11 (2002-2023),4,activa,Edad,45-54,Administrativos y servicios · Mujer,86,34.818,16.83
+variante,R1-R11 (2002-2023),4,activa,Edad,45-54,Directivos y profesionales · Universitarios,174,37.339,34.051
+variante,R1-R11 (2002-2023),4,activa,Edad,45-54,Manuales cualificados · Hombre,236,35.596,46.184
+variante,R1-R11 (2002-2023),4,activa,Edad,45-54,Temporal · Administrativos y servicios,15,11.628,2.935
+variante,R1-R11 (2002-2023),4,activa,Edad,55-64,Administrativos y servicios · Mujer,27,10.931,8.084
+variante,R1-R11 (2002-2023),4,activa,Edad,55-64,Directivos y profesionales · Universitarios,97,20.815,29.042
+variante,R1-R11 (2002-2023),4,activa,Edad,55-64,Manuales cualificados · Hombre,207,31.222,61.976
+variante,R1-R11 (2002-2023),4,activa,Edad,55-64,Temporal · Administrativos y servicios,3,2.326,0.898
+variante,R1-R11 (2002-2023),4,activa,Sexo,Hombre,Administrativos y servicios · Mujer,64,25.911,7.619
+variante,R1-R11 (2002-2023),4,activa,Sexo,Hombre,Directivos y profesionales · Universitarios,173,37.124,20.595
+variante,R1-R11 (2002-2023),4,activa,Sexo,Hombre,Manuales cualificados · Hombre,573,86.425,68.214
+variante,R1-R11 (2002-2023),4,activa,Sexo,Hombre,Temporal · Administrativos y servicios,30,23.256,3.571
+variante,R1-R11 (2002-2023),4,activa,Sexo,Mujer,Administrativos y servicios · Mujer,183,74.089,27.519
+variante,R1-R11 (2002-2023),4,activa,Sexo,Mujer,Directivos y profesionales · Universitarios,293,62.876,44.06
+variante,R1-R11 (2002-2023),4,activa,Sexo,Mujer,Manuales cualificados · Hombre,90,13.575,13.534
+variante,R1-R11 (2002-2023),4,activa,Sexo,Mujer,Temporal · Administrativos y servicios,99,76.744,14.887
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,10-24,Administrativos y servicios · Mujer,47,19.342,16.491
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,10-24,Directivos y profesionales · Universitarios,88,19.006,30.877
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,10-24,Manuales cualificados · Hombre,121,18.389,42.456
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,10-24,Temporal · Administrativos y servicios,29,22.835,10.175
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,100-499,Administrativos y servicios · Mujer,29,11.934,10.584
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,100-499,Directivos y profesionales · Universitarios,76,16.415,27.737
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,100-499,Manuales cualificados · Hombre,151,22.948,55.109
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,100-499,Temporal · Administrativos y servicios,18,14.173,6.569
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,25-99,Administrativos y servicios · Mujer,75,30.864,18.428
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,25-99,Directivos y profesionales · Universitarios,143,30.886,35.135
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,25-99,Manuales cualificados · Hombre,166,25.228,40.786
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,25-99,Temporal · Administrativos y servicios,23,18.11,5.651
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,500+,Administrativos y servicios · Mujer,36,14.815,13.483
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,500+,Directivos y profesionales · Universitarios,108,23.326,40.449
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,500+,Manuales cualificados · Hombre,105,15.957,39.326
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,500+,Temporal · Administrativos y servicios,18,14.173,6.742
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,<10,Administrativos y servicios · Mujer,56,23.045,21.705
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,<10,Directivos y profesionales · Universitarios,48,10.367,18.605
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,<10,Manuales cualificados · Hombre,115,17.477,44.574
+variante,R1-R11 (2002-2023),4,ilustrativa,Tamaño del establecimiento,<10,Temporal · Administrativos y servicios,39,30.709,15.116
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Confortable,Administrativos y servicios · Mujer,86,35.102,15.385
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Confortable,Directivos y profesionales · Universitarios,269,57.974,48.122
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Confortable,Manuales cualificados · Hombre,181,27.718,32.379
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Confortable,Temporal · Administrativos y servicios,23,18.11,4.114
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Difícil,Administrativos y servicios · Mujer,34,13.878,17.347
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Difícil,Directivos y profesionales · Universitarios,22,4.741,11.224
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Difícil,Manuales cualificados · Hombre,122,18.683,62.245
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Difícil,Temporal · Administrativos y servicios,18,14.173,9.184
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Muy difícil,Administrativos y servicios · Mujer,8,3.265,25.0
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Muy difícil,Directivos y profesionales · Universitarios,2,0.431,6.25
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Muy difícil,Manuales cualificados · Hombre,14,2.144,43.75
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Muy difícil,Temporal · Administrativos y servicios,8,6.299,25.0
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Suficiente,Administrativos y servicios · Mujer,117,47.755,16.667
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Suficiente,Directivos y profesionales · Universitarios,171,36.853,24.359
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Suficiente,Manuales cualificados · Hombre,336,51.455,47.863
+variante,R1-R11 (2002-2023),4,ilustrativa,Percepción de ingresos,Suficiente,Temporal · Administrativos y servicios,78,61.417,11.111

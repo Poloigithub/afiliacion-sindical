@@ -43,12 +43,54 @@
 
 ## Tipología (MCA + Ward)
 
-*Pendiente.* El planteamiento es este:
+Implementada en `src/05_tipologia.py`.
 
-- **Casos**: los afiliados (`mbtru` = 1).
-- **Variables activas**: clase u ocupación, estudios, sector, contrato, edad y sexo.
-- **Procedimiento**: MCA con `prince` y clúster jerárquico de Ward con `scipy` sobre las coordenadas factoriales. Se prueban de 3 a 5 clústeres.
-- **Muestras**: primero las rondas 1–10 (réplica de Martín Artiles) y después con la 11 (actualización).
+| | Réplica | Variante |
+|---|---|---|
+| Casos | Afiliados actuales (`mbtru` = 1) de 16 años o más | Afiliados actuales asalariados (`emplrel` = 1) de 16 a 64 años |
+| Variables activas | Tipo de organización, tamaño del establecimiento, deciles de ingresos, percepción de ingresos y estudios (4 categorías): las 5 del artículo | Ocupación (ISCO a 1 dígito agrupada en 5), estudios, sector, contrato, edad y sexo: las del planteamiento |
+| Ilustrativas | Sexo, edad | Tamaño, percepción de ingresos |
+| n (2002–2020 / 2002–2023) | 1.528 / 1.704 | 1.359 / 1.505 |
+
+**Procedimiento común:**
+- **Matriz indicadora** de las variables activas.
+- **Perdidos pasivos:** un caso sin dato en una variable no activa ninguna de sus columnas, pero sigue en el análisis. Así lo sugiere la «N filtrada 1532» del artículo, que coincide con los 1.528 afiliados de 2002–2020. Con casos completos quedarían 863.
+- **MCA** con `prince` (`engine="scipy"`, SVD exacta). El motor aleatorizado por defecto daba una segunda dimensión ligeramente distinta según el número de componentes, y Ward amplificaba esa diferencia.
+- **Ward** (`scipy`) sobre las coordenadas de los individuos en las **2 primeras dimensiones**, como el artículo.
+- **Sin ponderar**, como es habitual en el análisis geométrico de datos. Los tamaños de los clústeres se dan también ponderados con `pspwght`; varían menos de 3 puntos.
+- **Dos periodos:** rondas 1–10 (réplica, 2002–2020) y 1–11 (actualización, hasta 2023).
+
+### Elección de k
+
+Se prueba k = 3, 4 y 5 ([tipologia_k.csv](../output/tablas/tipologia_k.csv)). **Ningún criterio da un óptimo claro:**
+
+| Réplica | k = 3 | k = 4 | k = 5 |
+|---|---|---|---|
+| Silueta 2002–2020 | 0,389 | 0,365 | 0,390 |
+| Silueta 2002–2023 | 0,446 | 0,412 | 0,377 |
+| Calinski-Harabasz 2002–2020 | 1.197 | 1.315 | 1.329 |
+
+**Se elige k = 4** por tres razones:
+1. Es el número del artículo, así que permite comparar clase a clase.
+2. Las cuatro clases son interpretables y ninguna baja del 10 %.
+3. En 2002–2023 separa las cuatro clases que describe Martín Artiles.
+
+Las soluciones k = 3 y k = 5 se guardan igualmente. Con k = 3 en 2002–2023, la clase trabajadora tradicional reúne el 50,6 %, casi el 51 % publicado, pero la clase baja de servicios desaparece. Con k = 5 aparece una «clase media de pequeña empresa» (9 %).
+
+### Nombre de los clústeres
+
+Los números de Ward son arbitrarios. En la réplica, el nombre se asigna con reglas explícitas que traducen la descripción del artículo (p. 48), aplicadas por este orden sobre los % de casos válidos del clúster:
+
+| Regla | Nombre |
+|---|---|
+| Universitarios ≥ 50 % y AAPP + sanidad/educación ≥ 40 % | Clase media funcionarial |
+| Universitarios ≥ 50 % | Clase media de pequeña empresa |
+| Autónomos ≥ 40 % | Precariado |
+| < 10 empleados ≥ 30 % e ingresos «difíciles» o «muy difíciles» ≥ 25 % | Clase baja de servicios (con «y precariado» si además autónomos ≥ 20 %) |
+| Universitarios ≥ 25 % o ingresos «confortables» ≥ 30 % | Clase intermedia |
+| Resto | Clase trabajadora tradicional |
+
+En la variante, el nombre son las dos categorías más sobrerrepresentadas del clúster (al menos el 40 % del clúster y mayor proporción que en el total).
 
 ### Lo que hace Martín Artiles (2023), según el artículo
 
@@ -77,4 +119,4 @@
 |---|---|---|
 | Funcas (ISSP 2022–2024) | No se replica por ahora | Las condiciones de GESIS prohíben procesar los datos con IA |
 | Martín Artiles (ESS 2002–2020) | Universo de las tasas no explicitado. La hipótesis es asalariados actuales o pasados (ver [validacion.md](validacion.md#universo-de-martín-artiles-hipótesis)) | El artículo solo dice «personas de más de 16 años» |
-| Martín Artiles: tipología | Las variables activas del artículo no coinciden con las del planteamiento (ver arriba) | *Pendiente de decidir* |
+| Martín Artiles: tipología | Se estiman dos versiones: la réplica con las 5 variables del artículo y una variante con las del planteamiento. La réplica no reproduce el reparto publicado (ver [validacion.md](validacion.md)) | Variables, codificación de estudios, tratamiento de perdidos y peso del artículo no están documentados del todo |

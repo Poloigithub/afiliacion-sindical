@@ -2,6 +2,14 @@
 
 [← README](README.md)
 
+## 2026-12-02
+
+### Paso 5: tipología de afiliados
+- `src/05_tipologia.py`: MCA (`prince`, SVD exacta) y Ward (`scipy`) con k = 3, 4 y 5, en dos versiones (réplica de Martín Artiles y variante del planteamiento) y dos periodos (2002–2020 y 2002–2023). Perdidos pasivos y nombres de clúster por reglas explícitas.
+- Salidas: `output/tablas/tipologia_{k,clusters,perfiles,discriminacion}.csv` con su `.md`, y `output/graficos/tipologia_{comparacion,mca_replica}.png`.
+- La réplica no reproduce el 51/27/20/3 publicado; está documentado en `docs/validacion.md`. Sección 4 del informe.
+- `run_pipeline.sh` incluye el paso 05.
+
 ## 2026-12-01
 
 ### Paso 4: tasas ponderadas

@@ -4,7 +4,7 @@
 
 > Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
 
-> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: carga de la ESS (paso 1) y tasas (paso 4). Pendientes: tipología (paso 5), CIS (paso 3) y Comunitat Valenciana en el pipeline (paso 6). La presentación-resumen es anterior a las tasas del paso 4.
+> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: carga de la ESS (paso 1), tasas (paso 4) y tipología (paso 5). Pendientes: CIS (paso 3) y Comunitat Valenciana en el pipeline (paso 6). La presentación-resumen es anterior a las tasas del paso 4.
 
 ## 1. Metodología breve
 
@@ -40,7 +40,31 @@ Afiliación sindical actual (`mbtru` = 1), peso `pspwght`, IC 95 % de Wilson con
 
 ## 4. Tipología de afiliados (Martín Artiles)
 
-*Pendiente* (paso 5, `src/05_tipologia.py`).
+MCA de 2 dimensiones y clúster de Ward (k = 4) sobre los afiliados actuales. Perdidos tratados en modo pasivo; sin ponderar. Método completo en [docs/metodologia.md](../docs/metodologia.md#tipología-mca--ward).
+
+**Réplica con las 5 variables del artículo** ([tipologia_clusters.csv](tablas/tipologia_clusters.csv), [descripción](tablas/tipologia_clusters.md); perfiles en [tipologia_perfiles.csv](tablas/tipologia_perfiles.csv)):
+
+| Clase | Martín Artiles (2023) | Réplica 2002–2020 | Actualización 2002–2023 |
+|---|---|---|---|
+| Clase trabajadora tradicional | 51 % | 29,5 % | 26,9 % |
+| Clase intermedia | — | 35,3 % | — |
+| Clase media funcionarial | 27 % | 20,8 % | 39,4 % |
+| Clase baja de servicios | 20 % | 14,4 % (con el precariado) | 23,7 % |
+| Precariado | 3 % | (fusionado) | 10,0 % |
+
+![Comparación con lo publicado](graficos/tipologia_comparacion.png)
+
+**La réplica no reproduce el reparto publicado**, aunque sí su estructura: un eje de estudios e ingresos y otro de autónomos y microempresas, una clase media funcionarial y un polo precario. Las posibles causas están en [docs/validacion.md](../docs/validacion.md#tipología-de-martín-artiles-la-réplica-no-reproduce-el-reparto). La actualización hasta 2023 dibuja un sindicalismo más de clase media funcionarial, pero el peso de 2020 (autocumplimentado, más universitarios) puede influir.
+
+![Plano del MCA](graficos/tipologia_mca_replica.png)
+
+**Variante con las variables del planteamiento** (asalariados afiliados de 16 a 64 años; ocupación, estudios, sector, contrato, edad y sexo). En 2002–2020 salen cuatro grupos:
+- directivos y profesionales universitarios (28 %);
+- manuales cualificados, sobre todo hombres (20 %);
+- administrativos y de servicios con estudios secundarios (44 %);
+- un grupo de temporales en administración y servicios (9 %).
+
+La ocupación y los estudios ordenan la dimensión 1; el contrato y la edad, la 2 ([tipologia_discriminacion.csv](tablas/tipologia_discriminacion.csv)).
 
 ## 5. Comunitat Valenciana
 
