@@ -2,7 +2,7 @@
 
 [← README](../README.md) · [Fuentes](fuentes.md) · [Metodología](metodologia.md)
 
-*Actualizado el 2026-12-01. Nombres, etiquetas y códigos comprobados en los ficheros `.sav` (metadatos de `pyreadstat`) y en los codebooks. La armonización todavía no está implementada: las columnas «Nombre armonizado» y «Recodificación» describen lo previsto y lo usado en las estimaciones provisionales.*
+*Actualizado el 2026-12-01. Nombres, etiquetas y códigos comprobados en los ficheros `.sav` (metadatos de `pyreadstat`) y en los codebooks. La armonización de la ESS está implementada en `src/01_load_ess.py` y produce `data/interim/ess_es.parquet` (ver [Variables armonizadas de la ESS](#variables-armonizadas-de-la-ess-ess_esparquet)).*
 
 **Valores perdidos.** Con `pyreadstat`, los códigos declarados como perdidos de usuario se leen como `NaN`. En la ESS son 6/66 *Not applicable*, 7/77 *Refusal*, 8/88 *Don't know* y 9/99 *No answer*. En el CIS son 8 *N.S.*, 9 *N.C.* y 0 *N.P.* (se leen con `user_missing=True` para distinguirlos). Salvo que se diga otra cosa, los perdidos quedan fuera del denominador.
 
@@ -33,18 +33,54 @@
 | `mbtru` | Member of trade union or similar organisation | 1 Yes, currently · 2 Yes, previously · 3 No | `afiliado` | 1 → 1; 2, 3 → 0; perdidos → NaN |
 | `agea` | Age of respondent, calculated | años | `edad` | Grupos 16–24, 25–34, 35–44, 45–54, 55–64 |
 | `gndr` | Gender | 1 Male · 2 Female | `sexo` | 1 Hombre · 2 Mujer |
-| `eisced` | Highest level of education, ES - ISCED | 1–7 (ES-ISCED I a V2) · 55 Other | `estudios` | *Pendiente de decidir la agrupación.* 55 → NaN |
+| `eisced` | Highest level of education, ES - ISCED | 0 no armonizable · 1–7 (ES-ISCED I a V2) · 55 Other | `estudios4` | Ver la tabla de variables armonizadas. 0 y 55 → NaN |
 | `pdwrk` | Doing last 7 days: paid work | 0 Not marked · 1 Marked | — | Filtro de universo: = 1 |
 | `emplrel` | Employment relation | 1 Employee · 2 Self-employed · 3 Working for own family business | — | Filtro de universo: = 1 |
 | `wrkctra` | Employment contract unlimited or limited duration | 1 Unlimited · 2 Limited · 3 No contract | `contrato` | 1 Indefinido · 2 Temporal · 3 Sin contrato |
 | `tporgwk` | What type of organisation work/worked for | 1 Central or local government · 2 Other public sector (such as education and health) · 3 A state owned enterprise · 4 A private firm · 5 Self employed · 6 Other | `sector` | 1–3 → Público; 4–5 → Privado; 6 → Otro |
 | `wkhtot` | Total hours normally worked per week in main job overtime included | horas | `jornada` | < 30 → Parcial; ≥ 30 → Completa |
-| `iscoco` / `isco08` | Occupation, ISCO-88 (com) / ISCO-08 | códigos a 4 dígitos | `isco1` | *Pendiente*: primer dígito y paso de ISCO-88 a un esquema común con ISCO-08 |
+| `iscoco` / `isco08` | Occupation, ISCO-88 (com) / ISCO-08 | códigos a 4 dígitos | `isco1` | Primer dígito. La conversión detallada ISCO-88 ↔ ISCO-08 queda pendiente (no la necesita la réplica de Martín Artiles) |
 | `regioaes` | Region, Spain | 11–70 (52 = Comunidad Valenciana, comprobado en las etiquetas de R3 y R4) | `cv` | 52 → 1 |
 | `region` | Region | NUTS2 `ES11`…`ES70` | `cv` | `ES52` → 1 |
 | `pspwght` | Post-stratification weight including design weight | media ≈ 1 por país | `peso` | Sin cambios |
 | `pweight` | Population size weight (must be combined with dweight or pspwght) | constante por país y ronda | — | Solo para comparar entre países |
 | `anweight` | Analysis weight | = `pspwght` × `pweight` | — | No se usa en estimaciones de un solo país |
+
+### Variables armonizadas de la ESS (`ess_es.parquet`)
+
+Un registro por persona entrevistada en España: 21.296 en total. **No se filtra el universo**; cada paso lo elige con las banderas.
+
+| Armonizada | Origen | Recodificación (antes → después) | Rondas |
+|---|---|---|---|
+| `ronda`, `anio`, `fichero`, `idno` | `essround`, nombre del fichero, `idno` | 1 → 2002 … 10 → 2020, 11 → 2023 | Todas |
+| `modo` | — | R10 → «autocumplimentado»; resto → «cara a cara» | Todas |
+| `afiliacion3` | `mbtru` | 1 Actual · 2 Antes · 3 Nunca | Todas menos R6 |
+| `afiliado` | `mbtru` | 1 → 1; 2, 3 → 0 | Todas menos R6 |
+| `edad`, `grupo_edad`, `edad_funcas`, `edad_16_64` | `agea` | 16–24 … 55–64 · 25–44 / 45–64 · indicador 16–64 | Todas |
+| `sexo` | `gndr` | 1 Hombre · 2 Mujer | Todas |
+| `eisced` | `eisced` | 1–7; 0 y 55 → NaN | Todas |
+| `estudios4` | `eisced` | 1 → Primarios · 2, 4 → Secundarios · 3, 5 → FP · 6, 7 → Universitarios | Todas |
+| `ocupado` | `pdwrk` | 1 → verdadero | Todas |
+| `asalariado` | `emplrel` | 1 → verdadero (empleo actual **o último**) | Todas |
+| `asalariado_ocupado` | `pdwrk`, `emplrel` | ambos = 1 | Todas |
+| `actividad` | `mnactic` | Sin cambios (1 Paid work … 9 Other) | Todas |
+| `relacion_laboral` | `emplrel` | 1 Asalariado · 2 Autónomo · 3 Negocio familiar | Todas |
+| `contrato` | `wrkctra` | 1 Indefinido · 2 Temporal · 3 Sin contrato | R2–R11 |
+| `sector` | `tporgwk` | 1–3 Público · 4–5 Privado · 6 Otro | R4–R11 |
+| `organizacion_ma` | `tporgwk` | 1 AAPP · 2 Sanidad y educación · 3 Empresa pública · 4 Empresa privada · 5 Autónomo · 6 Otro (categorías de Martín Artiles) | R4–R11 |
+| `horas`, `jornada` | `wkhtot` | < 30 → Parcial; ≥ 30 → Completa | Todas |
+| `tamano` | `estsz` | 1 <10 · 2 10–24 · 3 25–99 · 4 100–499 · 5 500+ | Todas |
+| `isco`, `isco_version`, `isco1` | `iscoco` / `isco08` | Código a 4 dígitos; versión; gran grupo = `isco // 1000` (0 = fuerzas armadas) | R1–5 ISCO-88; R6–11 ISCO-08 |
+| `ingresos_decil` | `hinctnta` | 1–10 (J … H) | **R4–R11** |
+| `ingresos_tramo12` | `hinctnt` | 1–12 (tramos de la tarjeta, **no son deciles**) | R1–R3 |
+| `percepcion_ingresos` | `hincfel` | 1 Confortable · 2 Suficiente · 3 Difícil · 4 Muy difícil | Todas |
+| `nuts2`, `cv` | `region` / `regioaes` | R5–11 `ES52`; R3–4 `regioaes` 52 → `ES52`; `cv` = (`nuts2` == `ES52`) | R3–R11 |
+| `izq_der` | `lrscale` | 0 Left … 10 Right, sin cambios | Todas |
+| `igualitarismo` | `gincdif` | **Invertida**: 6 − `gincdif`, así 5 = muy de acuerdo con que el gobierno reduzca las diferencias de ingresos (como en Martín Artiles) | Todas |
+| `satisf_democracia`, `religiosidad` | `stfdem`, `rlgdgr` | 0–10, sin cambios | Todas |
+| `pspwght`, `pweight`, `dweight`, `anweight` | Mismos nombres | `anweight` reconstruido como `pspwght × pweight` donde falta (`anweight_reconstruido` = verdadero) | Todas |
+
+Resumen de n por ronda y variable: `data/interim/ess_es_resumen.csv`, generado por el script.
 
 ### Rupturas de serie (ESS)
 
@@ -56,6 +92,7 @@
 6. **Región.** No hay variable regional en R1–R2. R3–R4 usan un código numérico (`regioaes`) y R5–R11 NUTS2 (`region`).
 7. **`anweight`.** No existe en R2–R3. Si hiciera falta, se reconstruye como `pspwght × pweight`.
 8. **`eisced` = 55 («Other»).** Aparece en R5, R6 y R9 (de 1 a 8 casos) y se trata como perdido.
+9. **Ingresos.** R1–R3 recogen 12 tramos (`hinctnt`) y R4–R11 deciles nacionales (`hinctnta`). Los deciles de ingresos que usa Martín Artiles solo existen desde 2008.
 
 ## CIS 3490
 

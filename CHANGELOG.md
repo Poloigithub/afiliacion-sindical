@@ -4,6 +4,11 @@
 
 ## 2026-12-01
 
+### Paso 1: carga de la ESS
+- `src/01_load_ess.py` implementado: lee las 11 rondas (la 10 autocumplimentada), filtra España, armoniza 42 variables y guarda `data/interim/ess_es.parquet` y `ess_es_resumen.csv`.
+- `pyarrow` añadido a `requirements.txt`.
+- `docs/variables.md`: tabla de variables armonizadas. `docs/decisiones.md`: carga sin filtro de universo, estudios en 4 categorías y deciles de ingresos solo desde 2008.
+
 ### Presentación-resumen
 - `output/resumen_presentacion.pdf`: resumen del informe en 10 diapositivas (estado provisional a 1 de diciembre de 2026).
 

@@ -74,6 +74,24 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Resultado:** las cifras 11,5 % / 14,4 % y 51 / 27 / 20 / 3 % están en el artículo. El universo de las tasas no está explicitado; la mejor aproximación es asalariados actuales o pasados (11,3 % / 15,9 %). Las variables activas del MCA son distintas de las del planteamiento (ver [metodologia.md](metodologia.md#tipología-mca--ward)).
 - **Pendiente:** decidir si la tipología replica las variables del artículo, las del planteamiento o las dos.
 
+### 2026-12-01 · Carga de la ESS: sin filtro de universo y con banderas
+
+- **Qué:** `src/01_load_ess.py` guarda a todas las personas entrevistadas en España, más las banderas `ocupado`, `asalariado`, `asalariado_ocupado` y `edad_16_64`.
+- **Por qué:** cada estudio replicado usa un universo distinto (tasas del plan, Martín Artiles, tipología sobre afiliados). Así cada paso elige el suyo sin volver a cargar los datos.
+- **Comprobación:** con el parquet se reproducen exactamente las cifras provisionales (CV 18,3 %, n = 617; España 17,3 %, n = 6.490; Martín Artiles 11,3 % y 15,9 %).
+
+### 2026-12-01 · Estudios en 4 categorías (Martín Artiles)
+
+- **Qué:** `estudios4`: ES-ISCED I → Primarios; II y IIIa → Secundarios; IIIb y IV → FP; V1 y V2 → Universitarios.
+- **Por qué:** el artículo usa «primarios, secundarios, secundarios con FP y universitarios» sin dar la correspondencia. ES-ISCED IIIb (rama inferior de la secundaria superior) y IV (formación profesional avanzada) son, en España, los niveles de FP.
+- **Riesgo:** es una suposición. Si la tipología no se reproduce, hay que revisarla en primer lugar.
+
+### 2026-12-01 · Ingresos: deciles solo desde 2008
+
+- **Qué:** `ingresos_decil` solo tiene valores en R4–R11. Los 12 tramos de R1–R3 se guardan aparte (`ingresos_tramo12`) y no se convierten.
+- **Por qué:** los tramos de R1–R3 no son deciles nacionales y convertirlos introduciría supuestos. Martín Artiles también presenta sus datos de ingresos para 2008–2020 (gráfico 3).
+- **Consecuencia:** una réplica de su MCA con los deciles se limita en la práctica a 2008–2020. `tporgwk` tampoco existe antes de 2008.
+
 ### 2026-12-01 · Comunitat Valenciana: dos fuentes por separado
 
 - **Qué:** la ESS (rondas 3–11 sin la 6, agregadas) y el CIS 3490 se presentan por separado, no combinadas.
