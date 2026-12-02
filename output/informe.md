@@ -2,8 +2,6 @@
 
 [← README](../README.md) · [Metodología](../docs/metodologia.md) · [Validación](../docs/validacion.md)
 
-> Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
-
 > **Estado (2026-12-02).** Informe completo con los datos disponibles. Hechos: pasos 1 (ESS), 3 (CIS), 4 (tasas), 5 (tipología) y 6 (Comunitat Valenciana). Bloqueado: paso 2 (ISSP).
 
 ## 1. Metodología breve

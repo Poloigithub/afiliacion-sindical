@@ -15,3 +15,6 @@ __pycache__/
 # PDF de publicaciones de referencia (derechos de autor)
 docs/referencias/**
 !docs/referencias/.gitkeep
+
+# Presentación exportada: copia local, no se publica
+output/*.pdf

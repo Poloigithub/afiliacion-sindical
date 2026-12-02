@@ -32,7 +32,7 @@
 - `docs/variables.md`: tabla de variables armonizadas. `docs/decisiones.md`: carga sin filtro de universo, estudios en 4 categorías y deciles de ingresos solo desde 2008.
 
 ### Presentación-resumen
-- `output/resumen_presentacion.pdf`: resumen del informe en 10 diapositivas (estado provisional a 1 de diciembre de 2026).
+- Presentación-resumen exportada en PDF (copia local en `output/`, no versionada).
 
 ### Martín Artiles (2023): referencia verificada
 - PDF del artículo en `docs/referencias/` (no versionado). Cifras de validación de Martín Artiles verificadas, hipótesis sobre su universo (`docs/validacion.md`) y procedimiento real de su MCA + Ward (`docs/metodologia.md`).
