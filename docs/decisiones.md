@@ -92,6 +92,12 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Por qué:** los tramos de R1–R3 no son deciles nacionales y convertirlos introduciría supuestos. Martín Artiles también presenta sus datos de ingresos para 2008–2020 (gráfico 3).
 - **Consecuencia:** una réplica de su MCA con los deciles se limita en la práctica a 2008–2020. `tporgwk` tampoco existe antes de 2008.
 
+### 2026-12-02 · Pasos 3 y 6: CIS y Comunitat Valenciana en el pipeline
+
+- **Qué:** `src/03_load_cis.py` y `src/06_cv.py` sustituyen a los scripts provisionales de `src/exploracion/`, que se conservan como registro. Reproducen sus cifras exactamente (CV 18,3 % y 25,8 %; España 17,3 % y 23,3 %).
+- **Estudios en el CIS:** se usa la variable resumida `ESTUDIOS` (7 categorías) en vez de `NIVELESTENTREV` (16). La correspondencia con las 4 categorías de la ESS es directa salvo «Otros».
+- **Celdas pequeñas:** se calculan y publican todas, marcadas con `n<100`, en vez de suprimirlas. El usuario pidió avisar, no ocultar.
+
 ### 2026-12-02 · Tipología: dos versiones, perdidos pasivos y k = 4 **[consulta]**
 
 - **Qué:** se estiman la réplica (5 variables del artículo) y la variante (variables del planteamiento), las dos para 2002–2020 y 2002–2023. El usuario aceptó hacer ambas.

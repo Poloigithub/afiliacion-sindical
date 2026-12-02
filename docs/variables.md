@@ -108,6 +108,19 @@ Resumen de n por ronda y variable: `data/interim/ess_es_resumen.csv`, generado p
 | `PESO` | Ponderación con ajuste por Estudios | — | `peso` | Sin cambios (España) |
 | `PESOCCAA` | Ponderación autonómica | media = 1 en cada CCAA | `peso_ccaa` | Sin cambios (Comunitat Valenciana) |
 
+Variables adicionales que arma `src/03_load_cis.py` (`data/interim/cis3490.parquet`):
+
+| Armonizada | Origen | Recodificación |
+|---|---|---|
+| `afiliado_activo` | `ASOCIACIONES_2` | 1 → 1; 2, 3, 4 → 0 (pertenece y participa activamente) |
+| `afiliacion3` | `ASOCIACIONES_2` | 1, 2 Actual · 3 Antes · 4 Nunca |
+| `estudios4` | `ESTUDIOS` | 1 Sin estudios y 2 Primaria → Primarios · 3, 4 Secundaria → Secundarios · 5 F.P. → FP · 6 Superiores → Universitarios · 7 Otros, 9 N.C. → NaN |
+| `grupo_edad`, `edad2` | `EDAD` | 18–34 · 35–44 · 45–54 · 55–64; 18–44 / 45–64 |
+| `trabaja`, `asalariado` | `SITLAB`, `RELALAB` | `SITLAB` = 1; y además `RELALAB` = 1 |
+| `ocupacion_cno1` | `OCU` | 1–10 (CNO-11 a 1 dígito); 11 «Otra», 99 y 0 → NaN |
+| `ccaa`, `cv` | `CCAA` | Nombre de la comunidad; `CCAA` = 10 |
+| `peso`, `peso_ccaa` | `PESO`, `PESOCCAA` | Sin cambios |
+
 El 3490 **no tiene** tipo de contrato, jornada ni sector público/privado.
 
 **Comparabilidad con la ESS.** La pregunta del CIS es sobre pertenencia a «un sindicato» dentro de una batería de asociaciones; la de la ESS es sobre «trade union or similar organisation». Además, el universo del CIS empieza a los 18 años.

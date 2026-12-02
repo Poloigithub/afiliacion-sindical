@@ -38,7 +38,8 @@
 ## Comunitat Valenciana
 
 - **ESS**: se agregan las rondas 3–11, sin la 6 (no tiene afiliación para España). Las rondas 1–2 no tienen variable regional. La Comunitat Valenciana aporta entre 65 y 91 asalariados por ronda, así que **ninguna ronda sirve por sí sola**. Se presenta el agregado total y por periodos (2006–2010, 2014–2018 y 2020–2023), con aviso en las celdas de menos de 100 casos.
-- **CIS 3490**: estimación transversal de diciembre de 2024 con `PESOCCAA`. Son 163 asalariados valencianos: solo da para la tasa global y para hombres y mujeres por separado, ambos con n < 100.
+- **CIS 3490**: estimación transversal de diciembre de 2024 con `PESOCCAA` (y `PESO` para España). Son 163 asalariados valencianos: solo da para la tasa global. Los grupos (sexo, edad, estudios) se calculan, pero todos tienen n < 100.
+- **Implementación:** `src/03_load_cis.py` carga el CIS y `src/06_cv.py` calcula las tasas ([cv_tasas.csv](../output/tablas/cv_tasas.csv)). Sustituyen a los scripts provisionales de `src/exploracion/`.
 - No se combinan las dos fuentes en una sola cifra, porque difieren en pregunta, modo y universo (ver [validacion.md](validacion.md)).
 
 ## Tipología (MCA + Ward)

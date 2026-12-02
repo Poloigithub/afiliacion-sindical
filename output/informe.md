@@ -4,7 +4,7 @@
 
 > Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
 
-> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: carga de la ESS (paso 1), tasas (paso 4) y tipología (paso 5). Pendientes: CIS (paso 3) y Comunitat Valenciana en el pipeline (paso 6). La presentación-resumen es anterior a las tasas del paso 4.
+> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: pasos 1 (ESS), 3 (CIS), 4 (tasas), 5 (tipología) y 6 (Comunitat Valenciana). Bloqueado: paso 2 (ISSP). La presentación-resumen es anterior a las tasas del paso 4.
 
 ## 1. Metodología breve
 
@@ -68,14 +68,27 @@ La ocupación y los estudios ordenan la dimensión 1; el contrato y la edad, la 
 
 ## 5. Comunitat Valenciana
 
-Estimaciones **provisionales**: asalariados de 16 (ESS) o 18 (CIS) a 64 años.
+Dos fuentes que **no se combinan**, porque difieren en pregunta, modo, universo y periodo. Cada una se compara con España en la misma encuesta ([cv_tasas.csv](tablas/cv_tasas.csv), [descripción](tablas/cv_tasas.md)).
 
-| Fuente | Periodo | n | Tasa | IC 95 % | Peso |
+| Fuente | Periodo | Comunitat Valenciana | n | España | n |
 |---|---|---|---|---|---|
-| ESS (rondas 3–11 sin la 6) | 2006–2023 | 617 | 18,3 % | 15,4–21,7 | `pspwght` |
-| CIS 3490 | Diciembre de 2024 | 163 | 25,8 % | 19,4–33,3 | `PESOCCAA` |
+| ESS, asalariados ocupados de 16 a 64 años | 2006–2023 agregado | 18,3 % (IC 15,4–21,7) | 617 | 17,3 % (IC 16,3–18,3) | 6.490 |
+| ESS | 2006–2010 | 17,3 % | 233 | 15,7 % | 2.604 |
+| ESS | 2014–2018 | 19,3 % | 223 | 18,2 % | 2.194 |
+| ESS | 2020–2023 | 18,5 % | 161 | 18,5 % | 1.692 |
+| CIS 3490, asalariados de 18 a 64 años | Diciembre de 2024 | 25,8 % (IC 19,4–33,3) | 163 | 23,3 % (IC 19,6–27,4) | 1.276 |
 
-Las dos fuentes difieren en la pregunta, el modo y el universo. Ver [docs/validacion.md](../docs/validacion.md#cifras-provisionales-propias-sin-comparación-publicada).
+![Comunitat Valenciana y España](graficos/cv_comparacion.png)
+
+**La Comunitat Valenciana no se aparta de la media española** en ninguna de las dos fuentes: todos los intervalos se solapan. El CIS da unos 6–7 puntos más que la ESS, tanto en España como en la CV (ver [docs/validacion.md](../docs/validacion.md#cifras-provisionales-propias-sin-comparación-publicada)).
+
+**Por grupos en la CV (ESS agregada):**
+- **Sector:** el público (38,9 %, n = 110) triplica al privado (12,6 %).
+- **Edad:** 45–64 años 27,0 % frente a 16–44 años 12,7 %.
+- **Sexo:** hombres 21,9 %, mujeres 14,4 %.
+- **Contrato:** indefinidos 21,0 %, temporales 14,5 %.
+
+Las rondas sueltas, la jornada parcial, los menores de 25 y todos los grupos del CIS tienen menos de 100 casos y van marcados en la tabla.
 
 ## 6. Diferencias con los estudios originales
 

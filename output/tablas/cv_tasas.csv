@@ -1,0 +1,64 @@
+fuente,universo,ambito,periodo,variable,categoria,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso,peso
+ESS,Asalariados ocupados 16-64,España,2006-2023 agregado,Total,Total,6490,1137,17.26,16.32,18.25,5847.5,,pspwght
+ESS,Asalariados ocupados 16-64,España,2006-2010 (R3-R5),Total,Total,2604,405,15.65,14.2,17.23,2208.3,,pspwght
+ESS,Asalariados ocupados 16-64,España,2014-2018 (R7-R9),Total,Total,2194,407,18.24,16.65,19.95,2100.1,,pspwght
+ESS,Asalariados ocupados 16-64,España,2020-2023 (R10-R11),Total,Total,1692,325,18.52,16.67,20.52,1559.7,,pspwght
+ESS,Asalariados ocupados 16-64,España,2006 (R3),Total,Total,820,134,16.42,13.95,19.22,758.5,,pspwght
+ESS,Asalariados ocupados 16-64,España,2008 (R4),Total,Total,1070,139,13.46,11.29,15.97,819.8,,pspwght
+ESS,Asalariados ocupados 16-64,España,2010 (R5),Total,Total,714,132,18.29,15.54,21.41,665.0,,pspwght
+ESS,Asalariados ocupados 16-64,España,2014 (R7),Total,Total,725,141,18.9,16.18,21.97,700.0,,pspwght
+ESS,Asalariados ocupados 16-64,España,2016 (R8),Total,Total,774,135,17.06,14.53,19.93,746.0,,pspwght
+ESS,Asalariados ocupados 16-64,España,2018 (R9),Total,Total,695,131,18.87,16.05,22.04,654.2,,pspwght
+ESS,Asalariados ocupados 16-64,España,2020 (R10),Total,Total,920,193,20.98,18.37,23.85,844.1,,pspwght
+ESS,Asalariados ocupados 16-64,España,2023 (R11),Total,Total,772,132,15.82,13.33,18.67,717.7,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Total,Total,617,116,18.3,15.35,21.66,575.4,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2010 (R3-R5),Total,Total,233,40,17.27,12.76,22.95,210.3,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2014-2018 (R7-R9),Total,Total,223,45,19.35,14.65,25.12,217.2,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2020-2023 (R10-R11),Total,Total,161,31,18.52,13.16,25.42,152.9,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006 (R3),Total,Total,88,19,22.45,14.81,32.54,82.9,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2008 (R4),Total,Total,73,11,15.04,8.39,25.5,66.7,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2010 (R5),Total,Total,72,10,14.18,7.91,24.13,71.0,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2014 (R7),Total,Total,67,19,28.14,18.68,40.02,65.3,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2016 (R8),Total,Total,91,14,14.37,8.56,23.14,88.9,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2018 (R9),Total,Total,65,12,17.26,9.9,28.38,63.2,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2020 (R10),Total,Total,78,17,20.46,12.83,31.03,73.7,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2023 (R11),Total,Total,83,14,17.09,10.43,26.73,81.0,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Sexo,Hombre,313,71,21.92,17.54,27.04,289.1,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Sexo,Mujer,304,45,14.38,10.79,18.91,287.0,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad,16-44,369,48,12.67,9.55,16.63,340.7,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad,45-64,248,68,26.99,21.72,33.0,235.2,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad (5 grupos),16-24,56,2,2.17,0.41,10.64,50.9,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad (5 grupos),25-34,135,13,11.17,6.75,17.93,123.6,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad (5 grupos),35-44,178,33,17.25,12.27,23.72,166.4,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad (5 grupos),45-54,166,43,25.7,19.53,33.01,158.8,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Edad (5 grupos),55-64,82,25,29.72,20.65,40.74,76.4,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Estudios,Primarios,73,10,14.41,8.05,24.46,70.2,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Estudios,Secundarios,232,43,18.19,13.7,23.74,225.8,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Estudios,FP,120,27,21.5,14.98,29.87,114.9,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Estudios,Universitarios,192,36,18.13,13.08,24.57,171.3,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Contrato,Indefinido,443,96,21.0,17.34,25.19,412.6,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Contrato,Temporal,140,20,14.5,9.51,21.48,132.9,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Contrato,Sin contrato,33,0,0.0,0.0,11.37,29.9,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Sector,Público,110,44,38.87,29.93,48.62,100.9,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Sector,Privado,398,51,12.56,9.57,16.3,373.7,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Sector,Otro,19,0,0.0,0.0,18.72,16.7,n<100,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Jornada,Completa,523,110,20.49,17.14,24.29,488.7,,pspwght
+ESS,Asalariados ocupados 16-64,Comunitat Valenciana,2006-2023 agregado,Jornada,Parcial,78,2,2.1,0.49,8.61,71.4,n<100,pspwght
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Total,Total,1276,347,23.29,19.64,27.38,455.7,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Sexo,Hombre,764,200,22.49,17.57,28.31,229.7,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Sexo,Mujer,512,147,24.27,19.19,30.2,230.8,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Edad,18-44,586,133,19.28,15.04,24.36,273.7,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Edad,45-64,690,214,27.97,22.04,34.78,187.7,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Estudios,Primarios,6,0,0.0,0.0,49.38,3.9,n<100,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Estudios,Secundarios,216,52,21.77,16.09,28.76,161.0,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Estudios,FP,254,79,26.4,19.95,34.04,147.6,,peso
+CIS 3490,Asalariados 18-64,España,Diciembre de 2024,Estudios,Universitarios,800,216,26.87,23.66,30.33,677.0,,peso
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Total,Total,163,45,25.76,19.44,33.28,150.8,,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Sexo,Hombre,95,28,29.16,20.79,39.23,90.3,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Sexo,Mujer,68,17,22.26,13.81,33.83,64.2,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Edad,18-44,82,18,21.19,13.44,31.76,74.5,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Edad,45-64,81,27,30.75,21.55,41.78,76.8,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Estudios,Primarios,3,0,0.0,0.0,57.52,2.8,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Estudios,Secundarios,35,9,23.51,12.28,40.29,32.8,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Estudios,FP,32,15,44.48,28.34,61.88,29.9,n<100,peso_ccaa
+CIS 3490,Asalariados 18-64,Comunitat Valenciana,Diciembre de 2024,Estudios,Universitarios,93,21,21.53,14.15,31.36,85.5,n<100,peso_ccaa

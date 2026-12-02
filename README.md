@@ -15,7 +15,7 @@ Réplica y actualización de dos análisis sobre quién está afiliado a un sind
 | ESS rondas 1–11 | Descargadas e inventariadas. Hay dos huecos para España: ESS6 sin afiliación y ESS10 solo en el fichero autocumplimentado. Ver [docs/variables.md](docs/variables.md) |
 | ISSP (GESIS) | **No descargado.** Las condiciones de uso de GESIS prohíben procesar sus datos con IA. Ver [docs/decisiones.md](docs/decisiones.md) |
 | CIS 3490 | Descargado y verificado. El «CIS 3436» del planteamiento inicial no existía como tal (ver decisiones) |
-| Pipeline `src/01`–`06` | `01` (carga ESS), `04` (tasas) y `05` (tipología) implementados; `02`, `03` y `06` son esqueletos. Estimaciones provisionales en `src/exploracion/` |
+| Pipeline `src/01`–`06` | Todos los pasos implementados salvo `02` (ISSP, bloqueado). `src/exploracion/` guarda los scripts provisionales previos |
 | Validación frente a lo publicado | Pendiente. Antes hay que comprobar las cifras de referencia en las publicaciones originales ([docs/validacion.md](docs/validacion.md)) |
 
 ## Instalación
@@ -92,7 +92,7 @@ Para ver qué microdatos encuentra el pipeline:
 
 ## Ejecución
 
-Pipeline completo, en orden. Por ahora `run_pipeline.sh` ejecuta solo los pasos implementados: `00` (informativo), `01`, `04` y `05`. `02` está bloqueado; `03`, `05` y `06` se irán añadiendo.
+Pipeline completo, en orden. `run_pipeline.sh` ejecuta `00` (informativo), `01`, `03`, `04`, `05` y `06`. El `02` (ISSP) está bloqueado.
 
 ```bash
 ./run_pipeline.sh
