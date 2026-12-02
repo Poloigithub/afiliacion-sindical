@@ -10,7 +10,7 @@ Formatos:
     serie  {nombre, puntos: [{x, y, lo, hi, n}]}
 
 Entradas: output/tablas/*.csv (pasos 4-9).
-Salidas: web/datos.js
+Salidas: web/datos.js, y la marca de versión (?v=hash) de los scripts en web/index.html
 Paso del pipeline: 10 (web).
 """
 import json
@@ -61,25 +61,31 @@ def main() -> None:
                           serie("Lo estuvieron antes", dz[dz.situacion == "Antes"], y="pct")]
     # 3. Grupos (U1 agregado)
     tg = leer("tasas_grupo")
-    tg = tg[(tg.universo == "U1") & tg.ronda.str.startswith("Todas")]
-    D["grupos"] = {v: [barra(f) for _, f in g.iterrows()] for v, g in tg.groupby("variable", sort=False)}
+    PER = ["2020-2023", "2014-2018", "2002-2010"]   # por defecto, el más reciente
+    tg = tg[(tg.universo == "U1") & (tg.ronda == "Periodo")]
+    D["periodos"] = PER
+    D["grupos"] = {v: {per: [barra(f) for _, f in g[g.anio == per].iterrows()] for per in PER}
+                   for v, g in tg.groupby("variable", sort=False)}
     # 4. Tamaño
     tm = leer("es_tamano")
-    D["tamano"] = [barra(f, etiqueta=f["tamano"] + " empleados") for _, f in tm[tm.ronda == "Todas"].iterrows()]
+    D["tamano"] = {per: [barra(f, etiqueta=f["tamano"] + " empleados") for _, f in tm[tm.periodo == per].iterrows()]
+                   for per in PER}
     # 5. Género y edad
     ge = leer("es_genero_edad")
-    def cruce(analisis, fila_col, serie_col="sexo"):
-        s = ge[ge.analisis == analisis]
+    def cruce(analisis, fila_col, serie_col="sexo", periodo="2002-2023"):
+        s = ge[(ge.analisis == analisis) & (ge.periodo == periodo)]
         cats = list(dict.fromkeys(s[fila_col].astype(str)))
         out = {"categorias": cats, "series": []}
         for nombre, g in s.groupby(serie_col, sort=False):
             g = g.set_index(g[fila_col].astype(str))
-            out["series"].append({"nombre": str(nombre), "valores": [barra(g.loc[c], etiqueta=c) for c in cats]})
+            out["series"].append({"nombre": str(nombre), "valores": [barra(g.loc[c], etiqueta=c) if c in g.index
+                                                                      else {"l": c, "v": None} for c in cats]})
         return out
-    D["sexo_edad"] = cruce("Sexo × edad (3 grupos)", "edad3")
-    D["sexo_sector"] = cruce("Sexo × sector", "sector")
-    D["sexo_contrato"] = cruce("Sexo × contrato", "contrato")
-    D["edad_contrato"] = cruce("Edad × contrato", "contrato", "edad3")
+    porper = lambda *a, **k: {per: cruce(*a, periodo=per, **k) for per in PER}  # noqa: E731
+    D["sexo_edad"] = porper("Sexo × edad (3 grupos)", "edad3")
+    D["sexo_sector"] = porper("Sexo × sector", "sector")
+    D["sexo_contrato"] = porper("Sexo × contrato", "contrato")
+    D["edad_contrato"] = porper("Edad × contrato", "contrato", "edad3")
     sr = ge[ge.analisis == "Sexo × ronda"].merge(tr[tr.universo == "U1"][["ronda", "anio"]], on="ronda")
     D["sexo_ronda"] = [serie(s, g) for s, g in sr.groupby("sexo")]
     mj = ge[ge.analisis == "Mujeres entre afiliados y asalariados"].merge(tr[tr.universo == "U1"][["ronda", "anio"]], on="ronda")
@@ -100,16 +106,21 @@ def main() -> None:
     D["cohortes"] = [serie(c, g[g.n >= 50], x="edad_media") for c, g in co.groupby("cohorte", sort=False)]
     # 7. Clase y renta
     cr = leer("es_clase_renta")
+    perdec = {"2002-2010": "2008-2010"}   # los deciles de ingresos empiezan en 2008
     for clave, var in [("clase_nivel", "Clase: nivel de cualificación"), ("clase_logica", "Clase: lógica de trabajo"),
                        ("deciles", "Decil de ingresos del hogar"), ("percepcion", "Percepción de los ingresos")]:
         g = cr[cr.variable == var]
-        D[clave] = [barra(f, etiqueta=(f"Decil {int(float(f.categoria))}" if clave == "deciles" else None))
-                    for _, f in g.iterrows()]
-    cs = cr[cr.variable == "Clase: nivel × sexo"]
-    cats = list(dict.fromkeys(cs.categoria))
-    D["sexo_clase"] = {"categorias": cats, "series": [
-        {"nombre": s, "valores": [barra(g.set_index("categoria").loc[c], etiqueta=c) for c in cats]}
-        for s, g in cs.groupby("sexo")]}
+        D[clave] = {per: [barra(f, etiqueta=(f"Decil {int(float(f.categoria))}" if clave == "deciles" else None))
+                          for _, f in g[g.periodo == (perdec.get(per, per) if clave == "deciles" else per)].iterrows()]
+                    for per in PER}
+    cs_all = cr[cr.variable == "Clase: nivel × sexo"]
+    D["sexo_clase"] = {}
+    for per in PER:
+        cs = cs_all[cs_all.periodo == per]
+        cats = list(dict.fromkeys(cs.categoria))
+        D["sexo_clase"][per] = {"categorias": cats, "series": [
+            {"nombre": s, "valores": [barra(g.set_index("categoria").loc[c], etiqueta=c) for c in cats]}
+            for s, g in cs.groupby("sexo")]}
     # 8. Modelo
     md = leer("es_modelo")
     md = md[md.variable.notna() & (md.variable != "ronda")]
@@ -240,6 +251,14 @@ def main() -> None:
     js = "// Generado por src/10_web.py a partir de output/tablas/*.csv. No editar a mano.\n"
     js += "window.DATOS = " + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"
     (WEB / "datos.js").write_text(js, encoding="utf-8")
+    # Marca de versión en los enlaces a los scripts y estilos para que el navegador no use una copia antigua
+    import hashlib
+    import re
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    for fichero in ["datos.js", "graficos.js", "app.js", "estilos.css"]:
+        h = hashlib.sha1((WEB / fichero).read_bytes()).hexdigest()[:8]
+        html = re.sub(rf'(["\']){re.escape(fichero)}(\?v=[0-9a-f]+)?(["\'])', rf"\g<1>{fichero}?v={h}\g<3>", html)
+    (WEB / "index.html").write_text(html, encoding="utf-8")
     print(f"Guardado: {WEB / 'datos.js'} ({len(js) / 1024:.0f} KB, {len(D)} bloques)")
 
 

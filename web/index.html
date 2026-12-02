@@ -6,7 +6,7 @@
 <title>¿Quién está afiliado a un sindicato en España?</title>
 <meta name="description" content="Análisis de la afiliación sindical en España, la Comunitat Valenciana y Europa con la European Social Survey (2002-2023) y el CIS.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=abda866e">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -66,9 +66,10 @@
 <section id="quienes">
 <h2><span class="num">3.</span>El sector público casi triplica la afiliación del privado</h2>
 <p class="entradilla">Las diferencias más grandes no son de sexo ni de estudios, sino de dónde y cómo se trabaja: sector, contrato, edad y tamaño de la empresa.</p>
+<div class="botones periodo" id="p-quienes" role="group" aria-label="Periodo"><span class="etq-periodo">Periodo:</span></div>
 <div class="botones" id="b-grupos" role="group" aria-label="Variable"></div>
 <div class="grafico" id="g-grupos"></div>
-<p class="nota">ESS 2002-2023 agregada (sin 2012), asalariados ocupados de 16 a 64 años. El contrato existe desde 2004 y el sector desde 2008. Ocupación: ISCO-88 hasta 2010, ISCO-08 desde 2012.</p>
+<p class="nota">ESS, asalariados ocupados de 16 a 64 años, periodo elegido arriba (2020-2023 = rondas de 2020 y 2023; 2014-2018 = tres rondas; 2002-2010 = cinco rondas). El contrato existe desde 2004 y el sector desde 2008 (en 2002-2010 solo cubre 2008 y 2010). Ocupación: ISCO-88 hasta 2010, ISCO-08 desde 2012.</p>
 <h3>Cuanto más grande la empresa, más afiliación</h3>
 <div class="grafico" id="g-tamano"></div>
 <p class="nota">Tamaño del establecimiento (centro de trabajo), no de la empresa entera.</p>
@@ -103,21 +104,22 @@
 <p class="nota">ESS, asalariados ocupados de 16 a 64 años. Si los dos porcentajes coinciden, mujeres y hombres se afilian igual.</p>
 <h3>La edad pesa mucho más que el sexo</h3>
 <p>Entre los menores de 35 se afilia menos de uno de cada diez; entre los de 50 a 64, uno de cada cuatro. La pauta es la misma en hombres y mujeres.</p>
-<p class="nota">Estos gráficos agregan todo 2002-2023. Como los hombres iban por delante en la primera década, en el agregado su tasa sale algo más alta (17,8 % frente a 15,7 %) aunque hoy las tasas sean parecidas.</p>
+<div class="botones periodo" id="p-genero" role="group" aria-label="Periodo"><span class="etq-periodo">Periodo:</span></div>
+<p class="nota">Los gráficos de barras de esta sección muestran el periodo elegido (por defecto 2020-2023). En 2020-2023 hombres y mujeres se afilian igual (18,3 % y 18,8 %); en 2002-2010, los hombres claramente más.</p>
 <div class="grafico" id="g-sexo-edad"></div>
 <div class="dos">
   <div><p class="titulo-graf">Por sector</p><div class="grafico" id="g-sexo-sector"></div></div>
   <div><p class="titulo-graf">Por contrato</p><div class="grafico" id="g-sexo-contrato"></div></div>
 </div>
-<p class="titulo-graf">Por clase: las mujeres están más afiliadas arriba y menos abajo</p>
+<p class="titulo-graf">Por clase</p>
 <div class="grafico" id="g-sexo-clase"></div>
-<p>En las ocupaciones de directivos y profesionales las mujeres se afilian más que los hombres (22 % frente a 15,5 %), sobre todo por la enseñanza y la sanidad públicas. Entre los trabajadores cualificados y no cualificados ocurre lo contrario.</p>
+<p>En 2020-2023, entre directivos y profesionales las mujeres se afilian más que los hombres (22,9 % frente a 17,6 %), sobre todo por la enseñanza y la sanidad públicas. Entre los trabajadores cualificados ocurre lo contrario (14,0 % frente a 19,1 %). Entre los no cualificados la muestra de hombres es pequeña.</p>
 <h3>Brecha bruta frente a brecha ajustada</h3>
 <p>¿Las diferencias por sexo y edad se deben a la persona o a su empleo? Un modelo estadístico (sección 7) calcula la tasa que tendría cada grupo si tuviera el mismo empleo, estudios y contrato que el resto.</p>
 <div class="grafico" id="g-ajustadas"></div>
 <p class="nota">ESS 2008-2023 (sin 2012), asalariados de 16 a 64 años. «Ajustada»: probabilidad media predicha si todo el mundo perteneciera a ese grupo, manteniendo lo demás igual.</p>
 <p>La brecha de edad se reduce pero sigue siendo grande: un joven de 16 a 24 años con el mismo empleo que un adulto sigue afiliándose mucho menos. La brecha de sexo, a igualdad de empleo, es de poco más de un punto y no es estadísticamente significativa.</p>
-<div class="nota-metodo"><b>Los jóvenes y el contrato.</b> Entre los menores de 35 la diferencia entre temporales e indefinidos es pequeña (7,6 % frente a 9,8 %): incluso con contrato fijo, los jóvenes se afilian poco. Es a partir de los 35 cuando el contrato marca la diferencia (19,9 % frente a 11,8 % entre los 35 y los 49 años).</div>
+<div class="nota-metodo"><b>Los jóvenes y el contrato.</b> Incluso con contrato fijo, los jóvenes se afilian poco. En 2020-2023, a igualdad de edad, temporales e indefinidos se afilian de forma parecida (de 35 a 49 años, 19,8 % frente a 18,7 %): buena parte de la diferencia entre contratos se debe a que los temporales son más jóvenes. En 2002-2010 la diferencia sí era grande también dentro de cada edad; cambia el periodo con los botones.</div>
 <div class="grafico" id="g-edad-contrato"></div>
 </section>
 
@@ -134,18 +136,19 @@
 </section>
 
 <section id="clase">
-<h2><span class="num">7.</span>Más cualificación y más renta, más afiliación (salvo en la cima)</h2>
-<p class="entradilla">Los sindicatos no se concentran en los trabajadores con peores condiciones: los no cualificados y los hogares de menos renta se afilian menos.</p>
+<h2><span class="num">7.</span>La afiliación sube algo con la cualificación, y la enseñanza y la sanidad van en cabeza</h2>
+<p class="entradilla">Los sindicatos no se concentran en los trabajadores con peores condiciones. En 2020-2023 se afilia el 20-22 % de directivos, profesionales y técnicos frente al 16-17 % de los trabajadores cualificados y no cualificados; la diferencia era parecida en 2002-2010. Por renta, la pauta es irregular y con muestras pequeñas en los deciles bajos.</p>
+<div class="botones periodo" id="p-clase" role="group" aria-label="Periodo"><span class="etq-periodo">Periodo:</span></div>
 <p class="titulo-graf">Por nivel de cualificación (clase)</p>
 <div class="grafico" id="g-clase-nivel"></div>
 <p class="titulo-graf">Por tipo de trabajo (clase)</p>
 <div class="grafico" id="g-clase-logica"></div>
-<p class="titulo-graf">Por decil de ingresos del hogar (2008-2023)</p>
+<p class="titulo-graf">Por decil de ingresos del hogar</p>
 <div class="grafico" id="g-deciles"></div>
 <p class="titulo-graf">Por cómo se vive con los ingresos del hogar</p>
 <div class="grafico" id="g-percepcion"></div>
 <div class="nota-metodo"><b>Clase social.</b> La ESS no trae una variable de clase: la construimos con el esquema de Oesch, estándar en la sociología europea, a partir de la ocupación (ISCO). Distinguimos el nivel de cualificación (directivos y profesionales, técnicos, trabajadores cualificados y no cualificados) y la lógica de trabajo (técnica, organizativa, sociocultural, administrativa, servicios y producción). Es una versión simplificada para asalariados.</div>
-<p>La lógica sociocultural (enseñanza, sanidad, trabajo social, cultura) es la más afiliada (24,6 %), muy por encima de la producción industrial (15 %), el núcleo histórico del sindicalismo.</p>
+<p>La lógica sociocultural (enseñanza, sanidad, trabajo social, cultura) es la más afiliada en todos los periodos (27 % en 2020-2023), muy por encima de la producción (13 %), el núcleo histórico del sindicalismo.</p>
 </section>
 
 <section id="factores">
@@ -252,8 +255,8 @@
 <p>Cómo citar los datos: European Social Survey European Research Infrastructure (ESS ERIC), rondas 1-11, Sikt. Centro de Investigaciones Sociológicas, estudio 3490. Martín Artiles, A. (2023), «¿Representan los sindicatos a la clase trabajadora?», <i>Sociología del Trabajo</i>, 102, 37-52.</p>
 </footer>
 </main>
-<script src="datos.js"></script>
-<script src="graficos.js"></script>
-<script src="app.js"></script>
+<script src="datos.js?v=625265e1"></script>
+<script src="graficos.js?v=a6b41fe0"></script>
+<script src="app.js?v=8541b7e2"></script>
 </body>
 </html>

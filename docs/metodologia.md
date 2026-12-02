@@ -147,6 +147,10 @@ La ESS no trae una variable de clase. `comun.clase_oesch` la construye para los 
 - **Nivel de cualificación (vertical):** servicio alto (ISCO 1–2), servicio bajo (ISCO 3), trabajadores cualificados (ISCO 4–8) y no cualificados (ISCO 9).
 - **Simplificaciones:** las fuerzas armadas (ISCO 0) quedan sin clase. Es una simplificación del esquema de 16 clases, que distingue además autónomos y empleadores y usa el nivel de cualificación de cada ocupación concreta. Para asalariados ocupados, las dos dimensiones recogen lo esencial.
 
+### Periodos
+
+Las tasas por grupo se dan agregadas (2002–2023) y por **periodo**: 2002–2010 (rondas 1–5), 2014–2018 (rondas 7–9) y 2020–2023 (rondas 10–11). El agregado mezcla dos décadas y oculta cambios. Por ejemplo, en 2002–2023 los hombres salen por delante (17,8 % frente a 15,7 %), cuando en 2020–2023 las tasas son iguales (18,3 % y 18,8 %). Por eso la web muestra por defecto el periodo más reciente, con botones para los anteriores. No se usa la ronda de 2023 sola porque tiene unos 130 afiliados y casi todos los grupos quedarían por debajo de 100 casos.
+
 ## Comparación europea (paso 8)
 
 `src/08_europa.py` carga los ficheros integrados con todos los países (en la ronda 10, el cara a cara y el autocumplimentado) y aplica el mismo universo U1 con `pspwght`, que se usa dentro de cada país.

@@ -5,7 +5,7 @@
 
   function botones(id, opciones, alElegir) {
     const cont = $(id);
-    cont.innerHTML = "";
+    cont.querySelectorAll("button").forEach((b) => b.remove());
     opciones.forEach(([clave, texto], i) => {
       const b = document.createElement("button");
       b.textContent = texto;
@@ -31,9 +31,16 @@
     G.lineas($("g-desafiliacion"), D.desafiliacion, { cortes: [2012], ymax: 25,
       xticks: [2002, 2006, 2010, 2014, 2018, 2023], etiqueta: "Afiliados actuales y antiguos" });
     // 3. Grupos
+    // Selector de periodo (por defecto el más reciente) en las secciones de tasas por grupo
+    const per = { quienes: D.periodos[0], genero: D.periodos[0], clase: D.periodos[0] };
+    let varGrupo = Object.keys(D.grupos)[0];
+    const dibGrupos = () => {
+      G.barras($("g-grupos"), D.grupos[varGrupo][per.quienes], { izq: 220, max: 45 });
+      G.barras($("g-tamano"), D.tamano[per.quienes], { max: 45 });
+    };
+    botones("p-quienes", D.periodos.map((p) => [p, p]), (p) => { per.quienes = p; dibGrupos(); });
     botones("b-grupos", Object.keys(D.grupos).map((k) => [k, k.replace(" (ISCO 1 dígito)", "")]),
-      (k) => G.barras($("g-grupos"), D.grupos[k], { izq: 220, max: 40 }));
-    G.barras($("g-tamano"), D.tamano, { max: 40 });
+      (k) => { varGrupo = k; dibGrupos(); });
     // Perfil del afiliado
     tabla("t-perfil", ["Rasgo", "Afiliados 2002-2010", "Afiliados 2014-2018", "Afiliados 2020-2023", "Todos los asalariados 2020-2023"],
       D.perfil_retrato.map((r) => {
@@ -54,12 +61,18 @@
     G.lineas($("g-mujeres"), D.mujeres, { cortes: [2012], ymin: 20, ymax: 60, colores: [1, 0], sinBanda: true,
       xticks: [2002, 2006, 2010, 2014, 2018, 2023], nTxt: "afiliados en la muestra" });
     const sexoCol = { colores: [0, 1] };
-    G.grupos($("g-sexo-edad"), D.sexo_edad, Object.assign({ izq: 110 }, sexoCol));
-    G.grupos($("g-sexo-sector"), { categorias: D.sexo_sector.categorias.slice(0, 2),
-      series: D.sexo_sector.series.map((s) => ({ nombre: s.nombre, valores: s.valores.slice(0, 2) })) },
-      Object.assign({ izq: 80, max: 40 }, sexoCol));
-    G.grupos($("g-sexo-contrato"), D.sexo_contrato, Object.assign({ izq: 110, max: 30 }, sexoCol));
-    G.grupos($("g-sexo-clase"), D.sexo_clase, Object.assign({ izq: 290, max: 30 }, sexoCol));
+    const recorta = (d, n) => ({ categorias: d.categorias.slice(0, n), series: d.series.map((s) => ({ nombre: s.nombre, valores: s.valores.slice(0, n) })) });
+    const dibGenero = () => {
+      const p = per.genero;
+      G.grupos($("g-sexo-edad"), D.sexo_edad[p], Object.assign({ izq: 110, max: 35 }, sexoCol));
+      G.grupos($("g-sexo-sector"), recorta(D.sexo_sector[p], 2), Object.assign({ izq: 80, max: 45 }, sexoCol));
+      G.grupos($("g-sexo-contrato"), D.sexo_contrato[p], Object.assign({ izq: 110, max: 35 }, sexoCol));
+      G.grupos($("g-sexo-clase"), D.sexo_clase[p], Object.assign({ izq: 290, max: 35 }, sexoCol));
+      G.grupos($("g-edad-contrato"), { categorias: D.edad_contrato[p].categorias.slice(0, 2),
+        series: D.edad_contrato[p].series.map((s) => ({ nombre: s.nombre + " años", valores: s.valores.slice(0, 2) })) },
+        { izq: 110, max: 40 });
+    };
+    botones("p-genero", D.periodos.map((p) => [p, p]), (p) => { per.genero = p; dibGenero(); });
     const ba = D.brechas_ajustadas.filter((d) => ["sexo", "grupo_edad", "contrato", "jornada"].includes(d.variable));
     const nomVar = { sexo: "", grupo_edad: "", contrato: "Contrato ", jornada: "Jornada " };
     const etq = (d) => (d.variable === "grupo_edad" ? d.l + " años" : d.variable === "sexo" ? d.l : nomVar[d.variable] + d.l.toLowerCase());
@@ -67,9 +80,7 @@
       { nombre: "Tasa observada", valores: ba.map((d) => ({ l: etq(d), v: d.bruta, n: d.n })) },
       { nombre: "Ajustada (mismo empleo y estudios)", valores: ba.map((d) => ({ l: etq(d), v: d.ajustada, n: d.n })) }] },
       { izq: 170, max: 30, colores: [0, 2] });
-    G.grupos($("g-edad-contrato"), { categorias: D.edad_contrato.categorias.slice(0, 2),
-      series: D.edad_contrato.series.map((s) => ({ nombre: s.nombre + " años", valores: s.valores.slice(0, 2) })) },
-      { izq: 110, max: 35 });
+
     // 5. Generaciones
     G.lineas($("g-edad-media"), D.edad_media, { cortes: [2012], ymin: 30, ymax: 55, paso: 5, unidad: " años",
       xticks: [2002, 2006, 2010, 2014, 2018, 2023], sinBanda: true });
@@ -81,11 +92,14 @@
     tabla("t-envejecimiento", ["Año", "Edad media", "% 50 años o más", "% mujeres", "% sector público", "% universitarios"],
       D.envejecimiento.map((r) => [r.anio, fmt(r.edad_af), fmt(r.pct50), fmt(r.pct_muj), r.pct_pub == null ? "—" : fmt(r.pct_pub), fmt(r.pct_univ)]));
     // 6. Clase y renta
-    G.barras($("g-clase-nivel"), D.clase_nivel, { izq: 290, max: 25,
-      etiqueta: "Afiliación por nivel de cualificación" });
-    G.barras($("g-clase-logica"), D.clase_logica, { izq: 150, max: 30 });
-    G.barras($("g-deciles"), D.deciles, { izq: 80, max: 30, fila: 24 });
-    G.barras($("g-percepcion"), D.percepcion, { izq: 110, max: 25 });
+    const dibClase = () => {
+      const p = per.clase;
+      G.barras($("g-clase-nivel"), D.clase_nivel[p], { izq: 290, max: 35, etiqueta: "Afiliación por nivel de cualificación" });
+      G.barras($("g-clase-logica"), D.clase_logica[p], { izq: 150, max: 35 });
+      G.barras($("g-deciles"), D.deciles[p], { izq: 80, max: 40, fila: 24 });
+      G.barras($("g-percepcion"), D.percepcion[p], { izq: 110, max: 35 });
+    };
+    botones("p-clase", D.periodos.map((p) => [p, p]), (p) => { per.clase = p; dibClase(); });
     // 7. Modelo
     G.puntos($("g-modelo"), D.modelo.terminos.map((d) => Object.assign({}, d, { destacar: false,
       extra: `p = ${fmt(d.p, 3)}` })), { log: true, min: 0.1, max: 5, ref: 1, ticks: [0.1, 0.25, 0.5, 1, 2, 4],
@@ -97,10 +111,10 @@
     G.grupos($("g-voto-ess"), D.voto_ess_2023, Object.assign({ izq: 200, max: 50 }, sitCol));
     G.lineas($("g-participacion"), D.participacion_ess, { cortes: [2012], ymin: 50, ymax: 100, paso: 10,
       xticks: [2002, 2006, 2010, 2014, 2018, 2023] });
-    const per = "2020-2023";
-    const ac = D.actitudes.filter((a) => a.periodo === per);
+    const perAct = "2020-2023";
+    const ac = D.actitudes.filter((a) => a.periodo === perAct);
     const nom = { Actual: "Afiliados", Antes: "Antiguos afiliados", Nunca: "Nunca afiliados" };
-    tabla("t-actitudes", [`${per}`, "Izquierda (0) - derecha (10)", "Igualitarismo (1-5)", "Satisf. democracia", "Religiosidad", "% ingresos difíciles"],
+    tabla("t-actitudes", [`${perAct}`, "Izquierda (0) - derecha (10)", "Igualitarismo (1-5)", "Satisf. democracia", "Religiosidad", "% ingresos difíciles"],
       ac.map((a) => [nom[a.situacion], fmt(a.izq_der, 2), fmt(a.igualitarismo, 2), fmt(a.democracia, 2), fmt(a.religiosidad, 2), fmt(a.dificil)]));
     // 9. Participación y motivos (CIS)
     const etAct = ["Afiliados asalariados de 18 a 64 años", "Todos los afiliados de 18 años o más"];

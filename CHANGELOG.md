@@ -4,6 +4,11 @@
 
 ## 2026-12-02
 
+### Tasas por periodo en la web
+- `src/04_tasas.py` y `src/07_espana_detalle.py`: tasas por grupo también por periodo (2002-2010, 2014-2018, 2020-2023).
+- Web: selectores de periodo en las secciones 3, 5 y 7, con 2020-2023 por defecto. Textos actualizados con las cifras de 2020-2023 (sin brecha de sexo, pendiente de clase suave, contrato a igualdad de edad).
+- `src/10_web.py`: marca de versión en los enlaces a scripts y estilos.
+
 ### Perfil del afiliado y correcciones
 - `src/07_espana_detalle.py`: función `perfil` y tabla `es_perfil.csv` (+ `.md`): composición de los afiliados por periodo y ronda frente a todos los asalariados.
 - Web: nueva sección «4. Perfil», con el retrato del afiliado medio, la composición por característica y tres rasgos por ronda. Las secciones siguientes se renumeran.

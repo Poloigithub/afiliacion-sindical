@@ -14,8 +14,8 @@ Tasa de afiliación sindical actual por grupo, para cada ronda y para todas las 
 | `universo`, `universo_desc` | `U1` asalariados ocupados de 16 a 64 años · `U2` asalariados actuales o pasados de 16 años o más (ver [tasas_ronda.md](tasas_ronda.md)) |
 | `variable` | Edad, Sexo, Estudios, Contrato, Jornada, Sector, Ocupación (ISCO 1 dígito) |
 | `categoria` | Categoría del grupo (recodificaciones en [docs/variables.md](../../docs/variables.md)) |
-| `ronda` | Número de ronda, o «Todas (R1-R11 sin R6)» para el agregado |
-| `anio` | Año de la ronda, o «2002-2023» |
+| `ronda` | Número de ronda; «Todas (R1-R11 sin R6)» para el agregado; o «Periodo» para las filas por periodo |
+| `anio` | Año de la ronda; «2002-2023» en el agregado; el periodo (2002-2010, 2014-2018, 2020-2023) en las filas «Periodo» |
 | `n`, `n_afiliados` | Casos y afiliados sin ponderar |
 | `tasa`, `ic_inf`, `ic_sup` | % ponderado e IC 95 % |
 | `n_ef` | n efectivo de Kish |

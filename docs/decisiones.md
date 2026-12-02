@@ -93,6 +93,17 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Por qué:** los tramos de R1–R3 no son deciles nacionales y convertirlos introduciría supuestos. Martín Artiles también presenta sus datos de ingresos para 2008–2020 (gráfico 3).
 - **Consecuencia:** una réplica de su MCA con los deciles se limita en la práctica a 2008–2020. `tporgwk` tampoco existe antes de 2008.
 
+### 2026-12-02 · Gráficos por grupo: periodo reciente por defecto **[consulta]**
+
+- **Qué:** las tasas por grupo de la web (secciones 3, 5 y 7) se muestran por periodo, con 2020–2023 por defecto y botones para 2014–2018 y 2002–2010, en lugar del agregado 2002–2023.
+- **Por qué:** el usuario señaló que 2002–2023 es demasiado para un gráfico de barras. El agregado contradecía la serie (mujeres por debajo en el agregado, iguales hoy). Una sola ronda (2023) daría celdas demasiado pequeñas.
+- **Efecto en las lecturas:**
+  - En 2020–2023 desaparece la brecha de sexo.
+  - La pendiente por clase es suave (20–22 % frente a 16–17 %).
+  - A igualdad de edad, temporales e indefinidos se afilian parecido, mientras que en 2002–2010 la diferencia era grande.
+  - Los textos de la web se rehicieron con las cifras de 2020–2023.
+- **Técnico:** los enlaces a los scripts llevan una marca de versión (`?v=hash`) que pone `src/10_web.py`, para que el navegador no use datos antiguos.
+
 ### 2026-12-02 · Ampliación: género y edad, clase, voto, Europa y web **[consulta]**
 
 - **Qué:** a petición del usuario se añaden cuatro bloques:

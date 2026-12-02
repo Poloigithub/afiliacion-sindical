@@ -6,7 +6,8 @@ con n efectivo de Kish), n sin ponderar y aviso n < 100 en cada celda, para dos 
     U2  asalariados actuales o pasados de 16 años o más (mejor aproximación al universo
         de Martín Artiles, 2023; ver docs/validacion.md)
 Por ronda y por edad, sexo, estudios, contrato, jornada, sector y ocupación (ISCO a 1 dígito),
-cada una por ronda y agregada. Compara con las cifras publicadas (umbral 2 puntos).
+cada una por ronda, por periodo (2002-2010, 2014-2018, 2020-2023; filas con ronda = «Periodo»)
+y agregada. Compara con las cifras publicadas (umbral 2 puntos).
 Peso: pspwght (post-estratificación, recomendado por ESS ERIC para un solo país).
 
 Entradas: data/interim/ess_es.parquet (paso 1).
@@ -45,6 +46,7 @@ PUBLICADAS = [  # (estudio, indicador, ronda, universo, valor publicado, fuente)
     ("Martín Artiles (2023)", "Tasa de afiliación 2020", 10, "U2", 14.4, "p. 42"),
 ]
 UMBRAL_PP = 2.0
+PERIODOS = ["2002-2010", "2014-2018", "2020-2023"]   # rondas 1-5, 7-9 (sin la 6) y 10-11
 
 # Paleta (dataviz, paleta de referencia, modo claro)
 SUP, TXT, TXT2, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#e4e2dc"
@@ -61,6 +63,7 @@ def preparar() -> pd.DataFrame:
         sys.exit(f"Falta {ruta}: ejecuta antes src/01_load_ess.py")
     d = pd.read_parquet(ruta)
     d["ocupacion"] = pd.Categorical(d["isco1"].map(ISCO1), categories=list(ISCO1.values()), ordered=True)
+    d["periodo"] = pd.cut(d["ronda"], [0, 5, 9, 11], labels=PERIODOS)
     return d
 
 
@@ -89,7 +92,11 @@ def por_grupo(d: pd.DataFrame) -> pd.DataFrame:
             rondas = tabla_tasas(du, ["ronda", var], peso=PESO)
             rondas["anio"] = rondas["ronda"].map(du.groupby("ronda")["anio"].first()).astype(str)
             rondas["ronda"] = rondas["ronda"].astype(str)
-            for t in (agregada, rondas):
+            periodos = tabla_tasas(du, ["periodo", var], peso=PESO)
+            periodos["anio"] = periodos["periodo"].astype(str)
+            periodos["ronda"] = "Periodo"
+            periodos = periodos.drop(columns="periodo")
+            for t in (agregada, rondas, periodos):
                 t = t.rename(columns={var: "categoria"})
                 t.insert(0, "universo", u)
                 t.insert(1, "universo_desc", nombre)

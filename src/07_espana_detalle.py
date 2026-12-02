@@ -79,19 +79,27 @@ def desafiliacion(d):
 
 def genero_edad(u):
     partes = []
-    def add(t, analisis):
+    def add(por, analisis, periodos=True):
+        """Agregado 2002-2023 y, si procede, cada periodo (columna `periodo`)."""
+        t = tabla_tasas(u, por)
         t.insert(0, "analisis", analisis)
+        t["periodo"] = "2002-2023"
         partes.append(t)
-    add(tabla_tasas(u, ["sexo"]), "Sexo")
-    add(tabla_tasas(u, ["sexo", "grupo_edad"]), "Sexo × edad")
-    add(tabla_tasas(u, ["sexo", "edad3"]), "Sexo × edad (3 grupos)")
-    add(tabla_tasas(u, ["sexo", "ronda"]), "Sexo × ronda")
-    add(tabla_tasas(u, ["edad3", "ronda"]), "Edad × ronda")
-    add(tabla_tasas(u, ["sexo", "sector"]), "Sexo × sector")
-    add(tabla_tasas(u, ["sexo", "contrato"]), "Sexo × contrato")
-    add(tabla_tasas(u, ["sexo", "jornada"]), "Sexo × jornada")
-    add(tabla_tasas(u, ["edad3", "contrato"]), "Edad × contrato")
-    add(tabla_tasas(u, ["edad3", "sector"]), "Edad × sector")
+        if periodos:
+            t = tabla_tasas(u, ["periodo"] + por)
+            t.insert(0, "analisis", analisis)
+            t["periodo"] = t["periodo"].astype(str)
+            partes.append(t)
+    add(["sexo"], "Sexo")
+    add(["sexo", "grupo_edad"], "Sexo × edad")
+    add(["sexo", "edad3"], "Sexo × edad (3 grupos)")
+    add(["sexo", "ronda"], "Sexo × ronda", periodos=False)
+    add(["edad3", "ronda"], "Edad × ronda", periodos=False)
+    add(["sexo", "sector"], "Sexo × sector")
+    add(["sexo", "contrato"], "Sexo × contrato")
+    add(["sexo", "jornada"], "Sexo × jornada")
+    add(["edad3", "contrato"], "Edad × contrato")
+    add(["edad3", "sector"], "Edad × sector")
     t = pd.concat(partes, ignore_index=True)
     for c in ["sexo", "grupo_edad", "edad3", "ronda", "sector", "contrato", "jornada"]:
         if c in t:
@@ -165,17 +173,20 @@ def actitudes(d):
 
 def clase_renta(u):
     partes = []
-    for var, etiqueta in [("clase_nivel", "Clase: nivel de cualificación"), ("clase_logica", "Clase: lógica de trabajo"),
-                          ("ingresos_decil", "Decil de ingresos del hogar"),
-                          ("percepcion_ingresos", "Percepción de los ingresos")]:
-        t = tabla_tasas(u, [var]).rename(columns={var: "categoria"})
+    for var, etiqueta, extra in [("clase_nivel", "Clase: nivel de cualificación", []),
+                                 ("clase_logica", "Clase: lógica de trabajo", []),
+                                 ("ingresos_decil", "Decil de ingresos del hogar", []),
+                                 ("percepcion_ingresos", "Percepción de los ingresos", []),
+                                 ("clase_nivel", "Clase: nivel × sexo", ["sexo"])]:
+        t = tabla_tasas(u, [var] + extra).rename(columns={var: "categoria"})
         t.insert(0, "variable", etiqueta)
         t["periodo"] = "2008-2023" if var == "ingresos_decil" else "2002-2023"
         partes.append(t)
-    for var, etiqueta in [("clase_nivel", "Clase: nivel × sexo")]:
-        t = tabla_tasas(u, [var, "sexo"]).rename(columns={var: "categoria"})
+        t = tabla_tasas(u, ["periodo", var] + extra).rename(columns={var: "categoria"})
         t.insert(0, "variable", etiqueta)
-        t["periodo"] = "2002-2023"
+        t["periodo"] = t["periodo"].astype(str)
+        if var == "ingresos_decil":   # los deciles empiezan en 2008: el primer periodo solo cubre 2008-2010
+            t["periodo"] = t["periodo"].replace({"2002-2010": "2008-2010"})
         partes.append(t)
     t = pd.concat(partes, ignore_index=True)
     t["categoria"] = t["categoria"].astype(str)

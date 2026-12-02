@@ -19,4 +19,4 @@ Tasa de afiliación por clase (esquema de Oesch simplificado), por decil de ingr
 | `tasa`, `ic_inf`, `ic_sup` | % ponderado de afiliados e IC 95 % |
 | `n_ef`, `aviso` | n efectivo de Kish y aviso de n < 100 |
 | `peso` | Peso usado |
-| `periodo` | Rondas incluidas |
+| `periodo` | Agregado («2002-2023», o «2008-2023» en los deciles) o periodo (2002-2010, 2014-2018, 2020-2023; en los deciles el primero es «2008-2010») |

@@ -3,12 +3,42 @@ Clase: nivel de cualificación,Servicio alto (directivos y profesionales),1683,3
 Clase: nivel de cualificación,Servicio bajo (técnicos),1147,213,18.4087,16.1274,20.9322,998.4473,,2002-2023,,pspwght
 Clase: nivel de cualificación,Trabajadores cualificados,3750,648,16.8611,15.6236,18.1754,3307.0019,,2002-2023,,pspwght
 Clase: nivel de cualificación,Trabajadores no cualificados,1007,125,12.2745,10.3058,14.5582,916.1861,,2002-2023,,pspwght
+Clase: nivel de cualificación,Servicio alto (directivos y profesionales),616,111,18.4125,15.3151,21.9737,519.3222,,2002-2010,,pspwght
+Clase: nivel de cualificación,Servicio bajo (técnicos),574,103,18.6021,15.3343,22.3822,467.0452,,2002-2010,,pspwght
+Clase: nivel de cualificación,Trabajadores cualificados,2015,296,14.2262,12.637,15.9787,1679.2172,,2002-2010,,pspwght
+Clase: nivel de cualificación,Trabajadores no cualificados,590,78,12.9669,10.3474,16.1302,519.3547,,2002-2010,,pspwght
+Clase: nivel de cualificación,Servicio alto (directivos y profesionales),527,94,17.5684,14.5012,21.1239,506.2876,,2014-2018,,pspwght
+Clase: nivel de cualificación,Servicio bajo (técnicos),326,54,15.7144,12.0974,20.1649,312.2338,,2014-2018,,pspwght
+Clase: nivel de cualificación,Trabajadores cualificados,1056,233,21.9468,19.5094,24.5956,1015.3984,,2014-2018,,pspwght
+Clase: nivel de cualificación,Trabajadores no cualificados,251,19,7.5098,4.8204,11.5182,243.6688,,2014-2018,,pspwght
+Clase: nivel de cualificación,Servicio alto (directivos y profesionales),540,112,20.4288,17.1251,24.1838,499.5222,,2020-2023,,pspwght
+Clase: nivel de cualificación,Servicio bajo (técnicos),247,56,21.7143,16.8528,27.514,227.7633,,2020-2023,,pspwght
+Clase: nivel de cualificación,Trabajadores cualificados,679,119,16.7237,14.0005,19.8542,623.7151,,2020-2023,,pspwght
+Clase: nivel de cualificación,Trabajadores no cualificados,166,28,16.3958,11.4208,22.9759,157.0113,,2020-2023,,pspwght
 Clase: lógica de trabajo,Técnica,600,94,15.0017,12.2033,18.308,525.5664,,2002-2023,,pspwght
 Clase: lógica de trabajo,Organizativa,1029,143,13.4063,11.3502,15.7686,914.3327,,2002-2023,,pspwght
 Clase: lógica de trabajo,Sociocultural,1201,293,24.5891,22.0928,27.2686,1061.09,,2002-2023,,pspwght
 Clase: lógica de trabajo,Administrativa,860,167,19.3305,16.6424,22.3366,737.4633,,2002-2023,,pspwght
 Clase: lógica de trabajo,Servicios,2018,314,15.2044,13.633,16.9214,1831.7572,,2002-2023,,pspwght
 Clase: lógica de trabajo,Producción,1879,292,14.985,13.3479,16.7841,1657.7308,,2002-2023,,pspwght
+Clase: lógica de trabajo,Técnica,213,36,15.6832,10.9884,21.8906,170.4696,,2002-2010,,pspwght
+Clase: lógica de trabajo,Organizativa,436,55,12.3326,9.3253,16.1371,359.1607,,2002-2010,,pspwght
+Clase: lógica de trabajo,Sociocultural,541,123,24.0928,20.4025,28.214,458.0951,,2002-2010,,pspwght
+Clase: lógica de trabajo,Administrativa,487,78,15.2208,12.0103,19.1031,393.8717,,2002-2010,,pspwght
+Clase: lógica de trabajo,Servicios,1033,132,12.4982,10.4905,14.8265,894.8762,,2002-2010,,pspwght
+Clase: lógica de trabajo,Producción,1085,164,14.6594,12.5141,17.1005,913.8328,,2002-2010,,pspwght
+Clase: lógica de trabajo,Técnica,196,31,14.8837,10.4871,20.6974,186.5489,,2014-2018,,pspwght
+Clase: lógica de trabajo,Organizativa,340,43,11.8342,8.763,15.7955,325.6074,,2014-2018,,pspwght
+Clase: lógica de trabajo,Sociocultural,317,74,23.3405,18.9446,28.3991,305.2568,,2014-2018,,pspwght
+Clase: lógica de trabajo,Administrativa,190,51,27.5217,21.5586,34.4106,182.6938,,2014-2018,,pspwght
+Clase: lógica de trabajo,Servicios,604,113,18.2274,15.3015,21.5703,581.5471,,2014-2018,,pspwght
+Clase: lógica de trabajo,Producción,513,88,16.9573,13.9173,20.5032,497.987,,2014-2018,,pspwght
+Clase: lógica de trabajo,Técnica,191,27,14.2419,9.8674,20.1228,178.5338,,2020-2023,,pspwght
+Clase: lógica de trabajo,Organizativa,253,45,17.8663,13.5043,23.2584,235.8279,,2020-2023,,pspwght
+Clase: lógica de trabajo,Sociocultural,343,96,26.963,22.345,32.1404,312.56,,2020-2023,,pspwght
+Clase: lógica de trabajo,Administrativa,183,38,20.9784,15.4175,27.8839,161.9927,,2020-2023,,pspwght
+Clase: lógica de trabajo,Servicios,381,69,17.3729,13.7961,21.6441,357.1062,,2020-2023,,pspwght
+Clase: lógica de trabajo,Producción,281,40,13.0748,9.5206,17.6963,261.9582,,2020-2023,,pspwght
 Decil de ingresos del hogar,1,108,13,13.3786,8.0479,21.4178,100.0405,,2008-2023,,pspwght
 Decil de ingresos del hogar,2,285,40,13.3228,9.7367,17.9667,262.5327,,2008-2023,,pspwght
 Decil de ingresos del hogar,3,495,73,14.5835,11.6313,18.1312,453.0465,,2008-2023,,pspwght
@@ -19,10 +49,52 @@ Decil de ingresos del hogar,7,564,104,18.1281,15.0323,21.6986,511.963,,2008-2023
 Decil de ingresos del hogar,8,500,104,20.0873,16.693,23.9732,463.6595,,2008-2023,,pspwght
 Decil de ingresos del hogar,9,492,120,23.5483,19.8467,27.7017,445.9878,,2008-2023,,pspwght
 Decil de ingresos del hogar,10,442,77,16.9072,13.5327,20.9196,394.7389,,2008-2023,,pspwght
+Decil de ingresos del hogar,1,19,2,9.7087,2.4446,31.5721,17.362,n<100,2008-2010,,pspwght
+Decil de ingresos del hogar,2,72,6,6.3056,2.4089,15.5046,59.4719,n<100,2008-2010,,pspwght
+Decil de ingresos del hogar,3,138,20,13.3818,8.3223,20.8187,114.495,,2008-2010,,pspwght
+Decil de ingresos del hogar,4,210,41,19.1998,13.8765,25.95,162.0044,,2008-2010,,pspwght
+Decil de ingresos del hogar,5,188,22,10.9529,6.8671,17.0254,147.1645,,2008-2010,,pspwght
+Decil de ingresos del hogar,6,131,22,17.0452,11.2346,25.0141,113.4643,,2008-2010,,pspwght
+Decil de ingresos del hogar,7,176,23,13.3677,8.8206,19.7511,149.4269,,2008-2010,,pspwght
+Decil de ingresos del hogar,8,130,20,14.4059,9.1374,21.9772,114.9059,,2008-2010,,pspwght
+Decil de ingresos del hogar,9,120,26,21.6227,14.6362,30.7431,98.3291,,2008-2010,,pspwght
+Decil de ingresos del hogar,10,145,27,20.0199,13.8654,28.0177,121.1215,,2008-2010,,pspwght
+Decil de ingresos del hogar,1,56,3,8.0757,3.2752,18.5617,52.8105,n<100,2014-2018,,pspwght
+Decil de ingresos del hogar,2,120,22,17.838,11.95,25.7777,116.5907,,2014-2018,,pspwght
+Decil de ingresos del hogar,3,196,23,11.3197,7.5386,16.6557,187.2869,,2014-2018,,pspwght
+Decil de ingresos del hogar,4,220,40,18.3634,13.7177,24.1421,210.6732,,2014-2018,,pspwght
+Decil de ingresos del hogar,5,220,37,16.5801,12.1778,22.1719,211.9934,,2014-2018,,pspwght
+Decil de ingresos del hogar,6,231,49,20.7114,15.9021,26.5165,222.1166,,2014-2018,,pspwght
+Decil de ingresos del hogar,7,210,46,21.7328,16.5862,27.9415,200.6509,,2014-2018,,pspwght
+Decil de ingresos del hogar,8,182,43,22.3188,16.7769,29.0523,174.6358,,2014-2018,,pspwght
+Decil de ingresos del hogar,9,209,51,24.3911,18.9736,30.768,201.226,,2014-2018,,pspwght
+Decil de ingresos del hogar,10,152,20,11.822,7.5265,18.0894,144.9047,,2014-2018,,pspwght
+Decil de ingresos del hogar,1,33,8,23.342,11.8323,40.8593,30.251,n<100,2020-2023,,pspwght
+Decil de ingresos del hogar,2,93,12,13.215,7.6676,21.827,88.3758,n<100,2020-2023,,pspwght
+Decil de ingresos del hogar,3,161,30,19.3619,13.8663,26.3687,151.915,,2020-2023,,pspwght
+Decil de ingresos del hogar,4,132,16,11.0811,6.6852,17.8158,124.0096,,2020-2023,,pspwght
+Decil de ingresos del hogar,5,177,34,19.2124,13.9037,25.9374,163.1666,,2020-2023,,pspwght
+Decil de ingresos del hogar,6,172,35,20.1557,14.64,27.09,157.7934,,2020-2023,,pspwght
+Decil de ingresos del hogar,7,178,35,18.47,13.2583,25.1368,162.6461,,2020-2023,,pspwght
+Decil de ingresos del hogar,8,188,41,22.1517,16.6587,28.8295,176.7535,,2020-2023,,pspwght
+Decil de ingresos del hogar,9,163,43,23.9794,17.8913,31.3483,152.2518,,2020-2023,,pspwght
+Decil de ingresos del hogar,10,145,30,19.6491,13.7883,27.2147,132.9412,,2020-2023,,pspwght
 Percepción de los ingresos,Confortable,2797,519,18.3324,16.8551,19.9082,2466.8096,,2002-2023,,pspwght
 Percepción de los ingresos,Suficiente,3608,627,16.9158,15.6552,18.256,3191.8572,,2002-2023,,pspwght
 Percepción de los ingresos,Difícil,1131,159,14.25,12.2364,16.5324,1017.5582,,2002-2023,,pspwght
 Percepción de los ingresos,Muy difícil,183,19,10.6251,6.8035,16.2199,166.77,,2002-2023,,pspwght
+Percepción de los ingresos,Confortable,1400,223,16.2357,14.2293,18.4641,1164.6453,,2002-2010,,pspwght
+Percepción de los ingresos,Suficiente,1883,300,15.4713,13.7733,17.3366,1582.2441,,2002-2010,,pspwght
+Percepción de los ingresos,Difícil,526,68,13.3333,10.4902,16.8023,446.2399,,2002-2010,,pspwght
+Percepción de los ingresos,Muy difícil,63,9,14.9238,7.7805,26.7246,54.018,n<100,2002-2010,,pspwght
+Percepción de los ingresos,Confortable,776,159,19.8767,17.1624,22.9016,741.2891,,2014-2018,,pspwght
+Percepción de los ingresos,Suficiente,991,190,19.0036,16.6335,21.6239,948.2653,,2014-2018,,pspwght
+Percepción de los ingresos,Difícil,343,49,14.085,10.7548,18.2355,332.4767,,2014-2018,,pspwght
+Percepción de los ingresos,Muy difícil,67,4,5.8853,2.2626,14.4506,64.7301,n<100,2014-2018,,pspwght
+Percepción de los ingresos,Confortable,621,137,21.2975,18.1473,24.8288,574.974,,2020-2023,,pspwght
+Percepción de los ingresos,Suficiente,734,137,17.8043,15.0974,20.8773,671.9999,,2020-2023,,pspwght
+Percepción de los ingresos,Difícil,262,42,16.3069,12.2035,21.4528,244.4446,,2020-2023,,pspwght
+Percepción de los ingresos,Muy difícil,53,6,11.0315,4.9654,22.7353,49.2631,n<100,2020-2023,,pspwght
 Clase: nivel × sexo,Servicio alto (directivos y profesionales),817,129,15.4832,13.019,18.3157,716.353,,2002-2023,Hombre,pspwght
 Clase: nivel × sexo,Servicio alto (directivos y profesionales),866,188,21.9605,19.2134,24.979,790.1073,,2002-2023,Mujer,pspwght
 Clase: nivel × sexo,Servicio bajo (técnicos),592,117,19.4308,16.2105,23.1144,503.136,,2002-2023,Hombre,pspwght
@@ -31,3 +103,27 @@ Clase: nivel × sexo,Trabajadores cualificados,2157,418,18.9983,17.2919,20.8307,
 Clase: nivel × sexo,Trabajadores cualificados,1593,230,13.8879,12.1876,15.7827,1422.0921,,2002-2023,Mujer,pspwght
 Clase: nivel × sexo,Trabajadores no cualificados,417,61,14.4892,11.2924,18.4032,376.5375,,2002-2023,Hombre,pspwght
 Clase: nivel × sexo,Trabajadores no cualificados,590,64,10.6613,8.3307,13.5476,540.0764,,2002-2023,Mujer,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),329,52,16.096,12.2042,20.933,271.749,,2002-2010,Hombre,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),287,59,21.2273,16.6057,26.7229,249.0665,,2002-2010,Mujer,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),300,53,17.986,13.5975,23.4073,234.3335,,2002-2010,Hombre,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),274,50,19.2699,14.7239,24.8111,233.3945,,2002-2010,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,1158,193,16.2088,14.0081,18.6802,955.4484,,2002-2010,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,857,103,11.3557,9.2505,13.8668,727.6449,,2002-2010,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,265,48,17.8959,13.5159,23.3127,234.062,,2002-2010,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,325,30,8.5968,5.8726,12.418,286.1315,,2002-2010,Mujer,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),254,35,12.8814,9.2225,17.7087,240.2246,,2014-2018,Hombre,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),273,59,21.9,17.3504,27.2493,266.1333,,2014-2018,Mujer,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),165,37,20.9113,15.2632,27.9597,155.7462,,2014-2018,Hombre,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),161,17,10.5174,6.6215,16.3053,156.4894,,2014-2018,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,647,155,24.2314,21.0277,27.7516,621.5435,,2014-2018,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,409,78,18.6174,15.0887,22.7501,395.2717,,2014-2018,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,89,7,7.3789,3.5157,14.8344,87.3129,n<100,2014-2018,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,162,12,7.5772,4.3748,12.8096,156.7076,,2014-2018,Mujer,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),234,42,17.6344,13.1054,23.3088,213.2697,,2020-2023,Hombre,pspwght
+Clase: nivel × sexo,Servicio alto (directivos y profesionales),306,70,22.9191,18.4615,28.0822,291.0319,,2020-2023,Mujer,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),127,27,20.9842,14.6158,29.1793,118.2026,,2020-2023,Hombre,pspwght
+Clase: nivel × sexo,Servicio bajo (técnicos),120,29,22.5737,15.7649,31.233,110.035,,2020-2023,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,352,70,19.0593,15.1606,23.6807,325.0674,,2020-2023,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores cualificados,327,49,13.9996,10.524,18.3872,299.4456,,2020-2023,Mujer,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,63,6,8.6949,3.803,18.659,58.7246,n<100,2020-2023,Hombre,pspwght
+Clase: nivel × sexo,Trabajadores no cualificados,103,22,20.8884,14.0243,29.9421,98.3072,,2020-2023,Mujer,pspwght
