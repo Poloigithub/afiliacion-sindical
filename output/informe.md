@@ -2,6 +2,8 @@
 
 [← README](../README.md) · [Metodología](../docs/metodologia.md) · [Validación](../docs/validacion.md)
 
+> Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
+
 > **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Por ahora solo hay estimaciones provisionales de exploración. No hay tablas en `output/tablas/` ni gráficos en `output/graficos/`.
 
 ## 1. Metodología breve

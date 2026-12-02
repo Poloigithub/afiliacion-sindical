@@ -4,6 +4,9 @@
 
 ## 2026-12-01
 
+### Presentación-resumen
+- `output/resumen_presentacion.pdf`: resumen del informe en 10 diapositivas (estado provisional a 1 de diciembre de 2026).
+
 ### Martín Artiles (2023): referencia verificada
 - PDF del artículo en `docs/referencias/` (no versionado). Cifras de validación de Martín Artiles verificadas, hipótesis sobre su universo (`docs/validacion.md`) y procedimiento real de su MCA + Ward (`docs/metodologia.md`).
 
