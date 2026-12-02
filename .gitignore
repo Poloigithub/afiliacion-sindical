@@ -1,0 +1,17 @@
+# Microdatos: no se versionan (licencias ESS/GESIS/CIS)
+data/raw/**
+!data/raw/*/
+!data/raw/*/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# PDF de publicaciones de referencia (derechos de autor)
+docs/referencias/**
+!docs/referencias/.gitkeep
