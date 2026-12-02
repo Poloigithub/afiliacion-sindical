@@ -68,6 +68,12 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Por qué:** son los pesos que recomienda cada fuente para estimaciones dentro de un país o de una comunidad. Wilson funciona mejor que Wald con proporciones pequeñas y n reducidos.
 - **Descartado (de momento):** errores con diseño complejo (PSU y estratos). Pendiente de valorar.
 
+### 2026-12-01 · Artículo de Martín Artiles descargado **[consulta]**
+
+- **Qué:** se descarga el PDF de acceso abierto desde la revista (revistas.ucm.es, DOI 10.5209/stra.85831) a `docs/referencias/martin_artiles_2023_stra85831.pdf`. El `.gitignore` lo deja fuera del repositorio por derechos de autor.
+- **Resultado:** las cifras 11,5 % / 14,4 % y 51 / 27 / 20 / 3 % están en el artículo. El universo de las tasas no está explicitado; la mejor aproximación es asalariados actuales o pasados (11,3 % / 15,9 %). Las variables activas del MCA son distintas de las del planteamiento (ver [metodologia.md](metodologia.md#tipología-mca--ward)).
+- **Pendiente:** decidir si la tipología replica las variables del artículo, las del planteamiento o las dos.
+
 ### 2026-12-01 · Comunitat Valenciana: dos fuentes por separado
 
 - **Qué:** la ESS (rondas 3–11 sin la 6, agregadas) y el CIS 3490 se presentan por separado, no combinadas.

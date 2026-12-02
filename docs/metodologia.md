@@ -46,7 +46,21 @@
 - **Procedimiento**: MCA con `prince` y clúster jerárquico de Ward con `scipy` sobre las coordenadas factoriales. Se prueban de 3 a 5 clústeres.
 - **Muestras**: primero las rondas 1–10 (réplica de Martín Artiles) y después con la 11 (actualización).
 
-Antes de implementarlo hay que leer el artículo para fijar cuatro cosas: qué variables y categorías usa, cuántas dimensiones retiene, qué criterio de corte aplica y cómo trata la falta de `tporgwk` y `wrkctra` en las primeras rondas.
+### Lo que hace Martín Artiles (2023), según el artículo
+
+- **Casos:** afiliados, con «N filtrada 1532» sobre un «N total 15.207» (tabla 5). El gráfico 4 da N = 14.099. Incluye autónomos y parados, así que no se limita a los asalariados.
+- **Variables activas (5):**
+  1. tipo de organización: AAPP, sanidad y educación, empresa pública, empresa privada, autónomo (`tporgwk`, solo desde 2008);
+  2. tamaño del establecimiento (`estsz`);
+  3. ingresos del hogar en deciles (`hinctnta`, solo desde 2008);
+  4. percepción subjetiva de los ingresos (`hincfel`);
+  5. nivel de estudios en 4 categorías (primarios, secundarios, FP, universitarios).
+- **Variables ilustrativas:** sexo, edad, autoposicionamiento izquierda-derecha, igualitarismo, voto, satisfacción con la democracia y religiosidad.
+- **Dimensiones:** retiene 2 («varianza explicada 81 %»). La dimensión 1 la discrimina sobre todo el nivel de estudios y la 2 la percepción de ingresos (tabla 4).
+- **Clústeres:** Ward con **4** grupos (clase trabajadora tradicional 51 %, media funcionarial 27 %, clase baja de servicios 20 %, precariado 3 %). El artículo no explica el criterio para elegir 4.
+- **Aún no sabemos:** el peso que usa, cómo agrega las rondas 2002–2006 (no tienen `tporgwk` ni deciles de ingresos) y qué hace con 2012.
+
+**Diferencia con el planteamiento del proyecto.** El plan proponía como variables activas clase u ocupación, estudios, sector, contrato, edad y sexo. Martín Artiles deja la edad y el sexo como ilustrativas, no usa ni contrato ni ocupación ISCO, y sí usa el tamaño de empresa y los ingresos. Una réplica fiel tiene que usar sus cinco variables. La versión del plan sería una variante propia.
 
 **Problemas conocidos para la réplica:**
 - España no tiene `mbtru` en 2012.
@@ -58,4 +72,5 @@ Antes de implementarlo hay que leer el artículo para fijar cuatro cosas: qué v
 | Estudio | Diferencia | Por qué |
 |---|---|---|
 | Funcas (ISSP 2022–2024) | No se replica por ahora | Las condiciones de GESIS prohíben procesar los datos con IA |
-| Martín Artiles (ESS 2002–2020) | *Pendiente de leer el artículo* | — |
+| Martín Artiles (ESS 2002–2020) | Universo de las tasas no explicitado. La hipótesis es asalariados actuales o pasados (ver [validacion.md](validacion.md#universo-de-martín-artiles-hipótesis)) | El artículo solo dice «personas de más de 16 años» |
+| Martín Artiles: tipología | Las variables activas del artículo no coinciden con las del planteamiento (ver arriba) | *Pendiente de decidir* |

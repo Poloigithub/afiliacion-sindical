@@ -76,3 +76,10 @@ El planteamiento inicial hablaba del «CIS 3436 (enero 2024)». El barómetro de
 | ISSP 2022, Family and Changing Gender Roles V | ZA10000 | 2.0.0 | Sí | `ZA10000_v2-0-0.sav` (28,0 MB) |
 | ISSP 2023, National Identity & Citizenship | ZA10010 | 1.0.0 | **No** | — |
 | ISSP 2024, Digital Societies I | ZA10020 | 2.0.0 | Sí, n = 1.594. Campo en España: 26-01-2026 a 01-05-2026 | `ZA10020_v2-0-0.sav.zip` (3,8 MB) |
+
+## Publicaciones de referencia
+
+| Referencia | Acceso | Copia local |
+|---|---|---|
+| Martín Artiles, A. (2023). ¿Representan los sindicatos a la clase trabajadora? Ideología y política en España (2002-2020). *Sociología del Trabajo*, 102, 37-52. https://doi.org/10.5209/stra.85831 | Acceso abierto: <https://revistas.ucm.es/index.php/STRA/article/view/85831> | `docs/referencias/martin_artiles_2023_stra85831.pdf` (no versionado) |
+| Funcas, *Focus on Spanish Society* (febrero de 2026) | *Pendiente de localizar* | — |

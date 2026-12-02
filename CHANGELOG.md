@@ -4,6 +4,9 @@
 
 ## 2026-12-01
 
+### Martín Artiles (2023): referencia verificada
+- PDF del artículo en `docs/referencias/` (no versionado). Cifras de validación de Martín Artiles verificadas, hipótesis sobre su universo (`docs/validacion.md`) y procedimiento real de su MCA + Ward (`docs/metodologia.md`).
+
 ### Documentación inicial
 - README con instalación, descarga de cada fuente, ejecución y estado del proyecto.
 - `docs/fuentes.md`, `docs/variables.md`, `docs/metodologia.md`, `docs/validacion.md` y `docs/decisiones.md`, con lo verificado en los ficheros descargados.
