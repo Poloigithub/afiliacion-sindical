@@ -4,6 +4,10 @@
 
 ## 2026-12-02
 
+### Informe y presentación
+- `output/informe.md`: secciones 1 (metodología breve) y 6 (diferencias con los estudios originales) y limitaciones ampliadas.
+- Presentación-resumen actualizada con las cifras finales (11 diapositivas, una nueva sobre grupos en España).
+
 ### Pasos 3 y 6: CIS 3490 y Comunitat Valenciana
 - `src/03_load_cis.py`: carga y armoniza el CIS 3490 en `data/interim/cis3490.parquet`.
 - `src/06_cv.py`: tasas para la Comunitat Valenciana y España con la ESS (agregada, por periodo, por ronda y por grupo) y con el CIS 3490, con avisos de n < 100. Salidas `output/tablas/cv_tasas.csv` (+ `.md`) y `output/graficos/cv_comparacion.png`. Sección 5 del informe.

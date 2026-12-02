@@ -4,11 +4,24 @@
 
 > Resumen en diapositivas: [resumen_presentacion.pdf](resumen_presentacion.pdf).
 
-> **En construcción (2026-12-01).** Este informe se irá completando a medida que avance el pipeline. Hechos: pasos 1 (ESS), 3 (CIS), 4 (tasas), 5 (tipología) y 6 (Comunitat Valenciana). Bloqueado: paso 2 (ISSP). La presentación-resumen es anterior a las tasas del paso 4.
+> **Estado (2026-12-02).** Informe completo con los datos disponibles. Hechos: pasos 1 (ESS), 3 (CIS), 4 (tasas), 5 (tipología) y 6 (Comunitat Valenciana). Bloqueado: paso 2 (ISSP).
 
 ## 1. Metodología breve
 
-*Pendiente.* Resumen de [docs/metodologia.md](../docs/metodologia.md) cuando se cierre el universo.
+- **Fuentes:**
+  - **ESS**, rondas 1–11 (2002–2023), 21.296 entrevistas en España. En 2020 se usa el fichero autocumplimentado, porque España no está en el cara a cara.
+  - **CIS 3490**, «Participación política» (diciembre de 2024), 2.562 entrevistas, 312 de ellas en la Comunitat Valenciana.
+  - **ISSP:** no se usa, porque las condiciones de GESIS prohíben procesar sus datos con IA ([fuentes](../docs/fuentes.md)).
+- **Afiliado:** quien declara estar afiliado ahora. En la ESS es `mbtru` = 1, «sindicato u organización similar». En el CIS es pertenecer a un sindicato, participe o no.
+- **Universos:**
+  - **U1, asalariados ocupados de 16 a 64 años:** el del planteamiento.
+  - **U2, asalariados actuales o pasados de 16 años o más:** la mejor aproximación a las tasas de Martín Artiles.
+  - **CIS:** asalariados de 18 a 64 años, porque su muestra empieza a los 18.
+- **Tasas:** ponderadas. ESS con `pspwght`; CIS con `PESO` para España y `PESOCCAA` para la Comunitat Valenciana. IC 95 % de Wilson con n efectivo de Kish, n sin ponderar en cada celda y aviso cuando n < 100.
+- **Tipología:** MCA (2 dimensiones) y clúster de Ward sobre los afiliados actuales, con los datos que faltan en modo pasivo y sin ponderar. Se prueba k = 3–5 y se elige k = 4. Hay dos versiones: la réplica con las 5 variables del artículo y una variante con las del planteamiento.
+- **Reproducibilidad:** `./run_pipeline.sh` regenera todas las tablas y gráficos a partir de los microdatos ([README](../README.md)).
+
+Detalle en [docs/metodologia.md](../docs/metodologia.md), [docs/variables.md](../docs/variables.md) y [docs/decisiones.md](../docs/decisiones.md).
 
 ## 2. Tasas de afiliación (ESS)
 
@@ -92,10 +105,18 @@ Las rondas sueltas, la jornada parcial, los menores de 25 y todos los grupos del
 
 ## 6. Diferencias con los estudios originales
 
-*Pendiente.*
+| Estudio | Qué se reproduce | Diferencias y por qué |
+|---|---|---|
+| **Martín Artiles (2023), tasas** | 2002: 10,9 % frente a 11,5 % (−0,7 puntos). 2020: 15,9 % frente a 14,4 % (+1,5). Ambas dentro del umbral de 2 puntos | El artículo no dice a qué población se refiere. El universo U2 es una hipótesis, la única que cuadra en los dos años. 2020 es autocumplimentado |
+| **Martín Artiles (2023), tipología** | La estructura: un eje de estudios e ingresos y otro de autónomos y microempresas, una clase media funcionarial (21 % frente a 27 %) y un polo precario | **No reproduce el reparto 51/27/20/3.** Aparece una clase intermedia (35 %) y la baja de servicios sale fusionada con el precariado. Causas posibles: la agrupación de estudios (supuesta), los datos que faltan, el procedimiento de SPSS, las ediciones de los ficheros y la regla de corte ([validación](../docs/validacion.md#tipología-de-martín-artiles-la-réplica-no-reproduce-el-reparto)) |
+| **Funcas (2026)** | Nada | Bloqueado por las condiciones de uso de GESIS. Sus cifras no están verificadas, y el ISSP 2024 español se recogió entre enero y mayo de 2026, después del informe ([validación](../docs/validacion.md#observaciones-previas)) |
+| **Planteamiento del proyecto** | Tasas por edad, sexo, estudios, contrato, jornada, sector, ocupación y ronda; tipología con sus variables (variante) | El «CIS 3436» no existía: se usa el CIS 3490. La Comunitat Valenciana con la ESS solo puede agregarse desde 2006 |
 
 ## 7. Limitaciones
 
 - **Tamaño de muestra:** menos de 100 asalariados valencianos por ronda en la ESS y 163 en el CIS 3490.
 - **Cambios entre rondas:** España no tiene afiliación en 2012 (ESS6), 2020 se hizo en modo autocumplimentado y la ocupación pasa de ISCO-88 a ISCO-08. Detalle en [docs/variables.md](../docs/variables.md#rupturas-de-serie-ess).
 - **Afiliación declarada frente a registrada:** las encuestas recogen lo que dice la persona entrevistada. La ESS incluye además «organizaciones similares».
+- **Fuentes no comparables entre sí:** el CIS da 6–7 puntos más que la ESS. La pregunta, el modo (telefónico con cuotas frente a cara a cara), el peso y el periodo son distintos.
+- **Intervalos:** tienen en cuenta la variación de los pesos (n efectivo de Kish), pero no el diseño muestral por conglomerados y estratos, así que probablemente son algo estrechos.
+- **Tipología:** depende de decisiones que el artículo no documenta, y los porcentajes cambian bastante con k y con el periodo. Debe leerse como estructura, no como cifras exactas.
