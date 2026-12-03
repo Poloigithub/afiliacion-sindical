@@ -1,0 +1,17 @@
+estudio,categoria,codigos,peso,publicado,obtenido,diferencia,n,n_publicado,estado
+3005,pertenece y participa,[1],ninguno,3.4,3.4,0.04,2472,2472,OK
+3005,pertenece sin participar,[2],ninguno,4.0,4.0,-0.04,2472,2472,OK
+3005,nunca,[5],ninguno,83.2,83.2,0.01,2472,2472,OK
+3195,pertenece y participa,[1],ninguno,2.9,2.9,0.0,2482,2482,OK
+3195,pertenece sin participar,[2],ninguno,4.8,4.8,-0.05,2482,2482,OK
+3195,nunca,[5],ninguno,83.0,83.0,-0.0,2482,2482,OK
+3135,actual,[1],PESO2,7.8,7.8,-0.01,1834,,OK
+3135,pasado,[2],PESO2,13.3,13.3,-0.03,1834,,OK
+3135,nunca,[3],PESO2,78.7,78.7,0.03,1834,,OK
+3436,menciona sindicatos,[1],PESO,6.5,6.5,-0.05,5973,,OK
+3462,actual,[1],PESOFIN,12.1,12.1,0.0,2059,,OK
+3462,pasado,[2],PESOFIN,15.3,15.3,-0.0,2059,,OK
+3462,nunca,[3],PESOFIN,70.5,70.5,0.03,2059,,OK
+3506,actual,[1],PESOFIN,11.7,11.7,-0.04,1722,,OK
+3506,pasado,[2],PESOFIN,19.2,19.2,0.0,1722,,OK
+3506,nunca,[3],PESOFIN,67.7,67.7,-0.02,1722,,OK

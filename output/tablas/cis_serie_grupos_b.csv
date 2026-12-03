@@ -1,0 +1,73 @@
+serie,estudio,variable,categoria,medida,peso_usado,n,n_afiliados,tasa,ic_inf,ic_sup,n_ef,aviso
+B,3135,Sexo,Hombre,Actual,PESO2,324,61,17.84,13.95,22.54,304.45,
+B,3135,Sexo,Mujer,Actual,PESO2,355,49,13.4,10.16,17.47,334.1,
+B,3135,Sexo,Hombre,Alguna vez,PESO2,324,101,30.17,25.29,35.55,304.45,
+B,3135,Sexo,Mujer,Alguna vez,PESO2,355,98,27.4,22.89,32.41,334.1,
+B,3135,Edad,18-24,Actual,PESO2,27,2,6.54,1.65,22.63,25.98,n<100
+B,3135,Edad,25-34,Actual,PESO2,140,8,6.08,3.11,11.54,131.25,
+B,3135,Edad,35-44,Actual,PESO2,221,45,19.63,14.81,25.55,208.38,
+B,3135,Edad,45-54,Actual,PESO2,195,40,19.13,14.1,25.42,184.04,
+B,3135,Edad,55-64,Actual,PESO2,96,15,14.93,8.99,23.78,89.03,n<100
+B,3135,Edad,18-24,Alguna vez,PESO2,27,2,6.54,1.65,22.63,25.98,n<100
+B,3135,Edad,25-34,Alguna vez,PESO2,140,23,16.22,10.89,23.47,131.25,
+B,3135,Edad,35-44,Alguna vez,PESO2,221,74,33.27,27.22,39.92,208.38,
+B,3135,Edad,45-54,Alguna vez,PESO2,195,66,32.25,25.92,39.31,184.04,
+B,3135,Edad,55-64,Alguna vez,PESO2,96,34,35.53,26.38,45.88,89.03,n<100
+B,3135,Estudios,Hasta primaria,Actual,PESO2,61,7,9.51,4.28,19.83,57.4,n<100
+B,3135,Estudios,Secundaria 1ª etapa,Actual,PESO2,150,19,12.52,8.03,19.01,140.44,
+B,3135,Estudios,Secundaria 2ª etapa y FP,Actual,PESO2,246,49,19.39,14.82,24.95,232.13,
+B,3135,Estudios,Superiores,Actual,PESO2,220,35,14.88,10.67,20.37,206.81,
+B,3135,Estudios,Hasta primaria,Alguna vez,PESO2,61,17,26.66,16.95,39.29,57.4,n<100
+B,3135,Estudios,Secundaria 1ª etapa,Alguna vez,PESO2,150,40,25.99,19.44,33.81,140.44,
+B,3135,Estudios,Secundaria 2ª etapa y FP,Alguna vez,PESO2,246,82,32.43,26.74,38.7,232.13,
+B,3135,Estudios,Superiores,Alguna vez,PESO2,220,60,27.15,21.55,33.59,206.81,
+B,3135,Ocupación,Directivos y profesionales,Actual,PESO2,161,24,14.25,9.57,20.71,151.42,
+B,3135,Ocupación,Técnicos y administrativos,Actual,PESO2,143,23,14.04,9.15,20.93,133.77,
+B,3135,Ocupación,Servicios y comercio,Actual,PESO2,138,28,20.95,14.86,28.71,130.75,
+B,3135,Ocupación,Manuales,Actual,PESO2,224,33,14.01,9.97,19.35,210.68,
+B,3135,Ocupación,Directivos y profesionales,Alguna vez,PESO2,161,43,26.32,19.96,33.86,151.42,
+B,3135,Ocupación,Técnicos y administrativos,Alguna vez,PESO2,143,42,28.48,21.52,36.65,133.77,
+B,3135,Ocupación,Servicios y comercio,Alguna vez,PESO2,138,48,34.81,27.18,43.3,130.75,
+B,3135,Ocupación,Manuales,Alguna vez,PESO2,224,62,26.68,21.16,33.03,210.68,
+B,3135,Contrato,Indefinido,Actual,PESO2,521,86,15.83,12.87,19.33,490.33,
+B,3135,Contrato,Temporal,Actual,PESO2,158,24,14.43,9.67,20.98,148.28,
+B,3135,Contrato,Indefinido,Alguna vez,PESO2,521,147,27.94,24.15,32.07,490.33,
+B,3135,Contrato,Temporal,Alguna vez,PESO2,158,52,31.34,24.43,39.2,148.28,
+B,3135,Sector,Público,Actual,PESO2,147,38,24.99,18.5,32.85,137.34,
+B,3135,Sector,Privado,Actual,PESO2,526,72,13.09,10.4,16.34,495.51,
+B,3135,Sector,Público,Alguna vez,PESO2,147,64,42.69,34.72,51.05,137.34,
+B,3135,Sector,Privado,Alguna vez,PESO2,526,133,24.74,21.15,28.73,495.51,
+B,3135,Jornada,Completa,Actual,PESO2,577,98,16.18,13.32,19.51,542.37,
+B,3135,Jornada,Parcial,Actual,PESO2,94,11,11.63,6.49,19.95,88.51,n<100
+B,3135,Jornada,Completa,Alguna vez,PESO2,577,174,29.68,25.99,33.66,542.37,
+B,3135,Jornada,Parcial,Alguna vez,PESO2,94,23,23.37,15.77,33.18,88.51,n<100
+B,3490,Sexo,Hombre,Actual,PESO,764,200,22.49,17.57,28.31,229.74,
+B,3490,Sexo,Mujer,Actual,PESO,512,147,24.27,19.19,30.2,230.76,
+B,3490,Sexo,Hombre,Alguna vez,PESO,764,292,33.99,28.17,40.33,229.74,
+B,3490,Sexo,Mujer,Alguna vez,PESO,512,228,38.73,32.67,45.15,230.76,
+B,3490,Edad,18-24,Actual,PESO,51,2,2.74,0.5,13.59,38.31,n<100
+B,3490,Edad,25-34,Actual,PESO,220,39,13.96,7.86,23.58,74.78,
+B,3490,Edad,35-44,Actual,PESO,315,92,26.98,21.02,33.9,179.7,
+B,3490,Edad,45-54,Actual,PESO,433,129,24.58,17.14,33.92,98.62,
+B,3490,Edad,55-64,Actual,PESO,257,85,34.81,27.38,43.06,138.33,
+B,3490,Edad,18-24,Alguna vez,PESO,51,3,5.38,1.51,17.38,38.31,n<100
+B,3490,Edad,25-34,Alguna vez,PESO,220,55,21.99,14.1,32.61,74.78,
+B,3490,Edad,35-44,Alguna vez,PESO,315,136,40.09,33.21,47.39,179.7,
+B,3490,Edad,45-54,Alguna vez,PESO,433,191,39.08,30.03,48.94,98.62,
+B,3490,Edad,55-64,Alguna vez,PESO,257,135,54.29,45.98,62.36,138.33,
+B,3490,Estudios,Hasta primaria,Actual,PESO,6,0,0.0,0.0,49.38,3.94,n<100
+B,3490,Estudios,Secundaria 1ª etapa,Actual,PESO,87,24,23.87,15.69,34.55,76.06,n<100
+B,3490,Estudios,Secundaria 2ª etapa y FP,Actual,PESO,383,107,22.85,18.13,28.38,255.87,
+B,3490,Estudios,Superiores,Actual,PESO,800,216,26.87,23.66,30.33,676.96,
+B,3490,Estudios,Hasta primaria,Alguna vez,PESO,6,0,0.0,0.0,49.38,3.94,n<100
+B,3490,Estudios,Secundaria 1ª etapa,Alguna vez,PESO,87,37,37.62,27.57,48.85,76.06,n<100
+B,3490,Estudios,Secundaria 2ª etapa y FP,Alguna vez,PESO,383,166,37.68,31.97,43.76,255.87,
+B,3490,Estudios,Superiores,Alguna vez,PESO,800,317,39.43,35.82,43.16,676.96,
+B,3490,Ocupación,Directivos y profesionales,Actual,PESO,566,144,23.99,20.03,28.47,390.61,
+B,3490,Ocupación,Técnicos y administrativos,Actual,PESO,379,108,24.73,18.17,32.7,132.84,
+B,3490,Ocupación,Servicios y comercio,Actual,PESO,154,39,23.45,16.0,33.01,93.06,
+B,3490,Ocupación,Manuales,Actual,PESO,138,43,19.5,10.83,32.59,49.28,
+B,3490,Ocupación,Directivos y profesionales,Alguna vez,PESO,566,218,37.54,32.88,42.44,390.61,
+B,3490,Ocupación,Técnicos y administrativos,Alguna vez,PESO,379,168,38.85,30.98,47.34,132.84,
+B,3490,Ocupación,Servicios y comercio,Alguna vez,PESO,154,61,36.05,27.03,46.18,93.06,
+B,3490,Ocupación,Manuales,Alguna vez,PESO,138,58,31.17,20.0,45.06,49.28,
