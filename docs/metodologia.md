@@ -217,6 +217,10 @@ Scripts `src/cruce_huelgas/cruce.py` y `graficos.py`, fuera de `run_pipeline.sh`
 - **Huelga:** series ya calculadas en `huelgas-2026`, sin recalcular: conflictos 1982-2025 (huelgas ordinarias) y Seguridad Social 2018-2026 (por sexo, ámbito, sector, actividad y comunidad; tasas por 1.000 afiliados por cuenta ajena).
 - **Contrafactual de H3:** % de mujeres esperado entre los huelguistas = media del % de mujeres de cada sector o actividad (ESS) ponderada por los participantes en huelga de ese sector o actividad.
 - **Pruebas:** Spearman con p-valor por permutación (9.999); parciales con los residuos de los rangos.
+- **H4 en las personas** (`individual.py`):
+  - **CIS 3490**, peso `PESO`, asalariados de 18 a 64 años. Huelga según `ACTI_10`, afiliación según `ASOCIACIONES_2` y otras asociaciones según `ASOCIACIONES_1` y `_3` a `_11`.
+  - **Modelos:** logit ponderado (peso normalizado) con errores HC1. Los efectos se dan como diferencias medias de probabilidad.
+  - **ESS:** `wrkorg` (rondas 1-9) y `volunfp` (rondas 10-11), por separado.
 
 ## Web (paso 10)
 

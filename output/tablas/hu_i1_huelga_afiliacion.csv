@@ -1,0 +1,37 @@
+medida,sexo,afiliacion3,n,n_si,pct,ic_inf,ic_sup,aviso
+Ha hecho huelga alguna vez,Hombre,Afiliado ahora,199,147,72.2090,63.3026,79.6488,
+Ha hecho huelga alguna vez,Hombre,Afiliado antes,91,66,66.2336,51.3732,78.4571,n<100
+Ha hecho huelga alguna vez,Hombre,Nunca afiliado,470,217,49.4649,40.7034,58.2594,
+Ha hecho huelga alguna vez,Mujer,Afiliado ahora,147,107,71.4142,61.3796,79.7038,
+Ha hecho huelga alguna vez,Mujer,Afiliado antes,81,69,88.1002,76.9013,94.2739,n<100
+Ha hecho huelga alguna vez,Mujer,Nunca afiliado,284,159,48.7273,39.7381,57.7996,
+Ha hecho huelga alguna vez,Total,Afiliado ahora,346,254,71.8353,65.2770,77.5803,
+Ha hecho huelga alguna vez,Total,Afiliado antes,172,135,77.6237,68.3889,84.7618,
+Ha hecho huelga alguna vez,Total,Nunca afiliado,754,376,49.1465,42.7795,55.5413,
+Ha hecho huelga alguna vez,Hombre,Total,762,431,56.4335,49.9527,62.7017,
+Ha hecho huelga alguna vez,Mujer,Total,513,336,59.9573,53.5270,66.0620,
+Ha hecho huelga alguna vez,Total,Total,1275,767,58.0246,53.4413,62.4736,
+Ha hecho huelga en los últimos 12 meses,Hombre,Afiliado ahora,199,41,19.6650,13.3751,27.9582,
+Ha hecho huelga en los últimos 12 meses,Hombre,Afiliado antes,91,4,4.9127,1.4087,15.7406,n<100
+Ha hecho huelga en los últimos 12 meses,Hombre,Nunca afiliado,470,32,8.2621,4.5468,14.5506,
+Ha hecho huelga en los últimos 12 meses,Mujer,Afiliado ahora,147,34,22.3653,15.0050,31.9777,
+Ha hecho huelga en los últimos 12 meses,Mujer,Afiliado antes,81,13,18.3009,10.2438,30.5391,n<100
+Ha hecho huelga en los últimos 12 meses,Mujer,Nunca afiliado,284,21,9.2802,5.2012,16.0175,
+Ha hecho huelga en los últimos 12 meses,Total,Afiliado ahora,346,75,20.9347,15.8977,27.0542,
+Ha hecho huelga en los últimos 12 meses,Total,Afiliado antes,172,17,11.8865,6.8645,19.8014,
+Ha hecho huelga en los últimos 12 meses,Total,Nunca afiliado,754,53,8.7016,5.7145,13.0343,
+Ha hecho huelga en los últimos 12 meses,Hombre,Total,762,77,10.4443,7.1126,15.0830,
+Ha hecho huelga en los últimos 12 meses,Mujer,Total,513,68,13.7488,9.8985,18.7845,
+Ha hecho huelga en los últimos 12 meses,Total,Total,1275,145,11.9364,9.2714,15.2387,
+Nunca la haría,Hombre,Afiliado ahora,199,15,5.4318,2.5300,11.2768,
+Nunca la haría,Hombre,Afiliado antes,91,7,6.2115,2.0243,17.5117,n<100
+Nunca la haría,Hombre,Nunca afiliado,470,100,18.7241,12.7716,26.6048,
+Nunca la haría,Mujer,Afiliado ahora,147,15,9.0809,4.7132,16.7833,
+Nunca la haría,Mujer,Afiliado antes,81,4,3.1280,0.7842,11.6540,n<100
+Nunca la haría,Mujer,Nunca afiliado,284,48,23.0451,16.2658,31.5842,
+Nunca la haría,Total,Afiliado ahora,346,30,7.1476,4.3406,11.5506,
+Nunca la haría,Total,Afiliado antes,172,11,4.6053,1.8963,10.7599,
+Nunca la haría,Total,Nunca afiliado,754,148,20.5894,15.8853,26.2517,
+Nunca la haría,Hombre,Total,762,122,14.3269,10.3746,19.4582,
+Nunca la haría,Mujer,Total,513,67,16.7633,12.4995,22.1140,
+Nunca la haría,Total,Total,1275,189,15.4271,12.3988,19.0342,

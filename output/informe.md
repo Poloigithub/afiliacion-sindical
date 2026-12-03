@@ -166,6 +166,7 @@ Cruce con el repositorio de huelgas, con cinco hipótesis contrastadas: [huelgas
 - La afiliación y la huelga van juntas entre actividades (ρ = 0,78), no a lo largo del tiempo ni entre comunidades.
 - Las mujeres pesan más en la huelga desde 2023, sobre todo por las actividades que paran (educación, sanidad y servicios sociales), no porque se afilien más.
 - La excepción son las huelgas generales feministas del 8M.
+- Persona a persona (CIS 3490), quien está afiliado ha hecho más huelga, igual en mujeres que en hombres. Las asalariadas pertenecen a más asociaciones que los asalariados, pero eso no las lleva a afiliarse ni a parar más.
 
 ## 6. Diferencias con los estudios originales
 

@@ -131,7 +131,7 @@ Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el 
 Cruce con el repositorio de huelgas (fuera del pipeline: necesita una copia local de [huelgas-2026](https://github.com/Poloigithub/huelgas-2026)):
 
 ```bash
-.venv/bin/python -I src/cruce_huelgas/cruce.py "../evolucion huelgas/huelgas-2026" && .venv/bin/python -I src/cruce_huelgas/graficos.py
+.venv/bin/python -I src/cruce_huelgas/cruce.py "../evolucion huelgas/huelgas-2026" && .venv/bin/python -I src/cruce_huelgas/individual.py && .venv/bin/python -I src/cruce_huelgas/graficos.py
 ```
 
 Scripts de exploración (fuera del pipeline, sirven para reproducir las cifras provisionales de la documentación):

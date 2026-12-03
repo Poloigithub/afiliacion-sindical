@@ -13,6 +13,8 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Huelgas ordinarias y generales por separado** cuando la fuente lo permite (ámbito por sexo), porque las generales del 8M de 2018 y 2019 tienen un 72-79 % de mujeres y sesgarían cualquier comparación. En el cruce por sector no se pueden separar: se usan años con menos del 10 % de huelga general y se avisa.
 - **Actividad en la ESS:** se lee `nacer2` de los ficheros originales (rondas 7-11), porque no estaba en `ess_es.parquet`.
 - **Lectura de H1:** la correlación negativa no se interpreta como causal: coincide con el cambio de 2017 en la estadística de conflictos.
+- **H4 en las personas con el CIS 3490.** Es el único estudio del proyecto que pregunta a la vez por afiliación, otras asociaciones y participación en huelgas. Es de la serie B: sus resultados van aparte y no se comparan con niveles de la serie A.
+- **Asociacionismo de las mujeres:** el usuario lo planteó como hipótesis y se contrasta con dos fuentes. Las variables de la ESS cambian en 2020 (`wrkorg` → `volunfp`), así que las dos series se dibujan separadas y no se unen.
 
 ### 2026-12-03 · Serie CIS, pasos 2 a 4: tasas, perfil y gráficos
 

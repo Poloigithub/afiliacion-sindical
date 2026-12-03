@@ -8,8 +8,10 @@ Propósito: dibujar los resultados de cruce.py.
                        2018-2026, y lo esperado por la actividad de quienes hacen huelga (H2, H3)
     hu_territorio.png  afiliación sindical frente a jornadas por 1.000 en 17 comunidades (H5)
     hu_tiempo.png      afiliación sindical y jornadas en huelgas ordinarias por ronda de la ESS (H1)
+    hu_individual.png  huelga según afiliación y sexo (CIS 3490, PESO)
+    hu_asociacion_sexo.png  trabajo en asociaciones por sexo (ESS 2002-2023)
 
-Pesos: ESS pspwght; CIS PESOFIN. Huelga y asalariados: recuentos de la Seguridad Social y del
+Pesos: ESS pspwght; CIS PESOFIN (A2) y PESO (3490). Huelga y asalariados: recuentos de la Seguridad Social y del
 Ministerio de Trabajo (sin muestreo).
 
 Entradas: output/tablas/hu_*.csv. Salidas: output/graficos/hu_*.png.
@@ -164,12 +166,59 @@ def tiempo():
            "las huelgas de sector estatales, lo que rebaja los años recientes. ESS U1, peso pspwght; conflictos, MITES.")
 
 
+def individual():
+    """Huelga según afiliación y sexo (CIS 3490) y asociacionismo por sexo (ESS 2002-2023)."""
+    d = pd.read_csv(TABLAS / "hu_i1_huelga_afiliacion.csv")
+    fig, ax = lienzo(8, 4.8)
+    grupos = ["Nunca afiliado", "Afiliado antes", "Afiliado ahora"]
+    for i, (sexo, col) in enumerate([("Hombre", AZUL), ("Mujer", NARANJA)]):
+        for j, (medida, alfa) in enumerate([("Ha hecho huelga alguna vez", 0.45),
+                                            ("Ha hecho huelga en los últimos 12 meses", 1.0)]):
+            s = d[(d.sexo == sexo) & (d.medida == medida)].set_index("afiliacion3").loc[grupos]
+            x = [k + (i - 0.5) * 0.38 for k in range(3)]
+            ax.bar(x, s["pct"], width=0.36, color=col, alpha=alfa, zorder=3 + j,
+                   label=f"{'Hombres' if sexo == 'Hombre' else 'Mujeres'} · {'alguna vez' if j == 0 else 'últimos 12 meses'}")
+            ax.errorbar(x, s["pct"], yerr=[s["pct"] - s["ic_inf"], s["ic_sup"] - s["pct"]], fmt="none",
+                        ecolor=TXT2, lw=0.8, capsize=2, zorder=5)
+            for xx, v in zip(x, s["pct"]):
+                ax.text(xx + 0.09, v - 2 if j == 0 else v / 2, coma(v, 0), ha="center", va="top" if j == 0 else "center",
+                        fontsize=7.5, color=TXT if j == 0 else SUP, zorder=6)
+    ax.set_xticks(range(3), ["Nunca afiliado/a", "Afiliado/a antes\n(n < 100 por sexo)", "Afiliado/a ahora"])
+    ax.set_ylabel("% de asalariados de 18-64 años", color=TXT2, fontsize=9)
+    ax.set_ylim(0, 118)
+    ax.set_yticks(range(0, 101, 20))
+    ax.legend(frameon=False, fontsize=8, ncol=4, loc="upper left", handlelength=1.2, columnspacing=1)
+    cerrar(fig, "hu_individual", "Quien está afiliado a un sindicato ha hecho más huelga, sea mujer u hombre",
+           "CIS 3490 (dic. 2024, serie B), asalariados de 18 a 64 años, peso PESO. Barras: IC 95 %. "
+           "Incluye huelgas generales.")
+
+    e = pd.read_csv(TABLAS / "hu_i5_ess_asociacion.csv")
+    e = e[e.universo == "Residentes 16+"]
+    fig, ax = lienzo(8, 4.6)
+    for sexo, col in [("Hombre", AZUL), ("Mujer", NARANJA)]:
+        for var, ls in [("wrkorg", "-"), ("volunfp", "--")]:
+            s = e[(e.sexo == sexo) & (e.variable == var)]
+            ax.fill_between(s.anio, s.ic_inf, s.ic_sup, color=col, alpha=0.12, lw=0)
+            ax.plot(s.anio, s.pct_asociacion, ls, color=col, marker="o", ms=4, lw=1.8,
+                    label=f"{'Mujeres' if sexo == 'Mujer' else 'Hombres'}" if var == "wrkorg" else None)
+    ax.axvline(2019, color=GRID, lw=1.2)
+    ax.text(2018.6, 28.5, "Trabajó en una\norganización o asociación", ha="right", fontsize=7.5, color=TXT2)
+    ax.text(2019.4, 28.5, "Voluntariado\n(otra pregunta)", ha="left", fontsize=7.5, color=TXT2)
+    ax.set_ylim(0, 30)
+    ax.set_ylabel("% de residentes de 16 y más años", color=TXT2, fontsize=9)
+    ax.legend(frameon=False, fontsize=8, loc="lower right")
+    cerrar(fig, "hu_asociacion_sexo", "La participación asociativa de las mujeres alcanza a la de los hombres",
+           "ESS rondas 1-11, España, peso pspwght. Bandas: IC 95 %. 2002-2018: wrkorg; 2020-2023: volunfp "
+           "(no comparables entre sí).")
+
+
 def main():
     GRAFICOS.mkdir(parents=True, exist_ok=True)
     actividad()
     mujeres()
     territorio()
     tiempo()
+    individual()
 
 
 if __name__ == "__main__":

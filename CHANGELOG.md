@@ -6,6 +6,7 @@
 
 ### Cruce con las huelgas
 - `src/cruce_huelgas/cruce.py` y `graficos.py`: cinco hipótesis sobre afiliación sindical, mujeres y huelga con las series de `huelgas-2026`.
+- `src/cruce_huelgas/individual.py`: H4 persona a persona con el CIS 3490 (afiliación, otras asociaciones y huelga por sexo) y participación asociativa por sexo en la ESS 2002-2023. Tablas `hu_i1` a `hu_i5` y gráficos `hu_individual.png` y `hu_asociacion_sexo.png`.
 - Informe [output/huelgas_afiliacion.md](output/huelgas_afiliacion.md), siete tablas `hu_*.csv` (+ `.md`) y cuatro gráficos `hu_*.png`.
 
 ### Web: serie CIS

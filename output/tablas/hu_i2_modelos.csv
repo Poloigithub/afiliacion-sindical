@@ -1,0 +1,85 @@
+y,modelo,n,termino,odds_ratio,or_inf,or_sup,p,efecto_afiliado_pp_total,efecto_afiliado_pp_mujeres,efecto_afiliado_pp_hombres
+huelga_alguna,M1 afiliación y sexo,1202,afiliación[T.Afiliado ahora],2.7781,1.8268,4.2247,0.0000,23.6291,23.5214,23.7209
+huelga_alguna,M1 afiliación y sexo,1202,afiliación[T.Afiliado antes],3.6513,1.9481,6.8437,0.0001,23.6291,23.5214,23.7209
+huelga_alguna,M1 afiliación y sexo,1202,mujer,1.0378,0.6869,1.5679,0.8602,23.6291,23.5214,23.7209
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,afiliación[T.Afiliado ahora],2.6076,1.7568,3.8706,0.0000,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,afiliación[T.Afiliado antes],3.4841,1.8707,6.4890,0.0001,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.35-44],1.0419,0.6163,1.7613,0.8783,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.45-54],1.0519,0.5747,1.9254,0.8696,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.55-64],1.2003,0.6892,2.0905,0.5189,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,estudios4[T.Primarios],0.6212,0.0823,4.6916,0.6444,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,estudios4[T.Secundarios],0.8302,0.4955,1.3910,0.4797,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,estudios4[T.Universitarios],0.8305,0.5270,1.3086,0.4233,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.5207,0.9734,2.3759,0.0656,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,ocupacion3[T.Manuales],1.1404,0.5854,2.2215,0.6994,22.0285,21.9341,22.1089
+huelga_alguna,"M2 + edad, estudios y ocupación",1202,mujer,1.0541,0.7354,1.5110,0.7742,22.0285,21.9341,22.1089
+huelga_alguna,M3 + otras asociaciones,1202,afiliación[T.Afiliado ahora],2.4922,1.6748,3.7085,0.0000,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,afiliación[T.Afiliado antes],3.4290,1.8600,6.3218,0.0001,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,grupo_edad[T.35-44],1.0141,0.6025,1.7068,0.9580,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,grupo_edad[T.45-54],1.0051,0.5621,1.7973,0.9863,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,grupo_edad[T.55-64],1.1497,0.6658,1.9853,0.6168,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,estudios4[T.Primarios],0.5359,0.0793,3.6219,0.5223,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,estudios4[T.Secundarios],0.8249,0.4874,1.3962,0.4735,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,estudios4[T.Universitarios],0.8231,0.5122,1.3228,0.4213,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.3643,0.8720,2.1345,0.1737,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,ocupacion3[T.Manuales],1.1890,0.6192,2.2831,0.6030,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,otras asociaciones[T.Dos o más],1.4336,0.9357,2.1965,0.0980,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,otras asociaciones[T.Una],1.5788,0.9116,2.7343,0.1031,20.8948,20.7925,20.9820
+huelga_alguna,M3 + otras asociaciones,1202,mujer,1.0313,0.7171,1.4833,0.8679,20.8948,20.7925,20.9820
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado ahora],2.5111,1.4665,4.2997,0.0008,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado antes],1.8369,0.8370,4.0312,0.1294,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.35-44],1.0193,0.6084,1.7078,0.9420,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.45-54],1.0098,0.5663,1.8006,0.9736,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.55-64],1.1409,0.6667,1.9523,0.6307,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,estudios4[T.Primarios],0.5195,0.0784,3.4418,0.4972,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,estudios4[T.Secundarios],0.8192,0.4855,1.3822,0.4549,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,estudios4[T.Universitarios],0.7960,0.4979,1.2728,0.3408,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.3911,0.8894,2.1758,0.1480,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,ocupacion3[T.Manuales],1.1910,0.6277,2.2600,0.5927,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,otras asociaciones[T.Dos o más],1.4492,0.9444,2.2238,0.0895,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,otras asociaciones[T.Una],1.5397,0.8923,2.6570,0.1210,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,mujer,0.9041,0.5740,1.4242,0.6638,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado ahora]:mujer,0.9927,0.4471,2.2043,0.9857,20.9736,21.1162,20.8521
+huelga_alguna,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado antes]:mujer,4.4200,1.4216,13.7425,0.0102,20.9736,21.1162,20.8521
+huelga_12m,M1 afiliación y sexo,1202,afiliación[T.Afiliado ahora],3.3315,1.9107,5.8089,0.0000,14.2204,16.1044,12.6158
+huelga_12m,M1 afiliación y sexo,1202,afiliación[T.Afiliado antes],1.6488,0.7854,3.4614,0.1863,14.2204,16.1044,12.6158
+huelga_12m,M1 afiliación y sexo,1202,mujer,1.4185,0.8494,2.3689,0.1815,14.2204,16.1044,12.6158
+huelga_12m,"M2 + edad, estudios y ocupación",1202,afiliación[T.Afiliado ahora],4.1926,2.4295,7.2354,0.0000,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,afiliación[T.Afiliado antes],2.0124,0.9521,4.2534,0.0670,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.35-44],0.5083,0.2544,1.0157,0.0554,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.45-54],0.3390,0.1793,0.6412,0.0009,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,grupo_edad[T.55-64],0.2168,0.0894,0.5256,0.0007,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,estudios4[T.Primarios],0.0000,0.0000,0.0000,0.0000,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,estudios4[T.Secundarios],0.5895,0.2654,1.3094,0.1943,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,estudios4[T.Universitarios],0.5596,0.3204,0.9775,0.0414,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.1203,0.5779,2.1718,0.7367,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,ocupacion3[T.Manuales],1.3483,0.5208,3.4904,0.5381,16.2328,18.2948,14.4766
+huelga_12m,"M2 + edad, estudios y ocupación",1202,mujer,1.5176,0.8801,2.6170,0.1335,16.2328,18.2948,14.4766
+huelga_12m,M3 + otras asociaciones,1202,afiliación[T.Afiliado ahora],4.1435,2.3638,7.2632,0.0000,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,afiliación[T.Afiliado antes],1.9547,0.9139,4.1805,0.0840,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,grupo_edad[T.35-44],0.4980,0.2492,0.9952,0.0484,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,grupo_edad[T.45-54],0.3297,0.1745,0.6230,0.0006,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,grupo_edad[T.55-64],0.2106,0.0863,0.5138,0.0006,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,estudios4[T.Primarios],0.0000,0.0000,0.0000,0.0000,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,estudios4[T.Secundarios],0.5909,0.2683,1.3017,0.1917,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,estudios4[T.Universitarios],0.5398,0.3026,0.9629,0.0368,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.0669,0.5601,2.0320,0.8439,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,ocupacion3[T.Manuales],1.3378,0.5068,3.5313,0.5567,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,otras asociaciones[T.Dos o más],1.2344,0.6569,2.3195,0.5129,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,otras asociaciones[T.Una],0.8834,0.3970,1.9656,0.7613,16.0639,18.1292,14.3048
+huelga_12m,M3 + otras asociaciones,1202,mujer,1.5297,0.8844,2.6456,0.1284,16.0639,18.1292,14.3048
+huelga_12m,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado ahora],4.5652,2.0872,9.9850,0.0001,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado antes],0.7350,0.1988,2.7173,0.6444,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.35-44],0.4866,0.2471,0.9581,0.0372,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.45-54],0.3197,0.1678,0.6091,0.0005,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,grupo_edad[T.55-64],0.2002,0.0790,0.5074,0.0007,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,estudios4[T.Primarios],0.0000,0.0000,0.0000,0.0000,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,estudios4[T.Secundarios],0.5981,0.2697,1.3265,0.2060,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,estudios4[T.Universitarios],0.5252,0.2915,0.9461,0.0320,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,"ocupacion3[T.Directivos, profesionales y técnicos]",1.0968,0.5798,2.0749,0.7764,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,ocupacion3[T.Manuales],1.3899,0.5221,3.7002,0.5099,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,otras asociaciones[T.Dos o más],1.2620,0.6722,2.3690,0.4690,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,otras asociaciones[T.Una],0.8729,0.4030,1.8910,0.7304,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,mujer,1.3738,0.5982,3.1554,0.4541,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado ahora]:mujer,0.8495,0.2846,2.5350,0.7699,16.2913,16.2709,16.3087
+huelga_12m,M4 = M3 + afiliación × sexo,1202,afiliación[T.Afiliado antes]:mujer,4.6013,0.9112,23.2337,0.0647,16.2913,16.2709,16.3087
