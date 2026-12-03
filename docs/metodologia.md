@@ -177,6 +177,34 @@ Las tasas por grupo se dan agregadas (2002–2023) y por **periodo**: 2002–201
 
 **Universos:** asalariados de 18 a 64 años, salvo los motivos, que usan a toda la población de 18 años o más (439 afiliados y 483 antiguos afiliados). En la Comunitat Valenciana solo se publica la participación activa, marcada como n < 100.
 
+## Serie CIS
+
+Scripts en `src/cis_serie/` (`00_inventario.py` a `04_graficos.py`). Tablas `cis_serie_*.csv`.
+
+**Estudios y series** (clasificación validada por el usuario el 2026-12-03). Solo se unen en una serie los estudios con la misma pregunta, el mismo modo y el mismo universo:
+
+| Serie | Estudios | Pregunta | Modo | Universo muestral |
+|---|---|---|---|---|
+| **A1** | 3005 (nov. 2013), 3195 (nov. 2017) | Batería de asociaciones: pertenece y participa / pertenece sin participar / perteneció en los últimos 12 meses / en un pasado más lejano / nunca | Presencial en domicilio | Nacionalidad española, 18+ |
+| **A2** | 3462 (may.-jul. 2024), 3506 (mar.-may. 2025) | «¿Está usted afiliado/a en la actualidad a alguna organización sindical, o lo ha estado en el pasado?» | Autoadministrado (internet 78 %, papel 22 %) | Residentes, 18+ |
+| **B** (aparte) | 3135 (abr.-jun. 2016) | La pregunta de A2 | Presencial | Residentes, 18+ |
+| **B** (aparte) | 3490 (dic. 2024) | Batería con una sola categoría de «pasado» | Telefónico (CATI) | Residentes, 18+ |
+| **C** (fuera) | 3436 (ene. 2024) | Mención espontánea de «Sindicatos» entre las asociaciones a las que pertenece o perteneció | Telefónico (CATI) | Residentes, 18+ |
+
+**Medidas.** Afiliación actual (en A1 y 3490, «pertenece», participe o no) y afiliación alguna vez (actual o pasada). N.C. queda fuera del denominador.
+
+**Universo principal:** personas que trabajan, asalariadas, de 18 a 64 años. En los barómetros la situación profesional se pregunta también a parados y jubilados por su último empleo; por eso se exige además «trabaja». Las personas en prácticas o becarias no cuentan. Universo de referencia: toda la población de 18 años y más.
+
+**Ponderación:** la de la ficha técnica de cada estudio (ver la tabla de [variables](variables.md#serie-cis-cis_serieparquet)). 3005 y 3195 no tienen peso. En 3462 y 3506 se usa `PESOFIN`, que corrige además por sexo, edad y estudios.
+
+**Intervalos:** IC 95 % de Wilson con n efectivo de Kish, igual que en la ESS. Aviso `n<100` en toda celda con menos de 100 casos.
+
+**Agrupación.** Dentro de cada serie A los dos estudios se agrupan para las tasas por grupo y el perfil, con sus pesos tal cual (todos tienen media 1). No se agrupa nunca entre series ni con los estudios B.
+
+**Comunitat Valenciana:** solo con 100 o más asalariados de 18 a 64 en la comunidad, lo que deja 3462 en A2 (101 válidos), 3490 en B y 3436 en C. Peso `PESOCCAA` donde existe; en 3462, `PESOFIN`.
+
+**Validación:** antes de calcular, `02_tasas.py` reproduce los marginales publicados por el CIS y se detiene si alguno se desvía más de 0,5 puntos ([validacion.md](validacion.md#serie-cis)).
+
 ## Web (paso 10)
 
 `src/10_web.py` reúne en `web/datos.js` las cifras de las tablas de `output/tablas/`, sin recalcular nada. `web/index.html`, `web/graficos.js` (gráficos SVG propios, sin dependencias) y `web/app.js` las dibujan.

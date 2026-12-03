@@ -12,3 +12,7 @@ echo "== 00_comprobar_datos (informativo: no detiene el pipeline si falta el ISS
 for s in 01_load_ess 03_load_cis 04_tasas 05_tipologia 06_cv 07_espana_detalle 08_europa 09_cis_politica 10_web; do
   echo "== $s"; "$PY" "$s.py"
 done
+
+for s in 00_inventario 01_armonizar 02_tasas 03_perfil 04_graficos; do
+  echo "== cis_serie/$s"; "$PY" "cis_serie/$s.py" > /dev/null
+done

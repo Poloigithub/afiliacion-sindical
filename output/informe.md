@@ -126,6 +126,40 @@ Los resultados completos, con gráficos interactivos, están en la [web](https:/
   - La mediana europea cae del 29,7 % al 16,5 %.
   - La brecha de género española es nula; las de edad y sector siguen la pauta europea.
 
+## 5 ter. Serie CIS (2013-2025)
+
+Siete estudios del CIS con pregunta de afiliación, clasificados según su pregunta y su modo ([metodología](../docs/metodologia.md#serie-cis)). Solo forman serie los que comparten pregunta, modo y universo; los demás se publican aparte. Las cifras publicadas por el CIS se reproducen con una diferencia máxima de 0,05 puntos ([validación](../docs/validacion.md#serie-cis)).
+
+**Afiliación actual, asalariados ocupados de 18 a 64 años** ([cis_serie_tasas](tablas/cis_serie_tasas.md), [cis_serie_tasas_b](tablas/cis_serie_tasas_b.md)):
+
+| Serie | Estudio | Campo | Tasa | IC 95 % | n | Peso |
+|---|---|---|---|---|---|---|
+| A1 · batería, presencial | 3005 | nov. 2013 | 15,7 % | 13,2–18,5 | 740 | ninguno |
+| A1 | 3195 | nov. 2017 | 15,0 % | 12,8–17,4 | 922 | ninguno |
+| A2 · pregunta directa, autoadministrada | 3462 | may.-jul. 2024 | 23,1 % | 20,1–26,5 | 886 | `PESOFIN` |
+| A2 | 3506 | mar.-may. 2025 | 19,5 % | 16,5–22,9 | 766 | `PESOFIN` |
+| B (aparte) · pregunta directa, presencial | 3135 | abr.-jun. 2016 | 15,5 % | 12,9–18,5 | 679 | `PESO2` |
+| B (aparte) · batería, telefónica | 3490 | dic. 2024 | 23,3 % | 19,6–27,4 | 1.276 | `PESO` |
+
+![Serie CIS](graficos/cis_serie_tasas.png)
+
+- **A1 es estable:** 15,7 % y 15,0 %. El 3135, presencial, da lo mismo en 2016 (15,5 %).
+- **A2 da más:** 23,1 % y 19,5 %. Los intervalos de los dos años se solapan, así que la bajada de 2025 no es concluyente.
+- **El salto entre A1 y A2 no se puede leer como una subida de la afiliación**: cambian a la vez la pregunta, el modo, el universo (A1 solo entrevista a españoles) y el periodo. La ESS presencial de 2023 da 15,8 %, y su ronda autocumplimentada de 2020, 21,0 %.
+- **Alguna vez afiliados:** 26 % y 23 % en A1, 35 % en A2.
+
+**Por grupos** (series agrupadas: A1 2013+2017 y A2 2024+2025; [cis_serie_grupos](tablas/cis_serie_grupos.md)):
+- **Sector:** el público triplica al privado en A1 (31,1 % frente a 10,6 %) y lo duplica en A2 (35,5 % frente a 16,5 %).
+- **Edad:** la tasa sube con la edad. De 55 a 64 años, 24,6 % en A1 y 32,7 % en A2. Por debajo de 25 no llega al 8 %, con menos de 100 casos.
+- **Contrato** (solo A1): indefinidos 17,6 %, temporales 8,4 %.
+- **Sexo:** diferencias dentro del margen de error en las dos series (A1: hombres 16,4 %, mujeres 14,1 %; A2: 20,1 % y 22,9 %).
+
+![Grupos](graficos/cis_serie_grupos.png)
+
+**Perfil** ([cis_serie_perfil](tablas/cis_serie_perfil.md)): el sector público reúne el 47 % de los afiliados en A1 y el 43 % en A2, frente al 23 % y el 26 % de los asalariados. Los de 55 a 64 años pasan del 19 % de los afiliados en A1 al 26 % en A2.
+
+**Comunitat Valenciana:** solo llega a 100 asalariados en 3462 (A2): 28,5 %, con un intervalo muy amplio (19,5–39,6; n = 101). En 3490 (B), 25,8 % (n = 163). Ninguna se aparta de la media española.
+
 ## 6. Diferencias con los estudios originales
 
 | Estudio | Qué se reproduce | Diferencias y por qué |

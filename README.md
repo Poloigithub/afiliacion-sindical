@@ -79,6 +79,16 @@ Ediciones usadas (las sumas SHA-256 están en `data/raw/ess/SHA256SUMS` de la co
 cd data/raw/cis && unzip -oq MD3490.zip -d 3490
 ```
 
+### CIS: serie de afiliación (3005, 3135, 3195, 3436, 3462, 3506)
+
+1. En el Catálogo de estudios del CIS (<https://www.cis.es/es/estudios/catalogo>), busca cada estudio por su número.
+2. En su ficha, pulsa **Fichero datos**, rellena el formulario (correo obligatorio, objeto de la solicitud y aceptación de condiciones) y descarga `MD<código>.zip`.
+3. Déjalo en `data/raw/cis/<código>/` y descomprímelo en `data/raw/cis/<código>/datos/`:
+
+```bash
+cd data/raw/cis && for c in 3005 3135 3195 3436 3462 3506; do unzip -oq $c/MD$c.zip -d $c/datos; done
+```
+
 ### ISSP (GESIS)
 
 **No se usa por ahora.** Las condiciones de uso de GESIS (versión del 04-02-2026, §4) prohíben procesar sus datos con sistemas de IA, y este proyecto se ha desarrollado con Claude. Los estudios identificados son ZA8797, ZA10000 y ZA10020; el detalle está en [docs/fuentes.md](docs/fuentes.md) y [docs/decisiones.md](docs/decisiones.md).
@@ -93,7 +103,7 @@ Para ver qué microdatos encuentra el pipeline:
 
 ## Ejecución
 
-Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el `02` (ISSP, bloqueado): `00` (informativo) y de `01` a `10`.
+Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el `02` (ISSP, bloqueado): `00` (informativo), de `01` a `10` y la serie CIS (`src/cis_serie/`).
 
 ```bash
 ./run_pipeline.sh
@@ -112,6 +122,11 @@ Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el 
 | `src/08_europa.py` | Comparación europea | `output/tablas/eu_*.csv`, `output/graficos/eu_ranking_2023.png` |
 | `src/09_cis_politica.py` | CIS: participación, motivos y voto | `output/tablas/cis_politica.csv` |
 | `src/10_web.py` | Datos de la web | `web/datos.js` |
+| `src/cis_serie/00_inventario.py` | Serie CIS: inventario | `output/tablas/cis_serie_inventario.csv`, `cis_serie_reproduccion.csv` |
+| `src/cis_serie/01_armonizar.py` | Serie CIS: armonización | `data/interim/cis_serie.parquet` |
+| `src/cis_serie/02_tasas.py` | Serie CIS: validación y tasas | `output/tablas/cis_serie_validacion.csv`, `cis_serie_tasas*.csv`, `cis_serie_grupos*.csv` |
+| `src/cis_serie/03_perfil.py` | Serie CIS: perfil del afiliado | `output/tablas/cis_serie_perfil*.csv` |
+| `src/cis_serie/04_graficos.py` | Serie CIS: gráficos | `output/graficos/cis_serie_*.png` |
 
 Scripts de exploración (fuera del pipeline, sirven para reproducir las cifras provisionales de la documentación):
 

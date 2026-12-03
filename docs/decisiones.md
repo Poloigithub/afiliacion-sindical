@@ -6,6 +6,14 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 
 ---
 
+### 2026-12-03 · Serie CIS, pasos 2 a 4: tasas, perfil y gráficos
+
+- **Series A agrupadas:** para las tasas por grupo y el perfil se juntan los dos estudios de cada serie A (A1: 3005+3195; A2: 3462+3506). Comparten pregunta, modo y universo, y así casi todas las celdas pasan de 100 casos. Las tasas por estudio se publican también.
+- **Estudios B** en tablas propias (`*_b.csv`) y como puntos huecos sin línea en el gráfico. **A1 y A2 no se unen** con una línea.
+- **Comunitat Valenciana** solo donde hay 100 o más asalariados de 18 a 64: 3462, 3490 y 3436.
+- **N.C.** fuera del denominador en las tasas, dentro en la validación, que reproduce cómo publica el CIS.
+- **Lectura:** el salto de A1 (15 %) a A2 (19-23 %) no se interpreta como una subida, porque cambian pregunta, modo, universo y periodo a la vez.
+
 ### 2026-12-03 · Serie CIS, paso 0: inventario **[consulta]**
 
 - **Qué:** `src/cis_serie/00_inventario.py` documenta los estudios 3005, 3135, 3195, 3436, 3462 y 3506 (y 3490 como candidato) y reproduce sus marginales publicados. Tablas `cis_serie_inventario.csv` y `cis_serie_reproduccion.csv`.

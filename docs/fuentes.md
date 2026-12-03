@@ -62,6 +62,24 @@ Los DOI pendientes se copiarán de la página de cada fichero en el portal: se v
 
 El planteamiento inicial hablaba del «CIS 3436 (enero 2024)» como barómetro. El barómetro de enero de 2024 es el **3435**, y su cuestionario (`Cues3435.pdf`) **no incluye ninguna pregunta de afiliación sindical**, así que se descartó. El 3436 sí existe, pero es «Tendencias de asociacionismo en España», con una medida espontánea de pertenencia pasada o presente. Ver [decisiones.md](decisiones.md).
 
+## CIS: estudios de la serie de afiliación
+
+Descargados el 2026-12-02 y 2026-12-03 desde la ficha de cada estudio en <https://www.cis.es/es/estudios/catalogo> («Fichero datos», con el mismo formulario que el 3490). Los documentos públicos (cuestionario, ficha técnica y resultados) se obtuvieron con la API de datos.gob.es (publicador `EA0040772`). Condiciones de uso: las del 3490. Sumas SHA-256 en `data/raw/cis/SHA256SUMS` de la copia local.
+
+| Estudio | Título | Campo | Modo (ficha técnica) | n | Peso | Fichero |
+|---|---|---|---|---|---|---|
+| 3005 | Barómetro de noviembre 2013 | 1-13 nov. 2013 | Personal en domicilio | 2.472 | No procede | `MD3005.zip` |
+| 3135 | Los ciudadanos y el Estado / Orientaciones hacia el trabajo (ISSP) | 11 abr.-29 jun. 2016 | Personal en domicilio | 1.834 | `PESO2` | `MD3135.zip` |
+| 3195 | Barómetro de noviembre 2017 | 1-15 nov. 2017 | Personal en domicilio | 2.482 | No procede | `MD3195.zip` |
+| 3436 | Tendencias de asociacionismo en España | 11-23 ene. 2024 | Telefónica (CATI) | 5.973 | `PESO`, `PESOCCAA` | `MD3436.zip` |
+| 3462 | Encuesta Social General Española 2024 / Salud II (ISSP) | 6 may.-30 jul. 2024 | Autoadministrada: 1.603 internet, 456 papel | 2.059 | `PESOFIN` | `MD3462.zip` |
+| 3506 | Encuesta Social General Española 2024 (II) / Familia y género IV (ISSP) | 13 mar.-25 may. 2025 | Autoadministrada: 1.343 internet, 379 papel | 1.722 | `PESOFIN` | `MD3506.zip` |
+
+3005 y 3195 entrevistan solo a población de nacionalidad española; el resto, a residentes. Cada `.zip` se descomprime en `data/raw/cis/<código>/datos/`. Inventario completo: [cis_serie_inventario.md](../output/tablas/cis_serie_inventario.md).
+
+**Cita** (ejemplo):
+> Centro de Investigaciones Sociológicas (2025). *Encuesta Social General Española 2024 (II)* (Estudio 3506) [Microdatos]. Madrid: CIS. Origen de los datos: Centro de Investigaciones Sociológicas.
+
 ## ISSP: International Social Survey Programme (no usado)
 
 | Campo | Valor (fichas de GESIS Search) |

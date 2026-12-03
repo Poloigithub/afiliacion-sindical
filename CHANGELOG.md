@@ -4,6 +4,12 @@
 
 ## 2026-12-03
 
+### Serie CIS, pasos 2 a 4: tasas, perfil y gráficos
+- `src/cis_serie/02_tasas.py`: validación frente a lo publicado (16 cifras, diferencia máxima 0,05 puntos) y tasas de afiliación actual y alguna vez por estudio, universo, Comunitat Valenciana y grupo. Series A y estudios B en tablas separadas.
+- `src/cis_serie/03_perfil.py`: composición de los afiliados frente a los asalariados.
+- `src/cis_serie/04_graficos.py`: `cis_serie_tasas.png` y `cis_serie_grupos.png`.
+- Siete tablas nuevas con su `.md`; secciones en `docs/metodologia.md`, `docs/fuentes.md`, `docs/validacion.md`, `README.md` (descarga y ejecución) y `output/informe.md` (5 ter). `run_pipeline.sh` ejecuta la serie.
+
 ### Serie CIS, paso 0: inventario
 - Descargados los microdatos de los estudios CIS 3005, 3135, 3195, 3436, 3462 y 3506 (no se versionan).
 - `src/cis_serie/00_inventario.py`: inventario de pregunta, universo, modo, n, peso y variables por estudio, y reproducción de los marginales publicados (desviación 0,0 en los 6).

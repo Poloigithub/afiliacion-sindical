@@ -84,7 +84,7 @@ Asalariados ocupados con la ESS (16–64 años, `pspwght`) y asalariados con el 
 
 ## Serie CIS
 
-*Paso 0, 2026-12-03.* Marginales publicados por el CIS para la pregunta de afiliación, sobre toda la muestra (N.C. incluido). Script `src/cis_serie/00_inventario.py`, tabla [cis_serie_reproduccion.csv](../output/tablas/cis_serie_reproduccion.md). Umbral de parada de la serie: **0,5 puntos**.
+*Pasos 0 y 3, 2026-12-03.* Marginales publicados por el CIS para la pregunta de afiliación, sobre toda la muestra (N.C. incluido). Se comprueban dos veces: con los ficheros originales (`src/cis_serie/00_inventario.py`, [cis_serie_reproduccion](../output/tablas/cis_serie_reproduccion.md)) y con el fichero armonizado (`src/cis_serie/02_tasas.py`, [cis_serie_validacion](../output/tablas/cis_serie_validacion.md)), que se detiene si algo se desvía. Umbral de parada de la serie: **0,5 puntos**. Las 16 cifras dan OK; la diferencia máxima es de 0,05 puntos.
 
 | Estudio | Publicado | Obtenido | Peso | Diferencia |
 |---|---|---|---|---|
@@ -96,3 +96,14 @@ Asalariados ocupados con la ESS (16–64 años, `pspwght`) y asalariados con el 
 | 3506 (2025) | 11,7 / 19,2 / 67,7 | 11,7 / 19,2 / 67,7 | `PESOFIN` | 0,0 |
 
 En 3135 sin ponderar sale 7,9 / 13,2 / 78,7; la publicación usa `PESO2`. En 3462 y 3506, `PESO` (sin la corrección por sexo, edad y estudios) daría 12,8 y 12,5 en lugar de 12,1 y 11,7.
+
+**Coherencia con lo ya calculado:** el 3490 da en la serie CIS lo mismo que en el pipeline principal (`src/06_cv.py`): España 23,3 % y Comunitat Valenciana 25,8 %.
+
+**Comparación orientativa con la ESS** (asalariados ocupados, 16-64 en la ESS y 18-64 en el CIS; no es una validación porque cambian pregunta y modo):
+
+| Año | CIS | ESS |
+|---|---|---|
+| 2013-2018 | A1 2013: 15,7 %; B 3135 2016: 15,5 %; A1 2017: 15,0 % | 2014: 18,9 %; 2016: 17,1 %; 2018: 18,9 % (cara a cara) |
+| 2020-2025 | A2 2024: 23,1 %; B 3490 2024: 23,3 %; A2 2025: 19,5 % | 2020: 21,0 % (autocumplimentado); 2023: 15,8 % (cara a cara) |
+
+Los modos sin entrevistador en persona (autoadministrado, ESS10 autocumplimentado) dan cifras más altas que los presenciales. El 3490, telefónico, también. No se puede separar el cambio real del efecto del modo.
