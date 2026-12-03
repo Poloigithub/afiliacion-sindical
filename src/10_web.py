@@ -241,6 +241,50 @@ def main() -> None:
                             "a3": val("Afiliados", "2020-2023", v, c), "s3": val("Todos los asalariados", "2020-2023", v, c)}
                            for n, v, c in rasgos]
 
+    # Serie CIS (src/cis_serie/): tasas por estudio, grupos de las series A agrupadas y perfil
+    ct = pd.concat([leer("cis_serie_tasas"), leer("cis_serie_tasas_b")])
+    ct["estudio"] = ct["estudio"].astype(str)
+    sel = ct[(ct.ambito == "España") & (ct.universo == "Asalariados 18-64") & (ct.medida == "Actual")]
+    filas_cis = [("A1", "3005", "Batería, presencial · nov. 2013"), ("A1", "3195", "Batería, presencial · nov. 2017"),
+                 ("A2", "3462", "Pregunta directa, autoadm. · 2024"), ("A2", "3506", "Pregunta directa, autoadm. · 2025"),
+                 ("B", "3135", "Pregunta directa, presencial · 2016"), ("B", "3490", "Batería, telefónica · dic. 2024")]
+    color_serie = {"A1": 0, "A2": 1, "B": 2}
+    D["cis_serie"] = []
+    for s, e, txt in filas_cis:
+        f = sel[sel.estudio == e].iloc[0]
+        D["cis_serie"].append(dict(barra(f, etiqueta=f"{s} · {txt}"), col=color_serie[s], hueco=s == "B",
+                                   extra=f"CIS {e} · peso {f['peso_usado']}"))
+    cg = leer("cis_serie_grupos")
+    cg = cg[(cg.medida == "Actual") & cg.estudio.str.contains("agrupada")]
+    D["cis_grupos"] = {}
+    for var in ["Sector", "Edad", "Sexo", "Estudios", "Ocupación", "Contrato", "Jornada"]:
+        g = cg[cg.variable == var]
+        cats = list(dict.fromkeys(g.categoria))
+        D["cis_grupos"][var] = {"categorias": cats, "series": [
+            {"nombre": nombre, "valores": [barra(r.iloc[0]) if len(r := g[(g.serie == s) & (g.categoria == c)]) else None
+                                          for c in cats]}
+            for s, nombre in [("A1", "A1 · 2013 y 2017"), ("A2", "A2 · 2024 y 2025")]]}
+    cp = leer("cis_serie_perfil")
+    cp = cp[cp.estudio.str.contains("agrupada")]
+    def pct_cis(s, col, var, cat):
+        r = cp[(cp.serie == s) & (cp.variable == var) & (cp.categoria == cat)]
+        return num(r[col].iloc[0]) if len(r) else None
+    rasgos_cis = [("Sector público", "Sector", "Público"), ("55 a 64 años", "Edad", "55-64"),
+                  ("Menores de 35 años", "Edad", None), ("Mujeres", "Sexo", "Mujer"),
+                  ("Estudios superiores", "Estudios", "Superiores"), ("Ocupaciones manuales", "Ocupación", "Manuales"),
+                  ("Contrato temporal", "Contrato", "Temporal"), ("Jornada parcial", "Jornada", "Parcial")]
+    D["cis_perfil"] = []
+    for nombre, var, cat in rasgos_cis:
+        fila = {"rasgo": nombre}
+        for s in ["A1", "A2"]:
+            for col, k in [("pct_afiliados", "af"), ("pct_asalariados", "as")]:
+                if cat is None:  # menores de 35 = 18-24 + 25-34
+                    vs = [pct_cis(s, col, var, c) for c in ["18-24", "25-34"]]
+                    fila[f"{k}_{s}"] = num(sum(vs)) if None not in vs else None
+                else:
+                    fila[f"{k}_{s}"] = pct_cis(s, col, var, cat)
+        D["cis_perfil"].append(fila)
+
     # 12. Tipología
     tc = leer("tipologia_clusters")
     tc = tc[(tc.version == "replica") & tc.elegido]

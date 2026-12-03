@@ -203,6 +203,8 @@ Scripts en `src/cis_serie/` (`00_inventario.py` a `04_graficos.py`). Tablas `cis
 
 **Comunitat Valenciana:** solo con 100 o más asalariados de 18 a 64 en la comunidad, lo que deja 3462 en A2 (101 válidos), 3490 en B y 3436 en C. Peso `PESOCCAA` donde existe; en 3462, `PESOFIN`.
 
+**En la web** (sección 2) los estudios se dibujan como puntos con su intervalo, sin líneas que los unan: color por serie y punto vacío para los estudios B.
+
 **Validación:** antes de calcular, `02_tasas.py` reproduce los marginales publicados por el CIS y se detiene si alguno se desvía más de 0,5 puntos ([validacion.md](validacion.md#serie-cis)).
 
 ## Web (paso 10)

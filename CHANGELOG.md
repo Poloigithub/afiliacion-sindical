@@ -4,6 +4,11 @@
 
 ## 2026-12-03
 
+### Web: serie CIS
+- Nueva sección «2. El CIS de 2013 a 2025»: tasa por estudio (series A1 y A2 en color, estudios B como puntos vacíos y sin unir), tasas por grupo de las series agrupadas y tabla de perfil. Las secciones siguientes se renumeran (3 a 14) y se corrigen las referencias cruzadas.
+- `src/10_web.py`: bloques `cis_serie`, `cis_grupos` y `cis_perfil`. `web/graficos.js`: el gráfico de puntos admite color por punto y punto vacío.
+- Introducción y metodología de la web actualizadas con la serie CIS.
+
 ### Serie CIS, pasos 2 a 4: tasas, perfil y gráficos
 - `src/cis_serie/02_tasas.py`: validación frente a lo publicado (16 cifras, diferencia máxima 0,05 puntos) y tasas de afiliación actual y alguna vez por estudio, universo, Comunitat Valenciana y grupo. Series A y estudios B en tablas separadas.
 - `src/cis_serie/03_perfil.py`: composición de los afiliados frente a los asalariados.

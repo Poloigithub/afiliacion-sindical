@@ -1,6 +1,6 @@
 /* Gráficos SVG de la web (sin dependencias).
  * Tipos: lineas (con banda de IC), barras (horizontales con IC), grupos (barras agrupadas),
- * puntos (ranking o efectos con IC). Todos con tooltip al pasar el ratón o tocar.
+ * puntos (ranking o efectos con IC; color por punto con `col` y punto vacío con `hueco`). Todos con tooltip al pasar el ratón o tocar.
  * Datos: window.DATOS (web/datos.js), generado por src/10_web.py. */
 (function () {
   const NS = "http://www.w3.org/2000/svg";
@@ -225,13 +225,14 @@
       const y0 = m.t + i * fila, y = y0 + sube + (fila - sube) / 2;
       const g = el("g", { class: "barra" }, svg);
       el("rect", { x: 0, y: y0, width: ancho, height: fila, fill: "transparent" }, g);
-      const c = d.destacar ? color(1) : color(0);
+      const c = d.destacar ? color(1) : color(d.col ?? 0);
       const clase = "etiqueta" + (d.destacar ? " destacada" : "");
       if (arriba) texto(g, m.l, y0 + 12, d.l, { class: clase });
       else texto(g, m.l - 8, y + 4, d.l, { class: clase, "text-anchor": "end" });
       if (d.lo != null) el("line", { x1: X(Math.max(d.lo, vmin)), x2: X(Math.min(d.hi, vmax)), y1: y, y2: y, stroke: c, "stroke-opacity": 0.45, "stroke-width": 2.5 }, g);
-      el("circle", { cx: X(d.v), cy: y, r: d.destacar ? 6 : 4.5, fill: c, "fill-opacity": d.w ? 0.35 : 1,
-        stroke: css("--fondo"), "stroke-width": 1.5 }, g);
+      // d.hueco: punto vacío (estudio fuera de la serie principal)
+      el("circle", { cx: X(d.v), cy: y, r: d.destacar ? 6 : 4.5, fill: d.hueco ? css("--fondo") : c, "fill-opacity": d.w ? 0.35 : 1,
+        stroke: d.hueco ? c : css("--fondo"), "stroke-width": d.hueco ? 2 : 1.5 }, g);
       texto(g, X(Math.max(d.v, d.hi ?? d.v)) + 7, y + 4, (o.signo && d.v > 0 ? "+" : "") + fmt(d.v, o.dec ?? 1) + (o.unidad ?? ""),
         { class: "valor pequeno" + (d.destacar ? " destacada" : "") });
       const html = `<b>${d.l}</b><br>${o.que || "Valor"}: <b>${(o.signo && d.v > 0 ? "+" : "") + fmt(d.v, o.dec ?? 1)}${o.unidad ?? ""}</b>` +

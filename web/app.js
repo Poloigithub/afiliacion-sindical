@@ -27,6 +27,16 @@
     // 1. Evolución
     G.lineas($("g-evolucion"), D.evolucion, { cortes: [2012], xticks: [2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2023],
       marcas: [{ x: 2020, t: "autocumpl." }], ymax: 25, etiqueta: "Evolución de la afiliación sindical en España" });
+    // Serie CIS
+    G.puntos($("g-cis-serie"), D.cis_serie, { min: 0, max: 35, paso: 5, unidad: " %", que: "Afiliados", izq: 290, fila: 26, ref: -1 });
+    botones("b-cis-grupos", Object.keys(D.cis_grupos).map((k) => [k, k]), (k) => {
+      const d = D.cis_grupos[k];
+      G.grupos($("g-cis-grupos"), { categorias: d.categorias, series: d.series.map((s) => ({ nombre: s.nombre,
+        valores: s.valores.map((v) => v || { v: null }) })) }, { izq: 200, max: 45 });
+    });
+    const pc = (v) => (v == null ? "—" : fmt(v) + " %");
+    tabla("t-cis-perfil", ["Rasgo", "Afiliados A1", "Asalariados A1", "Afiliados A2", "Asalariados A2"],
+      D.cis_perfil.map((r) => [r.rasgo, `<b>${pc(r.af_A1)}</b>`, pc(r.as_A1), `<b>${pc(r.af_A2)}</b>`, pc(r.as_A2)]));
     // 2. Desafiliación
     G.lineas($("g-desafiliacion"), D.desafiliacion, { cortes: [2012], ymax: 25,
       xticks: [2002, 2006, 2010, 2014, 2018, 2023], etiqueta: "Afiliados actuales y antiguos" });
