@@ -140,6 +140,43 @@ El 3490 **no tiene** tipo de contrato, jornada ni sector público/privado.
 
 **Comparabilidad con la ESS.** La pregunta del CIS es sobre pertenencia a «un sindicato» dentro de una batería de asociaciones; la de la ESS es sobre «trade union or similar organisation». Además, el universo del CIS empieza a los 18 años.
 
+## Serie CIS (`cis_serie.parquet`)
+
+Script `src/cis_serie/01_armonizar.py`. Inventario de origen en [cis_serie_inventario.md](../output/tablas/cis_serie_inventario.md).
+
+| Concepto | 3005 | 3195 | 3135 | 3462 | 3506 | 3490 | 3436 |
+|---|---|---|---|---|---|---|---|
+| Serie | A1 | A1 | B | A2 | A2 | B | C |
+| Afiliación | `P1102` | `P1102` | `P88` | `UNION_1` | `UNION_1` | `ASOCIACIONES_2` | `P1A_13` |
+| Actual | 1, 2 | 1, 2 | 1 | 1 | 1 | 1, 2 | — |
+| Pasado | 3, 4 | 3, 4 | 2 | 2 | 2 | 3 | (1 = alguna vez) |
+| Nunca | 5 | 5 | 3 | 3 | 3 | 4 | vacío o 2 |
+| Peso | ninguno | ninguno | `PESO2` | `PESOFIN` | `PESOFIN` | `PESO` | `PESO` |
+| Sexo / edad | `P29` / `P30` | `P28` / `P29` | `P66` / `EDAD` | `SEXO` / `EDAD` | `SEXO` / `EDAD` | `SEXO` / `EDAD` | `SEXO` / `EDAD` |
+| Trabaja | `P41` = 1 | `P36` = 1 | `P79` = 1 | `SITLAB` = 1 | `SITLAB` = 1 | `SITLAB` = 1 | `SITLAB` = 1 |
+| Asalariado | `P43` = 1, 2 | `P38` = 1, 2 | `P76` = 1, 2 | `EMPREL` = 1 | `EMPREL` = 1 | `RELALAB` = 1 | `RELALAB` = 1 |
+| Estudios | `ESTUDIOS` | `ESTUDIOS` | `ESTUDIOS` | `ESTUDIOS` | `ESTUDIOS` | `ESTUDIOS` | `ESTUDIOS` |
+| Ocupación | `OCUPA11` | `OCUMAR11` | `OCUMAR11` | `OCUPAISCO08` | `OCUPAISCO08` | `OCU` | `CNO11` |
+| Contrato | `P43` | `P38` | `P76` | — | — | — | — |
+| Sector | `P43A` | `P38A` | `P76B` | `TYPORG1` | `TYPORG` | — | — |
+| Horas | — | — | `P74` | `WRKHRS` | `WRKHRS` | — | — |
+
+Variables armonizadas:
+
+| Variable | Definición |
+|---|---|
+| `afiliado_actual` | 1 actual, 0 pasado o nunca; N.C. queda perdido. No existe en 3436 |
+| `afiliado_alguna_vez` | 1 actual o pasado, 0 nunca. En 3436, 1 si menciona «Sindicatos» en `P1A` |
+| `grupo_edad` | 18-24, 25-34, 35-44, 45-54, 55-64, 65+ |
+| `estudios4` | Hasta primaria (sin estudios y primaria) · Secundaria 1ª etapa · Secundaria 2ª etapa y FP (incluye «cualificación profesional») · Superiores. «Otros» y N.C. quedan perdidos |
+| `ocupacion4` | Gran grupo CNO-11 o CIUO-08: Directivos y profesionales (1-2) · Técnicos y administrativos (3-4) · Servicios y comercio (5) · Manuales (6-9). Militares, inclasificables y N.C. quedan perdidos |
+| `situacion` | Asalariado ocupado · Cuenta propia ocupado · Parado · Jubilado · Estudiante · Otra. En prácticas o becarios (3135, 3462, 3506) van a «Otra» |
+| `contrato` | Indefinido (asalariado fijo) · Temporal (eventual o interino) |
+| `sector` | Público (Administración o empresa pública) · Privado (empresa privada, sin fines de lucro, servicio doméstico) |
+| `jornada` | Completa (30 horas o más) · Parcial (menos de 30), el mismo corte que la ESS |
+| `u_asal` | Universo principal: asalariado ocupado de 18 a 64 años |
+| `cv` | `CCAA` = 10 |
+
 ## ISSP
 
 No se ha abierto ningún fichero (ver [decisiones.md](decisiones.md)). No hay nombres de variables verificados.

@@ -74,8 +74,8 @@ ESTUDIOS = {
     "3490": dict(fecha="2024-12", modo="Telefónica (CATI)", universo="Residentes 18+",
                  sind="ASOCIACIONES_2", peso="PESO", peso_ccaa="PESOCCAA", edad="EDAD",
                  sexo="SEXO", trabaja=("SITLAB", [1]), asal=("RELALAB", [1]),
-                 estudios="ESTUDIOS", ocupacion="(ver paso 3 principal)", contrato=None,
-                 sector=None, horas=None, ingresos="(ver paso 3 principal)", clase="CLASESUB"),
+                 estudios="ESTUDIOS", ocupacion="OCU (CNO11)", contrato=None,
+                 sector=None, horas=None, ingresos="INGRESHOG, INGRESOSHOG2", clase="CLASESOCIAL (subjetiva)"),
 }
 
 # Códigos de afiliación actual / en el pasado / nunca, según las etiquetas del .sav.

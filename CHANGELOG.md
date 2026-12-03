@@ -9,6 +9,10 @@
 - `src/cis_serie/00_inventario.py`: inventario de pregunta, universo, modo, n, peso y variables por estudio, y reproducción de los marginales publicados (desviación 0,0 en los 6).
 - Tablas `cis_serie_inventario.csv` y `cis_serie_reproduccion.csv` (+ `.md`). Entradas en `docs/validacion.md` y `docs/decisiones.md`.
 
+### Serie CIS, paso 1: armonización
+- Clasificación validada: A1 (3005, 3195), A2 (3462, 3506), B (3135, 3490), C (3436).
+- `src/cis_serie/01_armonizar.py` crea `data/interim/cis_serie.parquet` con afiliación actual y alguna vez, edad, estudios, ocupación, situación, contrato, sector, jornada y CCAA. Correspondencias en `docs/variables.md`.
+
 ## 2026-12-02
 
 ### Tasas por periodo en la web

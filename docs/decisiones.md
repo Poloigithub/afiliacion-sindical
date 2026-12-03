@@ -11,7 +11,8 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 - **Qué:** `src/cis_serie/00_inventario.py` documenta los estudios 3005, 3135, 3195, 3436, 3462 y 3506 (y 3490 como candidato) y reproduce sus marginales publicados. Tablas `cis_serie_inventario.csv` y `cis_serie_reproduccion.csv`.
 - **Reproducción:** las 7 cifras publicadas salen exactas (desviación 0,0 puntos) con el peso de cada ficha técnica: ninguno en 3005 y 3195, `PESO2` en 3135, `PESO` en 3436 y 3490, `PESOFIN` en 3462 y 3506.
 - **Problemas de comparabilidad encontrados:** (1) 3005 y 3195 solo entrevistan a personas de nacionalidad española; (2) la pregunta directa se hizo en presencial (3135) y en autoadministrada por internet o papel (3462, 3506); (3) 3436 no separa afiliación actual de pasada y la recoge como mención espontánea.
-- **Pendiente:** que el usuario valide la clasificación A/B/C antes del paso 1.
+- **Validado:** el usuario aceptó la clasificación A1 (3005, 3195), A2 (3462, 3506), B (3135, 3490) y C (3436) el mismo día.
+- **Armonización (paso 1):** las personas en prácticas o becarias no cuentan como asalariadas ocupadas, porque los barómetros no tienen esa categoría. Ocupación a 4 grupos para que las celdas no queden demasiado pequeñas. Jornada con el corte de 30 horas, como en la ESS.
 
 ### 2026-12-01 · Entorno: uv y Python 3.11
 
