@@ -2,6 +2,13 @@
 
 [← README](README.md)
 
+## 2026-12-03
+
+### Serie CIS, paso 0: inventario
+- Descargados los microdatos de los estudios CIS 3005, 3135, 3195, 3436, 3462 y 3506 (no se versionan).
+- `src/cis_serie/00_inventario.py`: inventario de pregunta, universo, modo, n, peso y variables por estudio, y reproducción de los marginales publicados (desviación 0,0 en los 6).
+- Tablas `cis_serie_inventario.csv` y `cis_serie_reproduccion.csv` (+ `.md`). Entradas en `docs/validacion.md` y `docs/decisiones.md`.
+
 ## 2026-12-02
 
 ### Tasas por periodo en la web

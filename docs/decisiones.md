@@ -6,6 +6,13 @@ Formato: fecha · qué se decide · por qué · alternativas descartadas. Las co
 
 ---
 
+### 2026-12-03 · Serie CIS, paso 0: inventario **[consulta]**
+
+- **Qué:** `src/cis_serie/00_inventario.py` documenta los estudios 3005, 3135, 3195, 3436, 3462 y 3506 (y 3490 como candidato) y reproduce sus marginales publicados. Tablas `cis_serie_inventario.csv` y `cis_serie_reproduccion.csv`.
+- **Reproducción:** las 7 cifras publicadas salen exactas (desviación 0,0 puntos) con el peso de cada ficha técnica: ninguno en 3005 y 3195, `PESO2` en 3135, `PESO` en 3436 y 3490, `PESOFIN` en 3462 y 3506.
+- **Problemas de comparabilidad encontrados:** (1) 3005 y 3195 solo entrevistan a personas de nacionalidad española; (2) la pregunta directa se hizo en presencial (3135) y en autoadministrada por internet o papel (3462, 3506); (3) 3436 no separa afiliación actual de pasada y la recoge como mención espontánea.
+- **Pendiente:** que el usuario valide la clasificación A/B/C antes del paso 1.
+
 ### 2026-12-01 · Entorno: uv y Python 3.11
 
 - **Qué:** entorno virtual `.venv` con uv y CPython 3.11.15. `requirements.txt` con versiones mínimas y `requirements.lock` con las exactas.

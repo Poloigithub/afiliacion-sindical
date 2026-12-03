@@ -1,0 +1,20 @@
+estudio,medida,codigos,peso,pct_total_18mas,pct_asal_18_64
+3005,actual,"[1, 2]",ninguno,7.4,15.7
+3005,pasado,"[3, 4]",ninguno,9.3,10.0
+3005,nunca,[5],ninguno,83.2,74.3
+3195,actual,"[1, 2]",ninguno,7.7,14.9
+3195,pasado,"[3, 4]",ninguno,9.2,8.0
+3195,nunca,[5],ninguno,83.0,76.8
+3135,actual,[1],PESO2,7.8,15.5
+3135,pasado,[2],PESO2,13.3,13.2
+3135,nunca,[3],PESO2,78.7,71.2
+3436,alguna_vez,[1],PESO,6.5,6.7
+3462,actual,[1],PESOFIN,12.1,22.8
+3462,pasado,[2],PESOFIN,15.3,11.5
+3462,nunca,[3],PESOFIN,70.5,64.5
+3506,actual,[1],PESOFIN,11.7,19.4
+3506,pasado,[2],PESOFIN,19.2,15.2
+3506,nunca,[3],PESOFIN,67.7,64.9
+3490,actual,"[1, 2]",PESO,12.6,23.3
+3490,pasado,[3],PESO,16.7,12.8
+3490,nunca,[4],PESO,70.5,63.8

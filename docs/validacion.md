@@ -81,3 +81,18 @@ Asalariados ocupados con la ESS (16–64 años, `pspwght`) y asalariados con el 
 - **El modo:** el CIS es CATI con cuotas; la ESS es una muestra probabilística cara a cara.
 - **El peso:** `PESO` ajusta mucho por estudios.
 - **El periodo:** el CIS es una sola foto de diciembre de 2024; la ESS agrega 2006–2023.
+
+## Serie CIS
+
+*Paso 0, 2026-12-03.* Marginales publicados por el CIS para la pregunta de afiliación, sobre toda la muestra (N.C. incluido). Script `src/cis_serie/00_inventario.py`, tabla [cis_serie_reproduccion.csv](../output/tablas/cis_serie_reproduccion.md). Umbral de parada de la serie: **0,5 puntos**.
+
+| Estudio | Publicado | Obtenido | Peso | Diferencia |
+|---|---|---|---|---|
+| 3005 (2013) | 3,4 / 4,0 / 83,2 (pertenece y participa / pertenece sin participar / nunca), n = 2.472 | 3,4 / 4,0 / 83,2, n = 2.472 | ninguno | 0,0 |
+| 3195 (2017) | 2,9 / 4,8 / 83,0, n = 2.482 | 2,9 / 4,8 / 83,0, n = 2.482 | ninguno | 0,0 |
+| 3135 (2016) | 7,8 / 13,3 / 78,7 (actual / pasado / nunca) | 7,8 / 13,3 / 78,7 | `PESO2` | 0,0 |
+| 3436 (2024) | 6,5 % menciona sindicatos | 6,5 % | `PESO` | 0,0 |
+| 3462 (2024) | 12,1 / 15,3 / 70,5 | 12,1 / 15,3 / 70,5 | `PESOFIN` | 0,0 |
+| 3506 (2025) | 11,7 / 19,2 / 67,7 | 11,7 / 19,2 / 67,7 | `PESOFIN` | 0,0 |
+
+En 3135 sin ponderar sale 7,9 / 13,2 / 78,7; la publicación usa `PESO2`. En 3462 y 3506, `PESO` (sin la corrección por sexo, edad y estudios) daría 12,8 y 12,5 en lugar de 12,1 y 11,7.
