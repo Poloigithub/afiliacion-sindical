@@ -1,0 +1,24 @@
+hipotesis,x,y,muestra,n,rho,p
+H1,afiliación ESS,huelgas,todas las rondas,10,-0.24,0.498
+H1,afiliación ESS,huelgas,sin 2020 (autocumplimentado),9,0.04,0.922
+H1,afiliación ESS,part_ordinarias,todas las rondas,10,-0.66,0.043
+H1,afiliación ESS,part_ordinarias,sin 2020 (autocumplimentado),9,-0.53,0.156
+H1,afiliación ESS,jorn_ordinarias,todas las rondas,10,-0.76,0.014
+H1,afiliación ESS,jorn_ordinarias,sin 2020 (autocumplimentado),9,-0.73,0.032
+H4,afiliación,jorn_por_1000,15 actividades,15,0.78,0.002
+H4,% mujeres,jorn_por_1000,15 actividades,15,-0.08,0.787
+H4,% mujeres | afiliación,jorn_por_1000,15 actividades (parcial),15,-0.25,0.373
+H4,afiliación | % mujeres,jorn_por_1000,15 actividades (parcial),15,0.81,0.001
+H4,afiliación,part_por_100,15 actividades,15,0.81,0.0
+H4,% mujeres,part_por_100,15 actividades,15,0.04,0.894
+H4,% mujeres | afiliación,part_por_100,15 actividades (parcial),15,-0.01,0.976
+H4,afiliación | % mujeres,part_por_100,15 actividades (parcial),15,0.83,0.0
+H4,% mujeres,afiliación,15 actividades,15,0.14,0.62
+H4,% sector público,jorn_por_1000,15 actividades,15,0.29,0.278
+H4,afiliación | % público,jorn_por_1000,15 actividades (parcial),15,0.8,0.001
+H4,% sector público,part_por_100,15 actividades,15,0.37,0.157
+H4,afiliación | % público,part_por_100,15 actividades (parcial),15,0.79,0.001
+H5,afiliación,jorn_por_1000,17 comunidades,17,0.27,0.293
+H5,afiliación,jorn_por_1000,11 comunidades con n >= 100,11,0.05,0.887
+H5,afiliación,part_por_100,17 comunidades,17,0.24,0.362
+H5,afiliación,part_por_100,11 comunidades con n >= 100,11,-0.01,0.988

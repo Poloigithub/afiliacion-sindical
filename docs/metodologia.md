@@ -207,6 +207,17 @@ Scripts en `src/cis_serie/` (`00_inventario.py` a `04_graficos.py`). Tablas `cis
 
 **Validación:** antes de calcular, `02_tasas.py` reproduce los marginales publicados por el CIS y se detiene si alguno se desvía más de 0,5 puntos ([validacion.md](validacion.md#serie-cis)).
 
+## Cruce con las huelgas
+
+Scripts `src/cruce_huelgas/cruce.py` y `graficos.py`, fuera de `run_pipeline.sh` porque necesitan una copia local del repositorio [huelgas-2026](https://github.com/Poloigithub/huelgas-2026) (por defecto en `../evolucion huelgas/huelgas-2026`; si no, se pasa la ruta como argumento). Resultados en [output/huelgas_afiliacion.md](../output/huelgas_afiliacion.md).
+
+- **Hipótesis fijadas antes de calcular** (docstring del script) y contrastadas todas.
+- **Unidades:** años (H1), años y sectores (H2, H3), 15 grupos de actividad (H4) y 17 comunidades (H5). Son correlaciones agregadas, no individuales.
+- **Afiliación:** ESS U1 con `pspwght`; actividad desde `nacer2` (rondas 7-11) con los grupos de `huelgas-2026`; comunidad desde `nuts2`. CIS A2 (`PESOFIN`) para el % de mujeres entre afiliados en 2024-2025.
+- **Huelga:** series ya calculadas en `huelgas-2026`, sin recalcular: conflictos 1982-2025 (huelgas ordinarias) y Seguridad Social 2018-2026 (por sexo, ámbito, sector, actividad y comunidad; tasas por 1.000 afiliados por cuenta ajena).
+- **Contrafactual de H3:** % de mujeres esperado entre los huelguistas = media del % de mujeres de cada sector o actividad (ESS) ponderada por los participantes en huelga de ese sector o actividad.
+- **Pruebas:** Spearman con p-valor por permutación (9.999); parciales con los residuos de los rangos.
+
 ## Web (paso 10)
 
 `src/10_web.py` reúne en `web/datos.js` las cifras de las tablas de `output/tablas/`, sin recalcular nada. `web/index.html`, `web/graficos.js` (gráficos SVG propios, sin dependencias) y `web/app.js` las dibujan.

@@ -160,6 +160,13 @@ Siete estudios del CIS con pregunta de afiliación, clasificados según su pregu
 
 **Comunitat Valenciana:** solo llega a 100 asalariados en 3462 (A2): 28,5 %, con un intervalo muy amplio (19,5–39,6; n = 101). En 3490 (B), 25,8 % (n = 163). Ninguna se aparta de la media española.
 
+## 5 quater. Afiliación, mujeres y huelga
+
+Cruce con el repositorio de huelgas, con cinco hipótesis contrastadas: [huelgas_afiliacion.md](huelgas_afiliacion.md). Resultados:
+- La afiliación y la huelga van juntas entre actividades (ρ = 0,78), no a lo largo del tiempo ni entre comunidades.
+- Las mujeres pesan más en la huelga desde 2023, sobre todo por las actividades que paran (educación, sanidad y servicios sociales), no porque se afilien más.
+- La excepción son las huelgas generales feministas del 8M.
+
 ## 6. Diferencias con los estudios originales
 
 | Estudio | Qué se reproduce | Diferencias y por qué |

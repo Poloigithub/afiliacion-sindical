@@ -1,0 +1,6 @@
+gran_sector,total,mujeres,pct_mujeres_huelga,peso_en_la_huelga,n_ess,pct_mujeres_asalariados,afiliacion_mujeres,afiliacion_hombres,n_mujeres,pct_mujeres_afiliados_sind,anios_huelga
+Construcción,6182.0,287.0,4.6,0.9,110.0,6.5,0.0,7.1,8.0,0.0,"2021, 2022, 2024"
+Industria,132300.0,24269.0,18.3,18.8,373.0,27.4,12.6,18.3,108.0,20.6,"2021, 2022, 2024"
+Servicios,566198.0,336452.0,59.4,80.3,1800.0,55.9,20.1,20.8,1029.0,55.1,"2021, 2022, 2024"
+Total (observado),704680.0,361008.0,51.2,,,,,,,,"2021, 2022, 2024"
+Esperado solo por el sector,,,50.1,,,,,,,,"2021, 2022, 2024"

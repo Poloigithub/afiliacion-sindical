@@ -4,6 +4,10 @@
 
 ## 2026-12-03
 
+### Cruce con las huelgas
+- `src/cruce_huelgas/cruce.py` y `graficos.py`: cinco hipótesis sobre afiliación sindical, mujeres y huelga con las series de `huelgas-2026`.
+- Informe [output/huelgas_afiliacion.md](output/huelgas_afiliacion.md), siete tablas `hu_*.csv` (+ `.md`) y cuatro gráficos `hu_*.png`.
+
 ### Web: serie CIS
 - Nueva sección «2. El CIS de 2013 a 2025»: tasa por estudio (series A1 y A2 en color, estudios B como puntos vacíos y sin unir), tasas por grupo de las series agrupadas y tabla de perfil. Las secciones siguientes se renumeran (3 a 14) y se corrigen las referencias cruzadas.
 - `src/10_web.py`: bloques `cis_serie`, `cis_grupos` y `cis_perfil`. `web/graficos.js`: el gráfico de puntos admite color por punto y punto vacío.
