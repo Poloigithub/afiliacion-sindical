@@ -2,6 +2,13 @@
 
 [← README](README.md)
 
+## 2026-12-07
+
+### Web: tarjeta para compartir y sin la sección de tipología
+- Etiquetas Open Graph y de X (`summary_large_image`), URL canónica y una descripción nueva.
+- `src/11_miniatura.py` genera `web/miniatura.png` (1200 × 630): titular, «1 de cada 6» y la serie de la ESS (U1, `pspwght`).
+- Se quita de la web la sección 14 (tipos de afiliados según Martín Artiles), a petición del usuario. La tipología sigue en el informe y en las tablas `tipologia_*`.
+
 ## 2026-12-03
 
 ### Cruce con las huelgas

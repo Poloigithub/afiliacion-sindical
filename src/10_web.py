@@ -285,12 +285,6 @@ def main() -> None:
                     fila[f"{k}_{s}"] = pct_cis(s, col, var, cat)
         D["cis_perfil"].append(fila)
 
-    # 12. Tipología
-    tc = leer("tipologia_clusters")
-    tc = tc[(tc.version == "replica") & tc.elegido]
-    D["tipologia"] = [{"periodo": r.periodo, "clase": r.etiqueta, "pct": num(r.pct), "ref": num(r.referencia_ma, 0)}
-                      for r in tc.itertuples()]
-
     WEB.mkdir(exist_ok=True)
     js = "// Generado por src/10_web.py a partir de output/tablas/*.csv. No editar a mano.\n"
     js += "window.DATOS = " + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"

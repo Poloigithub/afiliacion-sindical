@@ -122,6 +122,7 @@ Pipeline completo, en orden. `run_pipeline.sh` ejecuta todos los pasos menos el 
 | `src/08_europa.py` | Comparación europea | `output/tablas/eu_*.csv`, `output/graficos/eu_ranking_2023.png` |
 | `src/09_cis_politica.py` | CIS: participación, motivos y voto | `output/tablas/cis_politica.csv` |
 | `src/10_web.py` | Datos de la web | `web/datos.js` |
+| `src/11_miniatura.py` | Imagen para compartir la web | `web/miniatura.png` |
 | `src/cis_serie/00_inventario.py` | Serie CIS: inventario | `output/tablas/cis_serie_inventario.csv`, `cis_serie_reproduccion.csv` |
 | `src/cis_serie/01_armonizar.py` | Serie CIS: armonización | `data/interim/cis_serie.parquet` |
 | `src/cis_serie/02_tasas.py` | Serie CIS: validación y tasas | `output/tablas/cis_serie_validacion.csv`, `cis_serie_tasas*.csv`, `cis_serie_grupos*.csv` |
@@ -150,7 +151,7 @@ Scripts de exploración (fuera del pipeline, sirven para reproducir las cifras p
 
 ## Web
 
-La web (`web/index.html`) presenta los resultados en 12 secciones con gráficos interactivos y la metodología. Es estática: los datos están en `web/datos.js`, que genera `src/10_web.py` a partir de las tablas. Para verla en local:
+La web (`web/index.html`) presenta los resultados en 13 secciones con gráficos interactivos y la metodología. La imagen para compartir en redes (`web/miniatura.png`, 1200 × 630) la genera `src/11_miniatura.py`. Es estática: los datos están en `web/datos.js`, que genera `src/10_web.py` a partir de las tablas. Para verla en local:
 
 ```bash
 .venv/bin/python -m http.server 8765 --directory web

@@ -9,7 +9,7 @@ PY=../.venv/bin/python
 echo "== 00_comprobar_datos (informativo: no detiene el pipeline si falta el ISSP)"
 "$PY" 00_comprobar_datos.py || true
 
-for s in 01_load_ess 03_load_cis 04_tasas 05_tipologia 06_cv 07_espana_detalle 08_europa 09_cis_politica 10_web; do
+for s in 01_load_ess 03_load_cis 04_tasas 05_tipologia 06_cv 07_espana_detalle 08_europa 09_cis_politica 10_web 11_miniatura; do
   echo "== $s"; "$PY" "$s.py"
 done
 

@@ -163,14 +163,6 @@
     // 11. Comunitat Valenciana
     G.grupos($("g-cv"), D.cv_comparacion, { izq: 230, max: 40, colores: [0, 1] });
     G.barras($("g-cv-grupos"), D.cv_grupos.filter((d) => !/Otro|Sin contrato/.test(d.l)), { izq: 230, max: 55 });
-    // 12. Tipología
-    const clases = ["Clase trabajadora tradicional", "Clase intermedia", "Clase media funcionarial", "Clase baja de servicios",
-      "Precariado", "Clase baja de servicios y precariado"];
-    const per1 = "R1-R10 (2002-2020)", per2 = "R1-R11 (2002-2023)";
-    const ref = { "Clase trabajadora tradicional": 51, "Clase media funcionarial": 27, "Clase baja de servicios": 20, Precariado: 3 };
-    const val = (p, c) => { const r = D.tipologia.find((t) => t.periodo === p && t.clase === c); return r ? fmt(r.pct) + " %" : "—"; };
-    tabla("t-tipologia", ["Clase", "Martín Artiles (2023)", "Réplica 2002-2020", "Actualización 2002-2023"],
-      clases.map((c) => [c, ref[c] != null ? ref[c] + " %" : "—", val(per1, c), val(per2, c)]));
   }
 
   dibujar();
